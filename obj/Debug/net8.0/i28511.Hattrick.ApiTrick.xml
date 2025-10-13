@@ -1,0 +1,2433 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>i28511.Hattrick.ApiTrick</name>
+    </assembly>
+    <members>
+        <member name="T:i28511.Hattrick.ApiTrick.Core.HattrickRequest">
+            <summary>
+            Base request for all Hattrick API calls.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickRequest.AccessToken">
+            <summary>
+            OAuth access token.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickRequest.AccessTokenSecret">
+            <summary>
+            OAuth access token secret.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickRequest.Version">
+            <summary>
+            API version to use. If null, uses the latest version.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickRequest.FileName">
+            <summary>
+            Gets the file name for this request.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1">
+            <summary>
+            Represents the raw XML response from Hattrick.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.FileName">
+            <summary>
+            The file name from the response.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.Version">
+            <summary>
+            The API version from the response.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.UserId">
+            <summary>
+            The user ID associated with the request.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.FetchedDate">
+            <summary>
+            When the data was fetched.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.Data">
+            <summary>
+            The parsed data payload.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.Error">
+            <summary>
+            Error information if the request failed.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.IsError">
+            <summary>
+            Whether the response contains an error.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickResponse`1.IsSuccess">
+            <summary>
+            Whether the response was successful.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Core.HattrickError">
+            <summary>
+            Represents an error from the Hattrick API.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickError.Message">
+            <summary>
+            Error message.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickError.Code">
+            <summary>
+            Error code.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickError.Guid">
+            <summary>
+            Error GUID for tracking.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickError.Server">
+            <summary>
+            Server that generated the error.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickError.Request">
+            <summary>
+            The request that caused the error.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickError.LineNumber">
+            <summary>
+            Line number where the error occurred (if applicable).
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Core.HattrickApiException">
+            <summary>
+            Exception thrown when a Hattrick API call fails.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Core.HattrickApiException.Error">
+            <summary>The error details.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Core.HattrickApiException.#ctor(i28511.Hattrick.ApiTrick.Core.HattrickError)">
+            <summary>Creates an exception from an error response.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Core.HattrickApiException.#ctor(System.String)">
+            <summary>Creates an exception with a message.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Core.HattrickApiException.#ctor(System.String,System.Exception)">
+            <summary>Creates an exception with a message and inner exception.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Core.QueryParameterAttribute">
+            <summary>
+            Marks a property as a query parameter for the request.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Core.QueryStringHelper">
+            <summary>
+            Helper for building query strings without external dependencies.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Core.QueryStringHelper.ParseQueryString(System.String)">
+            <summary>
+            Parses a query string into a dictionary.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Core.QueryStringHelper.BuildQueryString(System.Collections.Generic.Dictionary{System.String,System.String})">
+            <summary>
+            Builds a query string from a dictionary.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Core.QueryStringHelper.AddParameter(System.Collections.Generic.Dictionary{System.String,System.String},System.String,System.String)">
+            <summary>
+            Adds a parameter to the query string dictionary.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.AchievementCategoryType">
+            <summary>
+            Achievement category types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.AchievementCategoryType.Ranking">
+            <summary>Ranking achievements</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.AchievementCategoryType.Team">
+            <summary>Team achievements</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.AchievementCategoryType.Matches">
+            <summary>Match achievements</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.AchievementCategoryType.Manager">
+            <summary>Manager achievements</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.AchievementCategoryType.SpecialAwards">
+            <summary>Special awards</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.AchievementCategoryType.Supporter">
+            <summary>Supporter achievements</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.ArenaMatchType">
+            <summary>
+            Arena match statistics types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.ArenaMatchType.All">
+            <summary>Show statistics for all types of games</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.ArenaMatchType.CompOnly">
+            <summary>Shows statistics for all competition games</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.ArenaMatchType.LeagueOnly">
+            <summary>Shows statistics only for series games</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.ArenaMatchType.FriendlyOnly">
+            <summary>Shows statistics only for friendly games</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.WeatherType">
+            <summary>
+            Weather conditions.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.WeatherType.Rain">
+            <summary>Rain</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.WeatherType.Overcast">
+            <summary>Overcast</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.WeatherType.PartiallyCloudy">
+            <summary>Partially cloudy</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.WeatherType.Sunny">
+            <summary>Sunny</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchType">
+            <summary>
+            Match type identifiers.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.LeagueMatch">
+            <summary>League match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.QualificationMatch">
+            <summary>Qualification match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.CupMatch">
+            <summary>Cup match (standard league match)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.FriendlyNormalRules">
+            <summary>Friendly (normal rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.FriendlyCupRules">
+            <summary>Friendly (cup rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.Reserved1">
+            <summary>Reserved for future use</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.HattrickMasters">
+            <summary>Hattrick Masters</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.InternationalFriendlyNormalRules">
+            <summary>International friendly (normal rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.InternationalFriendlyCupRules">
+            <summary>International friendly (cup rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.NationalTeamsCompetitionMatchNormalRules">
+            <summary>National teams competition match (normal rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.NationalTeamsCompetitionMatchCupRules">
+            <summary>National teams competition match (cup rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.NationalTeamsFriendly">
+            <summary>National teams friendly</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.TournamentLeagueMatch">
+            <summary>Tournament league match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.TournamentPlayoffMatch">
+            <summary>Tournament playoff match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.Duel">
+            <summary>Duel</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.LadderMatch">
+            <summary>Ladder match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.PreparationMatch">
+            <summary>Preparation match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.YouthLeagueMatch">
+            <summary>Youth league match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.YouthFriendlyMatch">
+            <summary>Youth friendly match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.Reserved2">
+            <summary>Reserved</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.YouthFriendlyMatchCupRules">
+            <summary>Youth friendly match (cup rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.Reserved3">
+            <summary>Reserved</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.YouthInternationalFriendlyMatch">
+            <summary>Youth international friendly match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.YouthInternationalFriendlyMatchCupRules">
+            <summary>Youth international friendly match (cup rules)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchType.Reserved4">
+            <summary>Reserved</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchStatus">
+            <summary>
+            Match status.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchStatus.NotStarted">
+            <summary>Not started</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchStatus.Ongoing">
+            <summary>Ongoing</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchStatus.Finished">
+            <summary>Finished</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchTacticType">
+            <summary>
+            Match tactics.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTacticType.Normal">
+            <summary>Normal</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTacticType.Pressing">
+            <summary>Pressing</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTacticType.CounterAttacks">
+            <summary>Counter-attacks</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTacticType.AttackInTheMiddle">
+            <summary>Attack in the middle</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTacticType.AttackInWings">
+            <summary>Attack in wings</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTacticType.PlayCreatively">
+            <summary>Play creatively</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTacticType.LongShots">
+            <summary>Long shots</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchTeamAttitude">
+            <summary>
+            Match team attitude.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTeamAttitude.PlayItCool">
+            <summary>Play it cool</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTeamAttitude.Normal">
+            <summary>Normal</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchTeamAttitude.MatchOfTheSeason">
+            <summary>Match of the season</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchPart">
+            <summary>
+            Match part.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchPart.BeforeMatchStarted">
+            <summary>Before the match started</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchPart.FirstHalf">
+            <summary>First half</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchPart.SecondHalf">
+            <summary>Second half (including added time)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchPart.Overtime">
+            <summary>Overtime</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchPart.PenaltyContest">
+            <summary>Penalty contest</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchRuleType">
+            <summary>
+            Match rules.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRuleType.NoRules">
+            <summary>No rules</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRuleType.HomegrownPlayers">
+            <summary>Homegrown players</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRuleType.Under20">
+            <summary>Under 20 (including 20)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRuleType.Over33">
+            <summary>Over 33 (including 33)</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour">
+            <summary>
+            Match position behaviour.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.NoChange">
+            <summary>No change</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.Normal">
+            <summary>Normal</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.Offensive">
+            <summary>Offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.Defensive">
+            <summary>Defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.TowardsMiddle">
+            <summary>Towards middle</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.TowardsWing">
+            <summary>Towards wing</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.ExtraForward">
+            <summary>Extra forward</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.ExtraInnerMidfield">
+            <summary>Extra inner midfield</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchBehaviour.ExtraDefender">
+            <summary>Extra defender</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchOrderType">
+            <summary>
+            Match order types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchOrderType.Substitution">
+            <summary>Normal substitution or behaviour change</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchOrderType.PlayerSwap">
+            <summary>Player swap</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.SourceSystem">
+            <summary>
+            Source system.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SourceSystem.Hattrick">
+            <summary>Hattrick main system</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SourceSystem.Youth">
+            <summary>Youth system</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SourceSystem.HtoIntegrated">
+            <summary>HTO integrated (for tournaments, etc.)</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.BookmarkType">
+            <summary>
+            Bookmark types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.TeamsAndUsers">
+            <summary>Teams and users</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.Players">
+            <summary>Players</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.Matches">
+            <summary>Matches</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.ForumUsers">
+            <summary>Forum users</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.LeagueUnits">
+            <summary>League units</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.YouthTeams">
+            <summary>Youth teams</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.YouthPlayers">
+            <summary>Youth players</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.YouthMatches">
+            <summary>Youth matches</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.YouthLeagues">
+            <summary>Youth leagues</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.ForumPosts">
+            <summary>Forum posts</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.BookmarkType.ForumThreads">
+            <summary>Forum threads</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.StaffType">
+            <summary>
+            Staff types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.StaffType.AssistantTrainer">
+            <summary>Assistant trainer</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.StaffType.Medic">
+            <summary>Medic</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.StaffType.Spokesperson">
+            <summary>Spokesperson</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.StaffType.SportPsychologist">
+            <summary>Sport psychologist</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.StaffType.FormCoach">
+            <summary>Form coach</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.StaffType.FinancialDirector">
+            <summary>Financial director</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.StaffType.TacticalAssistant">
+            <summary>Tactical assistant</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.TournamentType">
+            <summary>
+            Tournament types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.SingleMatch">
+            <summary>Single match</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.League">
+            <summary>League</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.LeagueWithPlayoffs">
+            <summary>League with playoffs</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.Cup">
+            <summary>Cup</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.DoubleEliminationCup">
+            <summary>Double elimination cup</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.Ladder">
+            <summary>Ladder</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.SwissTournament">
+            <summary>Swiss tournament</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.DivisionBattle">
+            <summary>Division battle</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.Wildcards">
+            <summary>Wildcards</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TournamentType.WorldCup">
+            <summary>World Cup</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.CupLevel">
+            <summary>
+            Cup levels.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CupLevel.NationalCup">
+            <summary>National cup</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CupLevel.ChallengerCup">
+            <summary>Challenger cup</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CupLevel.ConsolationCup">
+            <summary>Consolation cup</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.CupLevelIndex">
+            <summary>
+            Cup level index.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CupLevelIndex.Emerald">
+            <summary>Emerald</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CupLevelIndex.Ruby">
+            <summary>Ruby</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CupLevelIndex.Sapphire">
+            <summary>Sapphire</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.PlayerCategory">
+            <summary>
+            Player categories.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.NoCategory">
+            <summary>No category set</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.Keeper">
+            <summary>Keeper</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.WingBack">
+            <summary>Wing back</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.CentralDefender">
+            <summary>Central defender</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.Winger">
+            <summary>Winger</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.InnerMidfielder">
+            <summary>Inner midfielder</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.Forward">
+            <summary>Forward</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.Substitute">
+            <summary>Substitute</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.Reserve">
+            <summary>Reserve</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.Extra1">
+            <summary>Extra 1</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerCategory.Extra2">
+            <summary>Extra 2</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.SpecialtyType">
+            <summary>
+            Player specialty.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.None">
+            <summary>No specialty</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.Technical">
+            <summary>Technical</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.Quick">
+            <summary>Quick</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.Powerful">
+            <summary>Powerful</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.Unpredictable">
+            <summary>Unpredictable</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.HeadSpecialist">
+            <summary>Head specialist</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.Resilient">
+            <summary>Resilient</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SpecialtyType.Support">
+            <summary>Support</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.PlayerAgreeability">
+            <summary>
+            Player agreeability.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAgreeability.NastyFellow">
+            <summary>Nasty fellow</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAgreeability.ControversialPerson">
+            <summary>Controversial person</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAgreeability.PleasantGuy">
+            <summary>Pleasant guy</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAgreeability.SympatheticGuy">
+            <summary>Sympathetic guy</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAgreeability.PopularGuy">
+            <summary>Popular guy</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAgreeability.BelovedTeamMember">
+            <summary>Beloved team member</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.PlayerAggressiveness">
+            <summary>
+            Player aggressiveness.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAggressiveness.Tranquil">
+            <summary>Tranquil</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAggressiveness.Calm">
+            <summary>Calm</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAggressiveness.Balanced">
+            <summary>Balanced</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAggressiveness.Temperamental">
+            <summary>Temperamental</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAggressiveness.Fiery">
+            <summary>Fiery</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerAggressiveness.Unstable">
+            <summary>Unstable</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.PlayerHonesty">
+            <summary>
+            Player honesty.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerHonesty.Infamous">
+            <summary>Infamous</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerHonesty.Dishonest">
+            <summary>Dishonest</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerHonesty.Honest">
+            <summary>Honest</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerHonesty.Upright">
+            <summary>Upright</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerHonesty.Righteous">
+            <summary>Righteous</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.PlayerHonesty.Saintly">
+            <summary>Saintly</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.SkillLevel">
+            <summary>
+            Skill levels (0-20).
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.NonExistent">
+            <summary>Non-existent (0)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Disastrous">
+            <summary>Disastrous (1)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Wretched">
+            <summary>Wretched (2)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Poor">
+            <summary>Poor (3)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Weak">
+            <summary>Weak (4)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Inadequate">
+            <summary>Inadequate (5)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Passable">
+            <summary>Passable (6)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Solid">
+            <summary>Solid (7)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Excellent">
+            <summary>Excellent (8)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Formidable">
+            <summary>Formidable (9)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Outstanding">
+            <summary>Outstanding (10)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Brilliant">
+            <summary>Brilliant (11)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Magnificent">
+            <summary>Magnificent (12)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.WorldClass">
+            <summary>World class (13)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Supernatural">
+            <summary>Supernatural (14)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Titanic">
+            <summary>Titanic (15)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.ExtraTerrestrial">
+            <summary>Extra-terrestrial (16)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Mythical">
+            <summary>Mythical (17)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Magical">
+            <summary>Magical (18)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Utopian">
+            <summary>Utopian (19)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillLevel.Divine">
+            <summary>Divine (20)</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.MatchRating">
+            <summary>
+            Match rating levels (1-80).
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.NonExistent">
+            <summary>Non-existent (0)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowDisastrous">
+            <summary>Very low disastrous (1)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowDisastrous">
+            <summary>Low disastrous (2)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighDisastrous">
+            <summary>High disastrous (3)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighDisastrous">
+            <summary>Very high disastrous (4)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowWretched">
+            <summary>Very low wretched (5)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowWretched">
+            <summary>Low wretched (6)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighWretched">
+            <summary>High wretched (7)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighWretched">
+            <summary>Very high wretched (8)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowPoor">
+            <summary>Very low poor (9)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowPoor">
+            <summary>Low poor (10)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighPoor">
+            <summary>High poor (11)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighPoor">
+            <summary>Very high poor (12)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowWeak">
+            <summary>Very low weak (13)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowWeak">
+            <summary>Low weak (14)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighWeak">
+            <summary>High weak (15)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighWeak">
+            <summary>Very high weak (16)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowInadequate">
+            <summary>Very low inadequate (17)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowInadequate">
+            <summary>Low inadequate (18)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighInadequate">
+            <summary>High inadequate (19)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighInadequate">
+            <summary>Very high inadequate (20)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowPassable">
+            <summary>Very low passable (21)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowPassable">
+            <summary>Low passable (22)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighPassable">
+            <summary>High passable (23)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighPassable">
+            <summary>Very high passable (24)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowSolid">
+            <summary>Very low solid (25)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowSolid">
+            <summary>Low solid (26)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighSolid">
+            <summary>High solid (27)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighSolid">
+            <summary>Very high solid (28)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowExcellent">
+            <summary>Very low excellent (29)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowExcellent">
+            <summary>Low excellent (30)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighExcellent">
+            <summary>High excellent (31)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighExcellent">
+            <summary>Very high excellent (32)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowFormidable">
+            <summary>Very low formidable (33)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowFormidable">
+            <summary>Low formidable (34)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighFormidable">
+            <summary>High formidable (35)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighFormidable">
+            <summary>Very high formidable (36)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowOutstanding">
+            <summary>Very low outstanding (37)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowOutstanding">
+            <summary>Low outstanding (38)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighOutstanding">
+            <summary>High outstanding (39)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighOutstanding">
+            <summary>Very high outstanding (40)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowBrilliant">
+            <summary>Very low brilliant (41)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowBrilliant">
+            <summary>Low brilliant (42)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighBrilliant">
+            <summary>High brilliant (43)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighBrilliant">
+            <summary>Very high brilliant (44)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowMagnificent">
+            <summary>Very low magnificent (45)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowMagnificent">
+            <summary>Low magnificent (46)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighMagnificent">
+            <summary>High magnificent (47)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighMagnificent">
+            <summary>Very high magnificent (48)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowWorldClass">
+            <summary>Very low world class (49)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowWorldClass">
+            <summary>Low world class (50)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighWorldClass">
+            <summary>High world class (51)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighWorldClass">
+            <summary>Very high world class (52)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowSupernatural">
+            <summary>Very low supernatural (53)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowSupernatural">
+            <summary>Low supernatural (54)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighSupernatural">
+            <summary>High supernatural (55)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighSupernatural">
+            <summary>Very high supernatural (56)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowTitanic">
+            <summary>Very low titanic (57)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowTitanic">
+            <summary>Low titanic (58)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighTitanic">
+            <summary>High titanic (59)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighTitanic">
+            <summary>Very high titanic (60)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowExtraTerrestrial">
+            <summary>Very low extra-terrestrial (61)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowExtraTerrestrial">
+            <summary>Low extra-terrestrial (62)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighExtraTerrestrial">
+            <summary>High extra-terrestrial (63)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighExtraTerrestrial">
+            <summary>Very high extra-terrestrial (64)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowMythical">
+            <summary>Very low mythical (65)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowMythical">
+            <summary>Low mythical (66)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighMythical">
+            <summary>High mythical (67)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighMythical">
+            <summary>Very high mythical (68)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowMagical">
+            <summary>Very low magical (69)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowMagical">
+            <summary>Low magical (70)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighMagical">
+            <summary>High magical (71)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighMagical">
+            <summary>Very high magical (72)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowUtopian">
+            <summary>Very low utopian (73)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowUtopian">
+            <summary>Low utopian (74)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighUtopian">
+            <summary>High utopian (75)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighUtopian">
+            <summary>Very high utopian (76)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryLowDivine">
+            <summary>Very low divine (77)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.LowDivine">
+            <summary>Low divine (78)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.HighDivine">
+            <summary>High divine (79)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.MatchRating.VeryHighDivine">
+            <summary>Very high divine (80)</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.SkillType">
+            <summary>
+            Skill types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Goaltending">
+            <summary>Goaltending</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Stamina">
+            <summary>Stamina</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.SetPieces">
+            <summary>Set pieces</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Defending">
+            <summary>Defending</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Scoring">
+            <summary>Scoring</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Winger">
+            <summary>Winger</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Passing">
+            <summary>Passing</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Playmaking">
+            <summary>Playmaking</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Trainer">
+            <summary>Trainer</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Leadership">
+            <summary>Leadership</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SkillType.Experience">
+            <summary>Experience</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.TeamSpirit">
+            <summary>
+            Team spirit levels.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.LikeColdWar">
+            <summary>Like the Cold War</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Murderous">
+            <summary>Murderous</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Furious">
+            <summary>Furious</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Irritated">
+            <summary>Irritated</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Composed">
+            <summary>Composed</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Calm">
+            <summary>Calm</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Content">
+            <summary>Content</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Satisfied">
+            <summary>Satisfied</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.Delirious">
+            <summary>Delirious</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.WalkingOnClouds">
+            <summary>Walking on clouds</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TeamSpirit.ParadiseOnEarth">
+            <summary>Paradise on Earth!</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity">
+            <summary>
+            Supporters popularity levels.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.Murderous">
+            <summary>Murderous</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.Furious">
+            <summary>Furious</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.Irritated">
+            <summary>Irritated</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.Calm">
+            <summary>Calm</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.Content">
+            <summary>Content</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.Satisfied">
+            <summary>Satisfied</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.Delirious">
+            <summary>Delirious</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.HighOnLife">
+            <summary>High on life</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.DancingInTheStreets">
+            <summary>Dancing in the streets</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupportersPopularity.SendingYouLovePoems">
+            <summary>Sending you love poems</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.SelfConfidence">
+            <summary>
+            Self confidence levels.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.NonExistent">
+            <summary>Non-existent</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.Disastrous">
+            <summary>Disastrous</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.Wretched">
+            <summary>Wretched</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.Poor">
+            <summary>Poor</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.Decent">
+            <summary>Decent</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.Strong">
+            <summary>Strong</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.Wonderful">
+            <summary>Wonderful</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.SlightlyExaggerated">
+            <summary>Slightly exaggerated</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.Exaggerated">
+            <summary>Exaggerated</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SelfConfidence.CompletelyExaggerated">
+            <summary>Completely exaggerated</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.SupporterTier">
+            <summary>
+            Supporter tier types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupporterTier.Silver">
+            <summary>Silver</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupporterTier.Gold">
+            <summary>Gold</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupporterTier.Platinum">
+            <summary>Platinum</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.SupporterTier.Diamond">
+            <summary>Diamond</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.TrainingType">
+            <summary>
+            Training types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.General">
+            <summary>General (deprecated)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.Stamina">
+            <summary>Stamina (deprecated)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.SetPieces">
+            <summary>Set pieces</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.Defending">
+            <summary>Defending</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.Scoring">
+            <summary>Scoring</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.Winger">
+            <summary>Winger</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.ScoringAndSetPieces">
+            <summary>Scoring and set pieces</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.Passing">
+            <summary>Passing</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.Playmaking">
+            <summary>Playmaking</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.Keeper">
+            <summary>Keeper</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.PassingDefendersMidfielders">
+            <summary>Passing (defenders and midfielders)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.DefendingDefendersMidfielders">
+            <summary>Defending (defenders and midfielders)</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.TrainingType.WingerAttackers">
+            <summary>Winger (winger and attackers)</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Enums.CoachModifier">
+            <summary>
+            Coach modifier levels.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive100">
+            <summary>100% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive90">
+            <summary>90% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive80">
+            <summary>80% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive70">
+            <summary>70% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive60">
+            <summary>60% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive50">
+            <summary>50% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive40">
+            <summary>40% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive30">
+            <summary>30% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive20">
+            <summary>20% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Defensive10">
+            <summary>10% defensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Neutral">
+            <summary>Neutral</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive10">
+            <summary>10% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive20">
+            <summary>20% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive30">
+            <summary>30% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive40">
+            <summary>40% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive50">
+            <summary>50% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive60">
+            <summary>60% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive70">
+            <summary>70% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive80">
+            <summary>80% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive90">
+            <summary>90% offensive</summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Enums.CoachModifier.Offensive100">
+            <summary>100% offensive</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsExtensions">
+            <summary>
+            Extension methods for registering Achievements file support.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsExtensions.AddAchievementsFile(i28511.Hattrick.ApiTrick.IHattrickApiBuilder)">
+            <summary>
+            Adds Achievements file support to the Hattrick API builder.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement">
+            <summary>
+            Represents a Hattrick achievement.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.AchievementTypeId">
+            <summary>
+            The unique achievement type identifier.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.AchievementTitle">
+            <summary>
+            The title of the achievement.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.AchievementText">
+            <summary>
+            The description of the achievement.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.CategoryId">
+            <summary>
+            The category this achievement belongs to.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.EventDate">
+            <summary>
+            The date when the achievement was awarded.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.Points">
+            <summary>
+            Points awarded for this achievement.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.MultiLevel">
+            <summary>
+            Whether this achievement has multiple levels.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.Rank">
+            <summary>
+            The user's current rank in this achievement (1 = best possible).
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.Achievement.NumberOfEvents">
+            <summary>
+            Global number of users who have been awarded this achievement.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsData">
+            <summary>
+            Container for user achievements data.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsData.MaxPoints">
+            <summary>
+            The maximum number of points a user can currently achieve.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsData.Achievements">
+            <summary>
+            The list of achievements.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType">
+            <summary>
+            Achievement category types.
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.Hidden">
+            <summary>
+            Hidden or special category
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.Ranking">
+            <summary>
+            Ranking achievements
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.Team">
+            <summary>
+            Team achievements
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.Matches">
+            <summary>
+            Match achievements
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.Manager">
+            <summary>
+            Manager achievements
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.SpecialAwards">
+            <summary>
+            Special awards
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.Continental">
+            <summary>
+            Continental achievements
+            </summary>
+        </member>
+        <member name="F:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementCategoryType.Arena">
+            <summary>
+            Arena/Tournament achievements
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsProvider">
+            <summary>
+            Default implementation of the achievements provider.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsProvider.#ctor(i28511.Hattrick.ApiTrick.IHattrickApiClient)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.Achievements.AchievementsProvider.GetAchievementsAsync(i28511.Hattrick.ApiTrick.Files.Achievements.GetAchievementsRequest,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.GetAchievementsRequest">
+            <summary>
+            Request for achievements data.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.GetAchievementsRequest.UserId">
+            <summary>
+            User ID to get achievements for. If null, returns achievements for the authenticated user.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.IAchievementsProvider">
+            <summary>
+            Provider for achievements data.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.Achievements.IAchievementsProvider.GetAchievementsAsync(i28511.Hattrick.ApiTrick.Files.Achievements.GetAchievementsRequest,System.Threading.CancellationToken)">
+            <summary>
+            Gets achievements for a user.
+            </summary>
+            <param name="request">The request parameters.</param>
+            <param name="cancellationToken">Cancellation token.</param>
+            <returns>The achievements data.</returns>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.V1_2.AchievementsParser">
+            <summary>
+            Parser for achievements XML version 1.2.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.Achievements.V1_2.AchievementsParser.Version">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.Achievements.V1_2.AchievementsParser.MapToDomain(i28511.Hattrick.ApiTrick.Files.Achievements.V1_2.AchievementsXml)">
+            <inheritdoc/>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.V1_2.AchievementsXml">
+            <summary>
+            XML root for achievements data (version 1.2).
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.V1_2.AchievementListXml">
+            <summary>
+            Container for achievement list.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.Achievements.V1_2.AchievementXml">
+            <summary>
+            XML model for a single achievement.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest">
+            <summary>
+            Request for team details data.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest.TeamId">
+            <summary>
+            Team ID to get details for. If null, returns details for the authenticated user's team.
+            teamID and userID generate the same result, except that ownerless teams 
+            can only be accessed if submitting a teamID.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest.UserId">
+            <summary>
+            User ID to get details for. If null and TeamId is also null, 
+            returns details for the authenticated user.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest.IncludeDomesticFlags">
+            <summary>
+            Whether or not the team's own country should be included in the flag collections.
+            Default: false
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest.IncludeFlags">
+            <summary>
+            Whether or not the flag collection should be provided.
+            Default: false
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest.IncludeSupporters">
+            <summary>
+            Whether or not the supported teams and the teams supporters should be included.
+            Default: false
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.ITeamDetailsProvider">
+            <summary>
+            Provider for team details data.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.TeamDetails.ITeamDetailsProvider.GetTeamDetailsAsync(i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest,System.Threading.CancellationToken)">
+            <summary>
+            Gets team details for a user or team.
+            </summary>
+            <param name="request">The request parameters.</param>
+            <param name="cancellationToken">Cancellation token.</param>
+            <returns>The team details data.</returns>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsExtensions">
+            <summary>
+            Extension methods for registering TeamDetails file support.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsExtensions.AddTeamDetailsFile(i28511.Hattrick.ApiTrick.IHattrickApiBuilder)">
+            <summary>
+            Adds TeamDetails file support to the Hattrick API builder.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsData">
+            <summary>
+            Complete team details data including user and team information.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsData.User">
+            <summary>User information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsData.Teams">
+            <summary>List of teams owned by the user.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo">
+            <summary>
+            User information including login details and manager status.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.UserId">
+            <summary>The globally unique user ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.Language">
+            <summary>User's language preference.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.SupporterTier">
+            <summary>Current supporter tier level.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.Loginname">
+            <summary>Username or nickname used in forums.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.Name">
+            <summary>User's personal name or 'HIDDEN'.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.ICQ">
+            <summary>User's ICQ number if any.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.SignupDate">
+            <summary>Date when the user signed up for Hattrick.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.ActivationDate">
+            <summary>Date when the user gained control of this team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.LastLoginDate">
+            <summary>Date when the user last logged in.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.HasManagerLicense">
+            <summary>Whether the user has received the manager license.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.UserInfo.NationalTeams">
+            <summary>National teams the user is involved with.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.LanguageInfo">
+            <summary>
+            Language information.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.LanguageInfo.LanguageId">
+            <summary>The globally unique language ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.LanguageInfo.LanguageName">
+            <summary>The language name.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.NationalTeamInfo">
+            <summary>
+            National team information.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.NationalTeamInfo.NationalTeamStaffType">
+            <summary>The staff type ID from the position the user has in the national team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.NationalTeamInfo.NationalTeamId">
+            <summary>The globally unique identifier of the national team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.NationalTeamInfo.NationalTeamName">
+            <summary>The name of the national team.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo">
+            <summary>
+            Complete team information including arena, league, and statistics.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.TeamId">
+            <summary>The globally unique team ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.TeamName">
+            <summary>The full team name.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.ShortTeamName">
+            <summary>The short team name.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.IsPrimaryClub">
+            <summary>Whether this is the user's primary team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.FoundedDate">
+            <summary>Date when club was founded.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.IsDeactivated">
+            <summary>Whether the team is deactivated and not part of the league system.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Arena">
+            <summary>Arena information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.League">
+            <summary>League information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Country">
+            <summary>Country information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Region">
+            <summary>Region information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Trainer">
+            <summary>Trainer (coach) information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.HomePage">
+            <summary>The home page URL that the team has specified.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.DressUri">
+            <summary>URI to an image representing the dress of the team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.DressAlternateUri">
+            <summary>URI to the alternate dress image.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.LeagueLevelUnit">
+            <summary>League level unit (series) information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.BotStatus">
+            <summary>Bot status information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Cup">
+            <summary>Cup status information if team is in a cup.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.PowerRating">
+            <summary>Power rating and rankings.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.FriendlyTeamId">
+            <summary>Opponent's team ID if a friendly is booked, 0 if not.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.NumberOfVictories">
+            <summary>Number of victories in a row (minimum 2).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.NumberOfUndefeated">
+            <summary>Number of undefeated matches in a row (minimum 2).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.TeamRank">
+            <summary>League rank based on level and position.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Fanclub">
+            <summary>Fan club information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.LogoUrl">
+            <summary>The logo URL that the team has specified.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.YouthTeamId">
+            <summary>Youth team ID (0 if none).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.YouthTeamName">
+            <summary>Youth team name.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.NumberOfVisits">
+            <summary>Number of visits in the latest day with at least one visit.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Guestbook">
+            <summary>Guestbook information (supporter only).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.PressAnnouncement">
+            <summary>Most recent press announcement (supporter only).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.TeamColors">
+            <summary>Team colors (supporter only).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Flags">
+            <summary>Acquired team flags.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.Trophies">
+            <summary>List of trophies won.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.SupportedTeams">
+            <summary>Teams that this user supports.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.MySupporters">
+            <summary>Teams that support this user.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.PossibleToChallengeMidweek">
+            <summary>Whether the team is possible to challenge for a mid-week friendly.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamInfo.PossibleToChallengeWeekend">
+            <summary>Whether the team is possible to challenge for a weekend friendly.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.ArenaInfo">
+            <summary>Arena information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.ArenaInfo.ArenaId">
+            <summary>The globally unique arena ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.ArenaInfo.ArenaName">
+            <summary>The arena name.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.LeagueInfo">
+            <summary>League information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.LeagueInfo.LeagueId">
+            <summary>The globally unique league ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.LeagueInfo.LeagueName">
+            <summary>The league name.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.CountryInfo">
+            <summary>Country information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CountryInfo.CountryId">
+            <summary>The globally unique country ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CountryInfo.CountryName">
+            <summary>The country name.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.RegionInfo">
+            <summary>Region information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.RegionInfo.RegionId">
+            <summary>The globally unique region ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.RegionInfo.RegionName">
+            <summary>The region name.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrainerInfo">
+            <summary>Trainer (coach) information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrainerInfo.PlayerId">
+            <summary>The globally unique player ID of the trainer.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.LeagueLevelUnitInfo">
+            <summary>League level unit (series) information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.LeagueLevelUnitInfo.LeagueLevelUnitId">
+            <summary>The globally unique league level unit ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.LeagueLevelUnitInfo.LeagueLevelUnitName">
+            <summary>The name of the league level unit.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.LeagueLevelUnitInfo.LeagueLevel">
+            <summary>The relative level, with 1 being the top series.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.BotStatusInfo">
+            <summary>Bot status information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.BotStatusInfo.IsBot">
+            <summary>Whether the team is currently a bot.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.BotStatusInfo.BotSince">
+            <summary>Date when the team was made a bot.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo">
+            <summary>Cup status information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.StillInCup">
+            <summary>Whether the team is still in the cup.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.CupId">
+            <summary>The globally unique cup ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.CupName">
+            <summary>The name of the cup.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.CupLeagueLevel">
+            <summary>League level for the cup (0 = National).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.CupLevel">
+            <summary>Level of the cup (1 = National/Divisional, 2 = Challenger, 3 = Consolation).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.CupLevelIndex">
+            <summary>Index of the cup (1 = Emerald, 2 = Ruby, 3 = Sapphire for Challenger).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.MatchRound">
+            <summary>Next round (or current if matches are ongoing).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.CupInfo.MatchRoundsLeft">
+            <summary>How many rounds are left in this cup.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.PowerRatingInfo">
+            <summary>Power rating and rankings information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PowerRatingInfo.GlobalRanking">
+            <summary>Global power rating ranking.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PowerRatingInfo.LeagueRanking">
+            <summary>League power rating ranking.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PowerRatingInfo.RegionRanking">
+            <summary>Region power rating ranking.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PowerRatingInfo.PowerRating">
+            <summary>The power rating value.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.FanclubInfo">
+            <summary>Fan club information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FanclubInfo.FanclubId">
+            <summary>The globally unique fan club ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FanclubInfo.FanclubName">
+            <summary>The name of the fan club.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FanclubInfo.FanclubSize">
+            <summary>The number of members in the fan club.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.GuestbookInfo">
+            <summary>Guestbook information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.GuestbookInfo.NumberOfGuestbookItems">
+            <summary>The number of postings in the team's guestbook.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementInfo">
+            <summary>Press announcement information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementInfo.Subject">
+            <summary>The subject text of the press announcement.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementInfo.Body">
+            <summary>The body of the press announcement.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementInfo.SendDate">
+            <summary>When the press announcement was submitted.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamColorsInfo">
+            <summary>Team colors information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamColorsInfo.BackgroundColor">
+            <summary>The background color from the club theme.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamColorsInfo.Color">
+            <summary>The matching text color.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.FlagsInfo">
+            <summary>Flags information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FlagsInfo.HomeFlags">
+            <summary>Acquired home flags.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FlagsInfo.AwayFlags">
+            <summary>Acquired away flags.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.FlagInfo">
+            <summary>Flag information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FlagInfo.LeagueId">
+            <summary>The league ID for this flag.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FlagInfo.LeagueName">
+            <summary>The league name for this flag.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.FlagInfo.CountryCode">
+            <summary>The country code for this flag.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo">
+            <summary>Trophy information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.TrophyTypeId">
+            <summary>Type ID for the trophy.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.TrophySeason">
+            <summary>The season the trophy was won.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.LeagueLevel">
+            <summary>The league level won.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.LeagueLevelUnitId">
+            <summary>The league level unit ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.LeagueLevelUnitName">
+            <summary>The name of the league level unit.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.GainedDate">
+            <summary>Date when the trophy was gained.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.ImageUrl">
+            <summary>URL to the trophy image.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.CupLeagueLevel">
+            <summary>League level of the cup (0 for main cups).</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.CupLevel">
+            <summary>Level of the cup.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.TrophyInfo.CupLevelIndex">
+            <summary>Index of the cup.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamsInfo">
+            <summary>Supported teams information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamsInfo.TotalItems">
+            <summary>Total number of supported teams.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamsInfo.MaxItems">
+            <summary>Maximum items that can be shown.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamsInfo.Teams">
+            <summary>List of supported teams.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo">
+            <summary>Supported team information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.UserId">
+            <summary>User ID of the supported team owner.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.LoginName">
+            <summary>Login name of the supported team owner.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.TeamId">
+            <summary>Team ID of the supported team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.TeamName">
+            <summary>Name of the supported team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.LeagueId">
+            <summary>League ID of the supported team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.LeagueName">
+            <summary>League name of the supported team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.LeagueLevelUnitId">
+            <summary>League level unit ID of the supported team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.LeagueLevelUnitName">
+            <summary>League level unit name of the supported team.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.LastMatch">
+            <summary>Last match information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.NextMatch">
+            <summary>Next match information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupportedTeamInfo.PressAnnouncement">
+            <summary>Most recent press announcement.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo">
+            <summary>Match summary information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.MatchId">
+            <summary>The globally unique match ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.MatchDate">
+            <summary>The match date.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.HomeTeamId">
+            <summary>Home team ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.HomeTeamName">
+            <summary>Home team name.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.HomeGoals">
+            <summary>Home team goals scored.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.AwayTeamId">
+            <summary>Away team ID.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.AwayTeamName">
+            <summary>Away team name.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MatchSummaryInfo.AwayGoals">
+            <summary>Away team goals scored.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementSummaryInfo">
+            <summary>Press announcement summary information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementSummaryInfo.SendDate">
+            <summary>When the press announcement was sent.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementSummaryInfo.Subject">
+            <summary>The subject of the press announcement.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.PressAnnouncementSummaryInfo.Body">
+            <summary>The body of the press announcement.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.MySupportersInfo">
+            <summary>My supporters information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MySupportersInfo.TotalItems">
+            <summary>Total number of supporters.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MySupportersInfo.MaxItems">
+            <summary>Maximum items that can be shown.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.MySupportersInfo.Teams">
+            <summary>List of supporter teams.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo">
+            <summary>Supporter team information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.UserId">
+            <summary>User ID of the supporter.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.LoginName">
+            <summary>Login name of the supporter.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.TeamId">
+            <summary>Team ID of the supporter.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.TeamName">
+            <summary>Team name of the supporter.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.LeagueId">
+            <summary>League ID of the supporter.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.LeagueName">
+            <summary>League name of the supporter.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.LeagueLevelUnitId">
+            <summary>League level unit ID of the supporter.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.SupporterTeamInfo.LeagueLevelUnitName">
+            <summary>League level unit name of the supporter.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsProvider">
+            <summary>
+            Default implementation of the team details provider.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsProvider.#ctor(i28511.Hattrick.ApiTrick.IHattrickApiClient)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.TeamDetails.TeamDetailsProvider.GetTeamDetailsAsync(i28511.Hattrick.ApiTrick.Files.TeamDetails.GetTeamDetailsRequest,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Files.TeamDetails.V3_7.TeamDetailsParser">
+            <summary>
+            Parser for team details XML version 3.7.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Files.TeamDetails.V3_7.TeamDetailsParser.Version">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Files.TeamDetails.V3_7.TeamDetailsParser.MapToDomain(i28511.Hattrick.ApiTrick.Files.TeamDetails.V3_7.TeamDetailsXml)">
+            <inheritdoc/>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.IHattrickApiClient">
+            <summary>
+            Main client for interacting with the Hattrick CHPP API.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.IHattrickApiClient.ExecuteAsync``1(i28511.Hattrick.ApiTrick.Core.HattrickRequest,System.Threading.CancellationToken)">
+            <summary>
+            Executes a request to the Hattrick API.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.HattrickApiClient">
+            <summary>
+            Default implementation of the Hattrick API client.
+            NOTE: This is a stub - requires i28511.Hattrick.OAuth package to be fully functional
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.HattrickApiClient.#ctor(System.Net.Http.HttpClient,Microsoft.Extensions.Options.IOptions{i28511.Hattrick.ApiTrick.HattrickApiOptions},i28511.Hattrick.ApiTrick.Versioning.IVersionRegistry,System.IServiceProvider)">
+            <summary>Creates a new Hattrick API client.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.HattrickApiClient.ExecuteAsync``1(i28511.Hattrick.ApiTrick.Core.HattrickRequest,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper">
+            <summary>
+            Internal XML wrapper for Hattrick API responses.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper.FileName">
+            <summary>The file name from the response.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper.Version">
+            <summary>The API version from the response.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper.UserId">
+            <summary>The user ID associated with the request.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper.FetchedDateString">
+            <summary>The fetched date as a string.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper.FetchedDate">
+            <summary>When the data was fetched.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper.ErrorXml">
+            <summary>Error XML if present.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ResponseWrapper.Error">
+            <summary>Parsed error information.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ErrorXml.Message">
+            <summary>The error message.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ErrorXml.Code">
+            <summary>The error code.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ErrorXml.Guid">
+            <summary>Error GUID for tracking.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ErrorXml.Server">
+            <summary>Server that generated the error.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ErrorXml.Request">
+            <summary>The request that caused the error.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiClient.ErrorXml.LineNumber">
+            <summary>Line number where error occurred.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.HattrickApiOptions">
+            <summary>
+            Configuration options for the Hattrick API client.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiOptions.BaseUrl">
+            <summary>
+            The base URL for Hattrick CHPP API.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiOptions.ConsumerKey">
+            <summary>
+            OAuth consumer key.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiOptions.ConsumerSecret">
+            <summary>
+            OAuth consumer secret.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiOptions.RequestTimeout">
+            <summary>
+            Default timeout for HTTP requests.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiOptions.EnableRetries">
+            <summary>
+            Whether to enable automatic retries on transient failures.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiOptions.MaxRetryAttempts">
+            <summary>
+            Maximum number of retry attempts.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiOptions.ValidateXmlSchema">
+            <summary>
+            Whether to validate XML schemas.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.HattrickOAuthProvider">
+            <summary>
+            OAuth 1.0a provider for Hattrick CHPP API.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.HattrickOAuthProvider.#ctor(System.Net.Http.HttpClient,Microsoft.Extensions.Options.IOptions{i28511.Hattrick.ApiTrick.HattrickApiOptions})">
+            <summary>
+            Initializes a new instance of the OAuth provider.
+            </summary>
+            <param name="httpClient">HTTP client for making requests.</param>
+            <param name="options">Hattrick API options.</param>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.HattrickOAuthProvider.GetRequestTokenAsync(System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.HattrickOAuthProvider.GetAccessTokenAsync(System.String,System.String,System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.HattrickOAuthProvider.GetAuthorizationUrl(System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.IOAuthProvider">
+            <summary>
+            Provides OAuth 1.0a authentication for Hattrick API.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.IOAuthProvider.GetRequestTokenAsync(System.Threading.CancellationToken)">
+            <summary>
+            Gets a request token from Hattrick.
+            </summary>
+            <param name="ct">Cancellation token.</param>
+            <returns>Request token and secret.</returns>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.IOAuthProvider.GetAccessTokenAsync(System.String,System.String,System.String,System.Threading.CancellationToken)">
+            <summary>
+            Exchanges a request token for an access token.
+            </summary>
+            <param name="requestToken">The request token.</param>
+            <param name="requestTokenSecret">The request token secret.</param>
+            <param name="verifier">The verification code from Hattrick.</param>
+            <param name="ct">Cancellation token.</param>
+            <returns>Access token and secret.</returns>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.IOAuthProvider.GetAuthorizationUrl(System.String)">
+            <summary>
+            Gets the authorization URL where the user should authenticate.
+            </summary>
+            <param name="requestToken">The request token.</param>
+            <returns>Authorization URL.</returns>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Parsing.BaseXmlParser`2">
+            <summary>
+            Base class for XML parsers that use System.Xml.Serialization.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.BaseXmlParser`2.#ctor">
+            <summary>Initializes a new instance of the parser.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Parsing.BaseXmlParser`2.Version">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.BaseXmlParser`2.ParseAsync(System.IO.Stream,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.BaseXmlParser`2.DeserializeXmlAsync(System.IO.Stream,System.Threading.CancellationToken)">
+            <summary>
+            Deserializes the XML stream into the XML model.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.BaseXmlParser`2.MapToDomain(`0)">
+            <summary>
+            Maps the XML model to the domain model.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Parsing.XmlParsingExtensions">
+            <summary>
+            Helper extensions for XML parsing.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.XmlParsingExtensions.ToNullableDateTime(System.String)">
+            <summary>
+            Converts a string to a nullable DateTime using Hattrick's format.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.XmlParsingExtensions.ToDateTime(System.String)">
+            <summary>
+            Converts a string to a DateTime using Hattrick's format.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.XmlParsingExtensions.ToBoolean(System.String)">
+            <summary>
+            Converts a string to a boolean (handles "True"/"False" strings).
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.XmlParsingExtensions.ToEnum``1(System.Int32,``0)">
+            <summary>
+            Safely converts an enum value with fallback.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Parsing.XmlParsingExtensions.ToUri(System.String)">
+            <summary>
+            Safely parses a URI string.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.ServiceCollectionExtensions">
+            <summary>
+            Extension methods for configuring Hattrick API services.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.ServiceCollectionExtensions.AddHattrickApiTrick(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Action{i28511.Hattrick.ApiTrick.HattrickApiOptions})">
+            <summary>
+            Adds Hattrick API client services to the service collection.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.ServiceCollectionExtensions.WithOAuth(i28511.Hattrick.ApiTrick.IHattrickApiBuilder,System.String,System.String)">
+            <summary>Configures OAuth credentials.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.ServiceCollectionExtensions.AddFileProvider``2(i28511.Hattrick.ApiTrick.IHattrickApiBuilder)">
+            <summary>Registers a file provider.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.ServiceCollectionExtensions.AddParser``2(i28511.Hattrick.ApiTrick.IHattrickApiBuilder)">
+            <summary>Registers a versioned parser.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.ServiceCollectionExtensions.RegisterFileVersion(i28511.Hattrick.ApiTrick.IHattrickApiBuilder,System.String,System.String[])">
+            <summary>Registers file version information.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.IHattrickApiBuilder">
+            <summary>
+            Builder for configuring Hattrick API services.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.IHattrickApiBuilder.Services">
+            <summary>The service collection.</summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.HattrickApiBuilder.Services">
+            <summary>The service collection.</summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.TokenCache">
+            <summary>
+            Simple file-based cache for OAuth tokens.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.TokenCache.#ctor(System.String)">
+            <summary>
+            Initializes a new token cache.
+            </summary>
+            <param name="cacheFilePath">Optional custom cache file path.</param>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.TokenCache.SaveTokens(System.String,System.String)">
+            <summary>
+            Saves tokens to cache.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.TokenCache.LoadTokens">
+            <summary>
+            Loads tokens from cache.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.TokenCache.ClearTokens">
+            <summary>
+            Clears the token cache.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Versioning.FileVersionInfo">
+            <summary>
+            Represents a file version configuration.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Versioning.FileVersionInfo.FileName">
+            <summary>
+            The file name (e.g., "matchdetails").
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Versioning.FileVersionInfo.Versions">
+            <summary>
+            Available versions in descending order (newest first).
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Versioning.FileVersionInfo.LatestVersion">
+            <summary>
+            The default/latest version.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Versioning.IVersionRegistry">
+            <summary>
+            Registry for file versions and their configurations.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.IVersionRegistry.GetVersionInfo(System.String)">
+            <summary>
+            Gets version information for a file.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.IVersionRegistry.ResolveVersion(System.String,System.String)">
+            <summary>
+            Resolves the version to use for a request.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.IVersionRegistry.IsVersionSupported(System.String,System.String)">
+            <summary>
+            Checks if a version exists for a file.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.IVersionRegistry.RegisterFile(i28511.Hattrick.ApiTrick.Versioning.FileVersionInfo)">
+            <summary>
+            Registers a new file version configuration.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Versioning.VersionRegistry">
+            <summary>
+            Default implementation of version registry.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.VersionRegistry.GetVersionInfo(System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.VersionRegistry.ResolveVersion(System.String,System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.VersionRegistry.IsVersionSupported(System.String,System.String)">
+            <inheritdoc/>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.VersionRegistry.RegisterFile(i28511.Hattrick.ApiTrick.Versioning.FileVersionInfo)">
+            <inheritdoc/>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Versioning.IVersionedParser`1">
+            <summary>
+            Marker interface for version-specific parsers.
+            </summary>
+        </member>
+        <member name="P:i28511.Hattrick.ApiTrick.Versioning.IVersionedParser`1.Version">
+            <summary>
+            The version this parser handles.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.IVersionedParser`1.ParseAsync(System.IO.Stream,System.Threading.CancellationToken)">
+            <summary>
+            Parses the XML stream into a domain model.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Versioning.IParserFactory`1">
+            <summary>
+            Factory for creating version-specific parsers.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.IParserFactory`1.GetParser(System.String)">
+            <summary>
+            Gets a parser for the specified version.
+            </summary>
+        </member>
+        <member name="T:i28511.Hattrick.ApiTrick.Versioning.ParserFactory`1">
+            <summary>
+            Default parser factory implementation using dependency injection.
+            </summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.ParserFactory`1.#ctor(System.Collections.Generic.IEnumerable{i28511.Hattrick.ApiTrick.Versioning.IVersionedParser{`0}})">
+            <summary>Creates a new parser factory.</summary>
+        </member>
+        <member name="M:i28511.Hattrick.ApiTrick.Versioning.ParserFactory`1.GetParser(System.String)">
+            <inheritdoc/>
+        </member>
+    </members>
+</doc>

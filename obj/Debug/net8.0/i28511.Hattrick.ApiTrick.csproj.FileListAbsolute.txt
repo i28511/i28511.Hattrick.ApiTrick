@@ -1,0 +1,14 @@
+C:\R\i28511.Hattrick.ApiTrick\bin\Debug\net8.0\i28511.Hattrick.ApiTrick.deps.json
+C:\R\i28511.Hattrick.ApiTrick\bin\Debug\net8.0\i28511.Hattrick.ApiTrick.dll
+C:\R\i28511.Hattrick.ApiTrick\bin\Debug\net8.0\i28511.Hattrick.ApiTrick.pdb
+C:\R\i28511.Hattrick.ApiTrick\bin\Debug\net8.0\i28511.Hattrick.ApiTrick.xml
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.csproj.AssemblyReference.cache
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.GeneratedMSBuildEditorConfig.editorconfig
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.AssemblyInfoInputs.cache
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.AssemblyInfo.cs
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.csproj.CoreCompileInputs.cache
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.dll
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\refint\i28511.Hattrick.ApiTrick.dll
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.xml
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\i28511.Hattrick.ApiTrick.pdb
+C:\R\i28511.Hattrick.ApiTrick\obj\Debug\net8.0\ref\i28511.Hattrick.ApiTrick.dll
