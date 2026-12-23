@@ -1,5 +1,8 @@
 using i28511.Hattrick.ApiTrick.Versioning;
+using i28511.Hattrick.OAuth.Configuration;
+using i28511.Hattrick.OAuth.Extensions;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 
 namespace i28511.Hattrick.ApiTrick;
@@ -25,6 +28,18 @@ public static class ServiceCollectionExtensions
         }
 
         services.TryAddSingleton<IVersionRegistry, VersionRegistry>();
+
+        // Request signing comes from i28511.Hattrick.OAuth, fed by the ApiTrick options
+        // (also when they are set later with WithOAuth).
+        services.AddHattrickOAuth(_ => { }).Build();
+        services.AddOptions<HattrickOAuthOptions>()
+            .Configure<IOptions<HattrickApiOptions>>((oauth, api) =>
+            {
+                oauth.ConsumerKey = api.Value.ConsumerKey;
+                oauth.ConsumerSecret = api.Value.ConsumerSecret;
+                oauth.ChppXmlUrl = new Uri(api.Value.BaseUrl);
+                oauth.RequestTimeout = api.Value.RequestTimeout;
+            });
         
         services.AddHttpClient<IHattrickApiClient, HattrickApiClient>(client =>
         {
@@ -35,8 +50,8 @@ public static class ServiceCollectionExtensions
             AutomaticDecompression = System.Net.DecompressionMethods.GZip | System.Net.DecompressionMethods.Deflate
         });
 
-        // Register OAuth provider
-        services.AddHttpClient<IOAuthProvider, HattrickOAuthProvider>();
+        // The OAuth flow (request token, access token, check, invalidate) is IOAuthService
+        // from i28511.Hattrick.OAuth, registered above.
 
         return new HattrickApiBuilder(services);
     }    /// <summary>Configures OAuth credentials.</summary>

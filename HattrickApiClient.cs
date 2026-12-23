@@ -1,8 +1,10 @@
+using System.Globalization;
+using System.Reflection;
 using System.Xml;
 using System.Xml.Serialization;
-using System.Security.Cryptography;
-using System.Text;
 using i28511.Hattrick.ApiTrick.Versioning;
+using i28511.Hattrick.OAuth.Abstractions;
+using i28511.Hattrick.OAuth.Models;
 using Microsoft.Extensions.Options;
 
 namespace i28511.Hattrick.ApiTrick;
@@ -21,26 +23,30 @@ public interface IHattrickApiClient
 }
 
 /// <summary>
-/// Default implementation of the Hattrick API client.
-/// NOTE: This is a stub - requires i28511.Hattrick.OAuth package to be fully functional
+/// Default implementation of the Hattrick API client. Requests are signed by
+/// <see cref="IChppRequestSigner"/> from the i28511.Hattrick.OAuth package.
 /// </summary>
 public sealed class HattrickApiClient : IHattrickApiClient
 {
     private readonly HttpClient _httpClient;
     private readonly HattrickApiOptions _options;
     private readonly IVersionRegistry _versionRegistry;
-    private readonly IServiceProvider _serviceProvider;    /// <summary>Creates a new Hattrick API client.</summary>
+    private readonly IServiceProvider _serviceProvider;
+    private readonly IChppRequestSigner _requestSigner;
 
+    /// <summary>Creates a new Hattrick API client.</summary>
     public HattrickApiClient(
         HttpClient httpClient,
         IOptions<HattrickApiOptions> options,
         IVersionRegistry versionRegistry,
-        IServiceProvider serviceProvider)
+        IServiceProvider serviceProvider,
+        IChppRequestSigner requestSigner)
     {
         _httpClient = httpClient ?? throw new ArgumentNullException(nameof(httpClient));
         _options = options?.Value ?? throw new ArgumentNullException(nameof(options));
         _versionRegistry = versionRegistry ?? throw new ArgumentNullException(nameof(versionRegistry));
         _serviceProvider = serviceProvider ?? throw new ArgumentNullException(nameof(serviceProvider));
+        _requestSigner = requestSigner ?? throw new ArgumentNullException(nameof(requestSigner));
 
         _httpClient.Timeout = _options.RequestTimeout;
     }    /// <inheritdoc/>
@@ -52,11 +58,9 @@ public sealed class HattrickApiClient : IHattrickApiClient
         ArgumentNullException.ThrowIfNull(request);
 
         var version = _versionRegistry.ResolveVersion(request.FileName, request.Version);
-        var url = BuildRequestUrl(request, version);
-        
-        // Sign the request with OAuth
-        var signedRequest = SignRequest(url, request);
-        var response = await _httpClient.SendAsync(signedRequest, cancellationToken);
+
+        using var signedRequest = CreateSignedRequest(request, version);
+        using var response = await _httpClient.SendAsync(signedRequest, cancellationToken);
         response.EnsureSuccessStatusCode();
 
         await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken);
@@ -93,36 +97,54 @@ public sealed class HattrickApiClient : IHattrickApiClient
         };
     }
 
-    private string BuildRequestUrl(HattrickRequest request, string version)
+    /// <summary>Builds the signed CHPP request for <paramref name="request"/>.</summary>
+    internal HttpRequestMessage CreateSignedRequest(HattrickRequest request, string version)
     {
-        var uriBuilder = new UriBuilder(_options.BaseUrl);
-        var query = QueryStringHelper.ParseQueryString(uriBuilder.Query);
-        
-        query["file"] = request.FileName;
-        query["version"] = version;
+        var parameters = new Dictionary<string, string?>(StringComparer.Ordinal)
+        {
+            ["version"] = version
+        };
 
-        AddRequestParameters(request, query);
+        foreach (var (name, value) in GetQueryParameters(request))
+        {
+            parameters[name] = value;
+        }
 
-        // Use the QueryStringHelper to build the query string properly!
-        uriBuilder.Query = QueryStringHelper.BuildQueryString(query);
-        return uriBuilder.ToString();
+        return _requestSigner.CreateRequest(
+            request.FileName,
+            parameters,
+            new OAuthAccessToken(request.AccessToken, request.AccessTokenSecret));
     }
 
-    private static void AddRequestParameters(HattrickRequest request, Dictionary<string, string> query)
+    /// <summary>
+    /// Reads the properties marked with <see cref="QueryParameterAttribute"/>. The name is the attribute's
+    /// <see cref="QueryParameterAttribute.Name"/> or the property name in camelCase. Booleans are sent as
+    /// <c>true</c>/<c>false</c> and numbers and dates with the invariant culture.
+    /// </summary>
+    internal static IEnumerable<KeyValuePair<string, string?>> GetQueryParameters(HattrickRequest request)
     {
-        var properties = request.GetType().GetProperties()
-            .Where(p => p.GetCustomAttributes(typeof(QueryParameterAttribute), true).Any());
-
-        foreach (var prop in properties)
+        foreach (var property in request.GetType().GetProperties())
         {
-            var value = prop.GetValue(request);
-            if (value is not null)
+            var attribute = property.GetCustomAttribute<QueryParameterAttribute>(inherit: true);
+            if (attribute is null)
             {
-                var paramName = char.ToLowerInvariant(prop.Name[0]) + prop.Name[1..];
-                query[paramName] = value.ToString()!;
+                continue;
             }
+
+            var name = attribute.Name ?? char.ToLowerInvariant(property.Name[0]) + property.Name[1..];
+            yield return new(name, FormatValue(property.GetValue(request)));
         }
     }
+
+    private static string? FormatValue(object? value) => value switch
+    {
+        null => null,
+        bool b => b ? "true" : "false",
+        DateTime d => d.ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture),
+        Enum e => Convert.ToInt64(e, CultureInfo.InvariantCulture).ToString(CultureInfo.InvariantCulture),
+        IFormattable f => f.ToString(null, CultureInfo.InvariantCulture),
+        _ => value.ToString()
+    };
 
     private static Task<ResponseWrapper> DeserializeWrapperAsync(Stream stream, CancellationToken cancellationToken)
     {
@@ -192,79 +214,9 @@ public sealed class HattrickApiClient : IHattrickApiClient
             Request = ErrorXml.Request,
             LineNumber = ErrorXml.LineNumber == 0 ? null : ErrorXml.LineNumber
         };
-    }    private HttpRequestMessage SignRequest(string url, HattrickRequest request)
-    {
-        var uri = new Uri(url);
-        var baseUrl = $"{uri.Scheme}://{uri.Host}{uri.AbsolutePath}";
-        
-        // Use case-sensitive dictionary for OAuth
-        var parameters = new Dictionary<string, string>(StringComparer.Ordinal)
-        {
-            ["oauth_consumer_key"] = _options.ConsumerKey,
-            ["oauth_nonce"] = Guid.NewGuid().ToString("N"),
-            ["oauth_signature_method"] = "HMAC-SHA1",
-            ["oauth_timestamp"] = DateTimeOffset.UtcNow.ToUnixTimeSeconds().ToString(),
-            ["oauth_token"] = request.AccessToken,
-            ["oauth_version"] = "1.0"
-        };
-
-        // Parse query string - DON'T decode yet, use raw values
-        if (!string.IsNullOrEmpty(uri.Query))
-        {
-            var query = uri.Query.TrimStart('?');
-            foreach (var pair in query.Split('&'))
-            {
-                var parts = pair.Split('=', 2);
-                if (parts.Length == 2)
-                {
-                    // Store the already-encoded value
-                    parameters[parts[0]] = parts[1];
-                }
-            }
-        }
-
-        var signature = GenerateOAuthSignature("GET", baseUrl, parameters, 
-            _options.ConsumerSecret, request.AccessTokenSecret);
-
-        // Build auth header with ONLY oauth parameters
-        var authHeader = BuildOAuthHeader(new Dictionary<string, string>(StringComparer.Ordinal)
-        {
-            ["oauth_consumer_key"] = _options.ConsumerKey,
-            ["oauth_nonce"] = parameters["oauth_nonce"],
-            ["oauth_signature"] = signature,
-            ["oauth_signature_method"] = "HMAC-SHA1",
-            ["oauth_timestamp"] = parameters["oauth_timestamp"],
-            ["oauth_token"] = request.AccessToken,
-            ["oauth_version"] = "1.0"
-        });
-
-        var httpRequest = new HttpRequestMessage(HttpMethod.Get, url);
-        httpRequest.Headers.Add("Authorization", authHeader);
-        return httpRequest;
     }
 
-    private static string GenerateOAuthSignature(string method, string url, 
-        Dictionary<string, string> parameters, string consumerSecret, string tokenSecret)
-    {
-        var sortedParams = string.Join("&", parameters.OrderBy(p => p.Key)
-            .Select(p => $"{Uri.EscapeDataString(p.Key)}={Uri.EscapeDataString(p.Value)}"));
-        
-        var signatureBase = $"{method}&{Uri.EscapeDataString(url)}&{Uri.EscapeDataString(sortedParams)}";
-        var signingKey = $"{Uri.EscapeDataString(consumerSecret)}&{Uri.EscapeDataString(tokenSecret)}";
-        
-        using var hmac = new HMACSHA1(Encoding.ASCII.GetBytes(signingKey));
-        return Convert.ToBase64String(hmac.ComputeHash(Encoding.ASCII.GetBytes(signatureBase)));
-    }
-
-    private static string BuildOAuthHeader(Dictionary<string, string> parameters)
-    {
-        var oauthParams = string.Join(", ", parameters.OrderBy(p => p.Key)
-            .Select(p => $"{Uri.EscapeDataString(p.Key)}=\"{Uri.EscapeDataString(p.Value)}\""));
-        return $"OAuth {oauthParams}";
-    }
-
-
-
+    /// <summary>Error element of a Hattrick API response.</summary>
     public sealed class ErrorXml
     {
         /// <summary>The error message.</summary>

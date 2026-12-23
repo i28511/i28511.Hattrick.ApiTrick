@@ -1,4 +1,4 @@
-﻿namespace i28511.Hattrick.ApiTrick.Files.TeamDetails;
+namespace i28511.Hattrick.ApiTrick.Files.TeamDetails;
 
 /// <summary>
 /// Request for team details data.
@@ -12,34 +12,34 @@ public sealed record GetTeamDetailsRequest : HattrickRequest
     /// teamID and userID generate the same result, except that ownerless teams 
     /// can only be accessed if submitting a teamID.
     /// </summary>
-    [QueryParameter]
+    [QueryParameter("teamID")]
     public int? TeamId { get; init; }
 
     /// <summary>
     /// User ID to get details for. If null and TeamId is also null, 
     /// returns details for the authenticated user.
     /// </summary>
-    [QueryParameter]
+    [QueryParameter("userID")]
     public int? UserId { get; init; }
 
     /// <summary>
     /// Whether or not the team's own country should be included in the flag collections.
     /// Default: false
     /// </summary>
-    [QueryParameter]
+    [QueryParameter("includeDomesticFlags")]
     public bool? IncludeDomesticFlags { get; init; }
 
     /// <summary>
     /// Whether or not the flag collection should be provided.
     /// Default: false
     /// </summary>
-    [QueryParameter]
+    [QueryParameter("includeFlags")]
     public bool? IncludeFlags { get; init; }
 
     /// <summary>
     /// Whether or not the supported teams and the teams supporters should be included.
     /// Default: false
     /// </summary>
-    [QueryParameter]
+    [QueryParameter("includeSupporters")]
     public bool? IncludeSupporters { get; init; }
 }

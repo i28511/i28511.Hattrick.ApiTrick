@@ -1,4 +1,4 @@
-﻿namespace i28511.Hattrick.ApiTrick.Files.Achievements;
+namespace i28511.Hattrick.ApiTrick.Files.Achievements;
 
 /// <summary>
 /// Request for achievements data.
@@ -10,6 +10,6 @@ public sealed record GetAchievementsRequest : HattrickRequest
     /// <summary>
     /// User ID to get achievements for. If null, returns achievements for the authenticated user.
     /// </summary>
-    [QueryParameter]
+    [QueryParameter("userID")]
     public int? UserId { get; init; }
 }

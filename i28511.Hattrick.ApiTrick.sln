@@ -3,27 +3,52 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.4.33205.214
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "i28511.Hattrick.ApiTrick", "src\i28511.Hattrick.ApiTrick\i28511.Hattrick.ApiTrick.csproj", "{ADBA34BE-D810-4574-AE6D-16CEFCD8B4DE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "i28511.Hattrick.ApiTrick", "i28511.Hattrick.ApiTrick.csproj", "{EA550862-5705-4713-A070-DCBA03ADB851}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "i28511.Hattrick.ApiTrick.Impl", "src\i28511.Hattrick.ApiTric.Impl\i28511.Hattrick.ApiTrick.Impl.csproj", "{8A7ED27A-4D7A-43F9-BA19-A942B78762DF}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "i28511.Hattrick.ApiTrick.Tests", "tests\i28511.Hattrick.ApiTrick.Tests.csproj", "{DE947BF9-0FAC-461C-B020-496B38BD2A13}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
 		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{ADBA34BE-D810-4574-AE6D-16CEFCD8B4DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{ADBA34BE-D810-4574-AE6D-16CEFCD8B4DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{ADBA34BE-D810-4574-AE6D-16CEFCD8B4DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{ADBA34BE-D810-4574-AE6D-16CEFCD8B4DE}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8A7ED27A-4D7A-43F9-BA19-A942B78762DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8A7ED27A-4D7A-43F9-BA19-A942B78762DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8A7ED27A-4D7A-43F9-BA19-A942B78762DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8A7ED27A-4D7A-43F9-BA19-A942B78762DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Debug|x64.Build.0 = Debug|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Debug|x86.Build.0 = Debug|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Release|x64.ActiveCfg = Release|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Release|x64.Build.0 = Release|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Release|x86.ActiveCfg = Release|Any CPU
+		{EA550862-5705-4713-A070-DCBA03ADB851}.Release|x86.Build.0 = Release|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Debug|x64.Build.0 = Debug|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Debug|x86.Build.0 = Debug|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Release|x64.ActiveCfg = Release|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Release|x64.Build.0 = Release|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Release|x86.ActiveCfg = Release|Any CPU
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DE947BF9-0FAC-461C-B020-496B38BD2A13} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {4DF7B62D-BA88-488F-A083-3F780DA6FE3E}

@@ -147,4 +147,17 @@ public sealed class HattrickApiException : Exception
 [AttributeUsage(AttributeTargets.Property)]
 public sealed class QueryParameterAttribute : Attribute
 {
+    /// <summary>Uses the property name in camelCase as the parameter name.</summary>
+    public QueryParameterAttribute()
+    {
+    }
+
+    /// <summary>Uses <paramref name="name"/> as the parameter name, exactly as CHPP expects it (e.g. <c>teamID</c>).</summary>
+    public QueryParameterAttribute(string name)
+    {
+        Name = name;
+    }
+
+    /// <summary>The CHPP parameter name, or null to use the property name in camelCase.</summary>
+    public string? Name { get; }
 }
