@@ -75,6 +75,12 @@ public sealed class HattrickApiClient : IHattrickApiClient
 
         if (!response.IsSuccessStatusCode)
         {
+            // CHPP answers a write action the token has no extended permission for with HTTP 401.
+            if (response.StatusCode == HttpStatusCode.Unauthorized && request.RequiredScope is { } scope)
+            {
+                throw new InsufficientPermissionException(request.FileName, ActionTypeOf(request), scope);
+            }
+
             throw HttpError(request.FileName, response.StatusCode);
         }
 
@@ -83,9 +89,7 @@ public sealed class HattrickApiClient : IHattrickApiClient
 
         if (ReadError(root) is { } error)
         {
-            throw ChppWriteActions.IsPermissionError(error) && request.RequiredScope is { } scope
-                ? new InsufficientPermissionException(error, scope)
-                : new HattrickApiException(error);
+            throw new HattrickApiException(error);
         }
 
         return new HattrickResponse<TDomain>
@@ -167,6 +171,9 @@ public sealed class HattrickApiClient : IHattrickApiClient
         IFormattable f => f.ToString(null, CultureInfo.InvariantCulture),
         _ => value.ToString()
     };
+
+    private static string? ActionTypeOf(HattrickRequest request) =>
+        GetQueryParameters(request).FirstOrDefault(p => p.Key == "actionType").Value;
 
     private static HattrickApiException HttpError(string file, HttpStatusCode status)
     {

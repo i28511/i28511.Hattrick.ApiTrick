@@ -105,24 +105,23 @@ public class HattrickApiException : Exception
 }
 
 /// <summary>
-/// Thrown when Hattrick refuses a write action because the access token lacks the extended permission
-/// (<see cref="RequiredScope"/>). Authorize again requesting that scope.
+/// Thrown when Hattrick refuses a write action with HTTP 401: the access token lacks the extended permission
+/// the action needs (<see cref="RequiredScope"/>), or it was revoked. Authorize the user again requesting
+/// that scope (IOAuthService.BuildAuthorizeUrl with the scope), then retry.
 /// </summary>
 public sealed class InsufficientPermissionException : HattrickApiException
 {
-    /// <summary>Creates the exception for <paramref name="error"/> and the scope the action needs.</summary>
-    public InsufficientPermissionException(HattrickError error, OAuthScope requiredScope)
-        : base(error)
+    /// <summary>Creates the exception for a refused action that needs <paramref name="requiredScope"/>.</summary>
+    public InsufficientPermissionException(string file, string? actionType, OAuthScope requiredScope)
+        : base(HttpStatusCode.Unauthorized,
+            $"CHPP refused '{actionType ?? file}' on '{file}' (HTTP 401): the access token needs the extended " +
+            $"permission '{requiredScope.ToScopeString()}' (or it was revoked). Authorize again requesting that scope.")
     {
         RequiredScope = requiredScope;
     }
 
     /// <summary>The extended permission the action needs.</summary>
     public OAuthScope RequiredScope { get; }
-
-    /// <inheritdoc/>
-    public override string Message =>
-        $"{base.Message} (the access token needs the extended permission '{RequiredScope.ToScopeString()}')";
 }
 
 /// <summary>Marks a request property as a query string parameter.</summary>
