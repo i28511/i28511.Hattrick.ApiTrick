@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>youthleaguefixtures.xml</FileName>
+  <Version>1.0</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:45</FetchedDate>
+  <YouthLeagueID>792287</YouthLeagueID>
+  <YouthLeagueName>Barrabases Cup XV</YouthLeagueName>
+  <YouthLeagueType>3</YouthLeagueType>
+  <Season>32</Season>
+  <LastMatchRound>3</LastMatchRound>
+  <NrOfTeamsInLeague>4</NrOfTeamsInLeague>
+  <Matches>
+    <Match>
+      <MatchID>147576561</MatchID>
+      <MatchRound>1</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>3124539</HomeTeamID>
+        <HomeTeamName>Dinamo Draguseni 2</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000004</AwayTeamID>
+        <AwayTeamName>Example Youth</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-02 13:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>1</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>147576563</MatchID>
+      <MatchRound>1</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>2971426</HomeTeamID>
+        <HomeTeamName>Affori Seeds</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>3176587</AwayTeamID>
+        <AwayTeamName>ifike</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-02 13:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>147576564</MatchID>
+      <MatchRound>2</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>3124539</HomeTeamID>
+        <HomeTeamName>Dinamo Draguseni 2</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>2971426</AwayTeamID>
+        <AwayTeamName>Affori Seeds</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-09 13:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>1</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>147576573</MatchID>
+      <MatchRound>2</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1000004</HomeTeamID>
+        <HomeTeamName>Example Youth</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>3176587</AwayTeamID>
+        <AwayTeamName>ifike</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-09 13:00:00</MatchDate>
+      <HomeGoals>3</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>147576565</MatchID>
+      <MatchRound>3</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>2971426</HomeTeamID>
+        <HomeTeamName>Affori Seeds</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000004</AwayTeamID>
+        <AwayTeamName>Example Youth</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-16 13:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>147576566</MatchID>
+      <MatchRound>3</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>3176587</HomeTeamID>
+        <HomeTeamName>ifike</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>3124539</AwayTeamID>
+        <AwayTeamName>Dinamo Draguseni 2</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-16 13:00:00</MatchDate>
+      <HomeGoals>3</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>147576567</MatchID>
+      <MatchRound>4</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1000004</HomeTeamID>
+        <HomeTeamName>Example Youth</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>2971426</AwayTeamID>
+        <AwayTeamName>Affori Seeds</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-23 13:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>147576568</MatchID>
+      <MatchRound>4</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>3124539</HomeTeamID>
+        <HomeTeamName>Dinamo Draguseni 2</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>3176587</AwayTeamID>
+        <AwayTeamName>ifike</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-23 13:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>147576569</MatchID>
+      <MatchRound>5</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>2971426</HomeTeamID>
+        <HomeTeamName>Affori Seeds</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>3124539</AwayTeamID>
+        <AwayTeamName>Dinamo Draguseni 2</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-30 13:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>147576570</MatchID>
+      <MatchRound>5</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>3176587</HomeTeamID>
+        <HomeTeamName>ifike</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000004</AwayTeamID>
+        <AwayTeamName>Example Youth</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-30 13:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>147576571</MatchID>
+      <MatchRound>6</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>3176587</HomeTeamID>
+        <HomeTeamName>ifike</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>2971426</AwayTeamID>
+        <AwayTeamName>Affori Seeds</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-06 13:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>147576572</MatchID>
+      <MatchRound>6</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1000004</HomeTeamID>
+        <HomeTeamName>Example Youth</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>3124539</AwayTeamID>
+        <AwayTeamName>Dinamo Draguseni 2</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-06 13:00:00</MatchDate>
+    </Match>
+  </Matches>
+</HattrickData>

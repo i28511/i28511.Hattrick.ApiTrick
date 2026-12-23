@@ -1,0 +1,499 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>transfersteam.xml</FileName>
+  <Version>1.2</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:22</FetchedDate>
+  <Team>
+    <TeamID>1000002</TeamID>
+    <TeamName>Example FC</TeamName>
+    <ActivatedDate>2020-08-31 02:39:00</ActivatedDate>
+  </Team>
+  <Stats>
+    <TotalSumOfBuys>411914180</TotalSumOfBuys>
+    <TotalSumOfSales>431277800</TotalSumOfSales>
+    <NumberOfBuys>64</NumberOfBuys>
+    <NumberOfSales>91</NumberOfSales>
+  </Stats>
+  <Transfers>
+    <PageIndex>1</PageIndex>
+    <Pages>7</Pages>
+    <StartDate>2026-01-04 23:08:00</StartDate>
+    <EndDate>2026-12-07 22:43:00</EndDate>
+    <Transfer>
+      <TransferID>390956001</TransferID>
+      <Deadline>2026-12-07 22:43:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>1330000</Price>
+      <Player>
+        <PlayerID>447401386</PlayerID>
+        <PlayerName>Horia Pârâu</PlayerName>
+        <TSI>4940</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>772217</BuyerTeamID>
+        <BuyerTeamName>Eso a ti ...</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>390955990</TransferID>
+      <Deadline>2026-12-07 22:39:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>10000</Price>
+      <Player>
+        <PlayerID>440565440</PlayerID>
+        <PlayerName>Regino Torres</PlayerName>
+        <TSI>270</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>3420744</BuyerTeamID>
+        <BuyerTeamName>FC Slezský Baník Ostrava</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>390758198</TransferID>
+      <Deadline>2026-11-25 10:04:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>2450000</Price>
+      <Player>
+        <PlayerID>447401386</PlayerID>
+        <PlayerName>Horia Pârâu</PlayerName>
+        <TSI>5810</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1190527</SellerTeamID>
+        <SellerTeamName>F.C. Gloria Zalau</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>390754593</TransferID>
+      <Deadline>2026-11-24 23:58:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>10000</Price>
+      <Player>
+        <PlayerID>444552337</PlayerID>
+        <PlayerName>Giovanni Caldirola</PlayerName>
+        <TSI>1680</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1436971</BuyerTeamID>
+        <BuyerTeamName>U.D. BROONKO</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>390753485</TransferID>
+      <Deadline>2026-11-24 22:46:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>8330000</Price>
+      <Player>
+        <PlayerID>458381154</PlayerID>
+        <PlayerName>Jesús Ambrona</PlayerName>
+        <TSI>44440</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1086793</SellerTeamID>
+        <SellerTeamName>zrihan united</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>389231829</TransferID>
+      <Deadline>2026-09-12 15:31:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>170000</Price>
+      <Player>
+        <PlayerID>516206666</PlayerID>
+        <PlayerName>Mariano Brandão</PlayerName>
+        <TSI>930</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1156521</BuyerTeamID>
+        <BuyerTeamName>Samballerei Hattingen 2025</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>389020970</TransferID>
+      <Deadline>2026-08-31 03:00:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>10000</Price>
+      <Player>
+        <PlayerID>515903602</PlayerID>
+        <PlayerName>Marinho José Silva</PlayerName>
+        <TSI>720</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>3441275</BuyerTeamID>
+        <BuyerTeamName>Los Galritos</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388276173</TransferID>
+      <Deadline>2026-07-21 06:11:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>30294000</Price>
+      <Player>
+        <PlayerID>471461977</PlayerID>
+        <PlayerName>Sasha Poggiali</PlayerName>
+        <TSI>91640</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>999266</SellerTeamID>
+        <SellerTeamName>Traktor Eisenach</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388241879</TransferID>
+      <Deadline>2026-07-19 21:39:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>15160000</Price>
+      <Player>
+        <PlayerID>475250798</PlayerID>
+        <PlayerName>Christian Broell</PlayerName>
+        <TSI>65170</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>2340072</BuyerTeamID>
+        <BuyerTeamName>The Basilisks</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388164554</TransferID>
+      <Deadline>2026-07-16 21:33:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>5814000</Price>
+      <Player>
+        <PlayerID>459237792</PlayerID>
+        <PlayerName>Harold Gronemann</PlayerName>
+        <TSI>18070</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>2260373</BuyerTeamID>
+        <BuyerTeamName>CSD Unión Monobanda</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388164572</TransferID>
+      <Deadline>2026-07-16 21:33:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>10000</Price>
+      <Player>
+        <PlayerID>444573023</PlayerID>
+        <PlayerName>Paul Lagrène</PlayerName>
+        <TSI>790</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>3290360</BuyerTeamID>
+        <BuyerTeamName>The Equalizer</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388164566</TransferID>
+      <Deadline>2026-07-16 21:33:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>490000</Price>
+      <Player>
+        <PlayerID>444552337</PlayerID>
+        <PlayerName>Giovanni Caldirola</PlayerName>
+        <TSI>4280</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388164525</TransferID>
+      <Deadline>2026-07-16 21:32:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>1160000</Price>
+      <Player>
+        <PlayerID>454669385</PlayerID>
+        <PlayerName>Mathias Zach</PlayerName>
+        <TSI>14910</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388164505</TransferID>
+      <Deadline>2026-07-16 21:32:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>15250000</Price>
+      <Player>
+        <PlayerID>475254586</PlayerID>
+        <PlayerName>Lucjan Koszarski</PlayerName>
+        <TSI>69210</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>263769</BuyerTeamID>
+        <BuyerTeamName>Author Zabrze</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388164122</TransferID>
+      <Deadline>2026-07-16 21:27:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>180000</Price>
+      <Player>
+        <PlayerID>440565440</PlayerID>
+        <PlayerName>Regino Torres</PlayerName>
+        <TSI>1080</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388116211</TransferID>
+      <Deadline>2026-07-15 12:33:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>612000</Price>
+      <Player>
+        <PlayerID>512826177</PlayerID>
+        <PlayerName>Thomas Cruz</PlayerName>
+        <TSI>1420</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>2790719</SellerTeamID>
+        <SellerTeamName>A LA TIBIA F.C 2</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388072245</TransferID>
+      <Deadline>2026-07-14 04:27:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>500000</Price>
+      <Player>
+        <PlayerID>514054002</PlayerID>
+        <PlayerName>Ícaro Gabriel Alves</PlayerName>
+        <TSI>590</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>2505500</SellerTeamID>
+        <SellerTeamName>Urubu F.C.</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>388070348</TransferID>
+      <Deadline>2026-07-14 00:10:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>2650000</Price>
+      <Player>
+        <PlayerID>513902928</PlayerID>
+        <PlayerName>Tino Schüermann</PlayerName>
+        <TSI>750</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1858840</SellerTeamID>
+        <SellerTeamName>Banidos Futebol Clube</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>387620758</TransferID>
+      <Deadline>2026-06-23 22:06:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>70000</Price>
+      <Player>
+        <PlayerID>513599504</PlayerID>
+        <PlayerName>Gil Rui da Conceição</PlayerName>
+        <TSI>950</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>2718039</BuyerTeamID>
+        <BuyerTeamName>Sand-tastic</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>386475451</TransferID>
+      <Deadline>2026-04-18 23:55:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>500000</Price>
+      <Player>
+        <PlayerID>512165939</PlayerID>
+        <PlayerName>Infante Ribeiro</PlayerName>
+        <TSI>1270</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>2861210</BuyerTeamID>
+        <BuyerTeamName>FC Steaua11</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>385332333</TransferID>
+      <Deadline>2026-02-28 15:37:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>3050000</Price>
+      <Player>
+        <PlayerID>502921901</PlayerID>
+        <PlayerName>Jairo Leitão</PlayerName>
+        <TSI>1500</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1928768</BuyerTeamID>
+        <BuyerTeamName>Lech Pozznan</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>384913097</TransferID>
+      <Deadline>2026-02-06 20:12:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>6721800</Price>
+      <Player>
+        <PlayerID>468636759</PlayerID>
+        <PlayerName>Luc Rimbert</PlayerName>
+        <TSI>101840</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1752453</SellerTeamID>
+        <SellerTeamName>les chatanoogas</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>384531778</TransferID>
+      <Deadline>2026-01-17 14:56:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>10000</Price>
+      <Player>
+        <PlayerID>501649589</PlayerID>
+        <PlayerName>José Gil Pedrosa</PlayerName>
+        <TSI>750</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>2662302</BuyerTeamID>
+        <BuyerTeamName>Moorea Lizard</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>384443886</TransferID>
+      <Deadline>2026-01-12 17:52:00</Deadline>
+      <TransferType>B</TransferType>
+      <Price>7000000</Price>
+      <Player>
+        <PlayerID>444552337</PlayerID>
+        <PlayerName>Giovanni Caldirola</PlayerName>
+        <TSI>12010</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>799036</SellerTeamID>
+        <SellerTeamName>unksenseiteam</SellerTeamName>
+      </Seller>
+    </Transfer>
+    <Transfer>
+      <TransferID>384297827</TransferID>
+      <Deadline>2026-01-04 23:08:00</Deadline>
+      <TransferType>S</TransferType>
+      <Price>9940000</Price>
+      <Player>
+        <PlayerID>501211625</PlayerID>
+        <PlayerName>Leonel Cardoso</PlayerName>
+        <TSI>2590</TSI>
+      </Player>
+      <Buyer>
+        <BuyerTeamID>660844</BuyerTeamID>
+        <BuyerTeamName>Valencia F.C.</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1000002</SellerTeamID>
+        <SellerTeamName>Example FC</SellerTeamName>
+      </Seller>
+    </Transfer>
+  </Transfers>
+</HattrickData>

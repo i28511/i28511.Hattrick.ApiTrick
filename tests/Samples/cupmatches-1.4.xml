@@ -1,0 +1,4367 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>cupmatches.xml</FileName>
+  <Version>1.4</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:41</FetchedDate>
+  <Cup>
+    <CupID>663</CupID>
+    <CupSeason>84</CupSeason>
+    <CupRound>4</CupRound>
+    <CupName>Taça Challenger Rubi de Portugal</CupName>
+    <MatchList>
+      <Match>
+        <MatchID>776416090</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>864051</TeamId>
+          <TeamName>Farunhos FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1886283</TeamId>
+          <TeamName>Rissól de Camarão F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416091</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>859485</TeamId>
+          <TeamName>Boavista F C</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>566450</TeamId>
+          <TeamName>_stuff_</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416092</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>861458</TeamId>
+          <TeamName>LIVERPOOL DE GUIMARAES</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>733380</TeamId>
+          <TeamName>CUNITEAM</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416093</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>33116</TeamId>
+          <TeamName>Benfica do Outeiro</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1429873</TeamId>
+          <TeamName>csalvad</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416094</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2493642</TeamId>
+          <TeamName>S.L.G.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1428824</TeamId>
+          <TeamName>DarksidE_KnightZ</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416095</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>81576</TeamId>
+          <TeamName>Chelas City</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1412383</TeamId>
+          <TeamName>Benfica de Lamego</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416096</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2172751</TeamId>
+          <TeamName>Scuderia Ferrari, SAD</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>861253</TeamId>
+          <TeamName>SportLuzBenfica</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416097</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2559861</TeamId>
+          <TeamName>FC Leoninos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1429243</TeamId>
+          <TeamName>PBallantines</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416098</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1410407</TeamId>
+          <TeamName>Sporting CP Alvalade</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1411286</TeamId>
+          <TeamName>Lagartos.com</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416099</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>89716</TeamId>
+          <TeamName>Sangue e Caganço</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1872343</TeamId>
+          <TeamName>Hirtshals FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416100</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>734413</TeamId>
+          <TeamName>Bulldogs Sadinos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>566009</TeamId>
+          <TeamName>mig</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416101</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>864722</TeamId>
+          <TeamName>BaguimFC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1869058</TeamId>
+          <TeamName>F.C.Storm Cell</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416102</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1872964</TeamId>
+          <TeamName>Aguias .F.C</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>562614</TeamId>
+          <TeamName>Sporting Clube Lisboa</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416103</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>90250</TeamId>
+          <TeamName>Voltri 2</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1874228</TeamId>
+          <TeamName>União Entre-Quintas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416104</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>860550</TeamId>
+          <TeamName>S.C.Coratos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>562432</TeamId>
+          <TeamName>CCDS</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416105</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>863885</TeamId>
+          <TeamName>Trafukas SA</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1411498</TeamId>
+          <TeamName>Al Guidar FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416106</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1881176</TeamId>
+          <TeamName>AparecidaFC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865170</TeamId>
+          <TeamName>Sport Clube Caesar</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416107</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1413373</TeamId>
+          <TeamName>Spooky Retrievers II</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>735480</TeamId>
+          <TeamName>Squadra Guzta</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416108</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2850595</TeamId>
+          <TeamName>Real Voltaren F.C</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>565761</TeamId>
+          <TeamName>Desportivo Piga</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416109</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>735406</TeamId>
+          <TeamName>Lagar</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>859585</TeamId>
+          <TeamName>Alpha Titanium</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416110</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>563872</TeamId>
+          <TeamName>União de Mancos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1409026</TeamId>
+          <TeamName>SpoKu Team</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>6</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416111</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1427776</TeamId>
+          <TeamName>Best_Chance</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>82400</TeamId>
+          <TeamName>Janvien FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416112</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1882011</TeamId>
+          <TeamName>OS NOVOS TREZE MAGNÍFICOS</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>731838</TeamId>
+          <TeamName>darkness fc</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>8</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416113</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2489437</TeamId>
+          <TeamName>Casais Martanes FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1407000</TeamId>
+          <TeamName>Team do Bairro 2018</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416114</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1858667</TeamId>
+          <TeamName>alentejanos bravios 1</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1423122</TeamId>
+          <TeamName>Grupo Desportivo e Recreativo União do Roqueiro</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>7</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416115</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>3288496</TeamId>
+          <TeamName>Alcochetinho</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1426089</TeamId>
+          <TeamName>Prelada United FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416116</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>564530</TeamId>
+          <TeamName>FC.Penafiel</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1878495</TeamId>
+          <TeamName>Mec Team</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416117</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1410727</TeamId>
+          <TeamName>CENI</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>82153</TeamId>
+          <TeamName>Agrupamento desportivo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416118</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>860326</TeamId>
+          <TeamName>SCX-100</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1889375</TeamId>
+          <TeamName>Gambelas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416119</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>864480</TeamId>
+          <TeamName>pes tortos fc</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84729</TeamId>
+          <TeamName>Renny</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416120</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>3223221</TeamId>
+          <TeamName>Diabos do Tejo</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>89604</TeamId>
+          <TeamName>SamõesCity</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>7</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416121</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2672293</TeamId>
+          <TeamName>Barcelos Petuhs</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1412566</TeamId>
+          <TeamName>Os Emergentes</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416122</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1408639</TeamId>
+          <TeamName>Veneluso</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84939</TeamId>
+          <TeamName>Leão da Aldeia</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416123</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>88788</TeamId>
+          <TeamName>FC Vedetas</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1860309</TeamId>
+          <TeamName>Patas Largas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416124</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>738412</TeamId>
+          <TeamName>Estremadouro</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86429</TeamId>
+          <TeamName>Jey Jey Team</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416125</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>859435</TeamId>
+          <TeamName>MOZELOSCITY</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>859763</TeamId>
+          <TeamName>Draconian Kings FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416126</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>564998</TeamId>
+          <TeamName>Laurentinos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>864168</TeamId>
+          <TeamName>S.C.ESPINHO SAD</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416127</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1428126</TeamId>
+          <TeamName>Atouguia</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86363</TeamId>
+          <TeamName>SD Antas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416128</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>737294</TeamId>
+          <TeamName>FC Ribeirense</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>862581</TeamId>
+          <TeamName>Superlativos Absolutos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416129</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>84095</TeamId>
+          <TeamName>Ligação Beja-Pokas</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>565326</TeamId>
+          <TeamName>F.C.Postman</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416130</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1410382</TeamId>
+          <TeamName>.I.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865415</TeamId>
+          <TeamName>Escalhavardos FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>6</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416131</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2652320</TeamId>
+          <TeamName>Karza FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>83705</TeamId>
+          <TeamName>Sport Amora e Benfica</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416132</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1425675</TeamId>
+          <TeamName>dragoes imparaveis</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>861364</TeamId>
+          <TeamName>Rias de Aveiro</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416133</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2187279</TeamId>
+          <TeamName>Candosa Futebol Clube</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>862193</TeamId>
+          <TeamName>acabados f. c.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>7</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416134</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>82843</TeamId>
+          <TeamName>XPLUTAO</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>563868</TeamId>
+          <TeamName>alao</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>7</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416135</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1412414</TeamId>
+          <TeamName>FC Spypoint </TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1413522</TeamId>
+          <TeamName>mjr team</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416136</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>86270</TeamId>
+          <TeamName>Pabvs</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>565963</TeamId>
+          <TeamName>torrevargens</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416137</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>733870</TeamId>
+          <TeamName>Barbeita FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86742</TeamId>
+          <TeamName>Killer Master FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416138</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2455034</TeamId>
+          <TeamName>Av. Team 1906</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>566532</TeamId>
+          <TeamName>Draphty</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416139</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>83267</TeamId>
+          <TeamName>Clube Nacional de Benguela</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1428762</TeamId>
+          <TeamName>Physix of Sound</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416140</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>567587</TeamId>
+          <TeamName>ILHAS 9 FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84814</TeamId>
+          <TeamName>Bradypus Variegatus</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416141</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2727452</TeamId>
+          <TeamName>Ovos Mole FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1412477</TeamId>
+          <TeamName>Titãs do Atlântico</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416142</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>566512</TeamId>
+          <TeamName>Alentejo rulles</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>733232</TeamId>
+          <TeamName>Meliadus</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>9</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416143</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>561778</TeamId>
+          <TeamName>Toussos FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>89356</TeamId>
+          <TeamName>London Portugal</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416144</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>738176</TeamId>
+          <TeamName>S Cravidao Cabeção</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>85057</TeamId>
+          <TeamName>Broke Boys</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416145</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2265179</TeamId>
+          <TeamName>Sobral CP</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1885812</TeamId>
+          <TeamName>Pax F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416146</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>83806</TeamId>
+          <TeamName>mordafoka-klub</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>864744</TeamId>
+          <TeamName>BRSModivas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416147</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>85111</TeamId>
+          <TeamName>Cear fc</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>861805</TeamId>
+          <TeamName>TheIronLegion</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416148</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1428789</TeamId>
+          <TeamName>Baggio fcl</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>89783</TeamId>
+          <TeamName>Associação Naval de Lisboa</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416149</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>564393</TeamId>
+          <TeamName>Sporting 31</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>863234</TeamId>
+          <TeamName>Caldas Sport Club</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416150</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2234552</TeamId>
+          <TeamName>TheMonarchs</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>561652</TeamId>
+          <TeamName>Montargilense</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416151</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2440248</TeamId>
+          <TeamName>Draconis</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>737220</TeamId>
+          <TeamName>Puma SC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416152</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>568750</TeamId>
+          <TeamName>Té Dieb United</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86915</TeamId>
+          <TeamName>Fredenstein Boys</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416153</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1411972</TeamId>
+          <TeamName>BlackSheepTeam</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1890216</TeamId>
+          <TeamName>Zebreiros F. C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416154</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2342216</TeamId>
+          <TeamName>Saudades da Maia</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86002</TeamId>
+          <TeamName>SBOUTEIRO</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416155</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2189067</TeamId>
+          <TeamName>SLB Olivais</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>85022</TeamId>
+          <TeamName>Banana Thunders XXL</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416156</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1862925</TeamId>
+          <TeamName>Trabelos FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>83005</TeamId>
+          <TeamName>Fierceness F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416157</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1885037</TeamId>
+          <TeamName>Genial F. C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865008</TeamId>
+          <TeamName>Casa Pia Atlético Clube</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416158</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1406408</TeamId>
+          <TeamName>Aguias de Algés</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86214</TeamId>
+          <TeamName>Cumprimentos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416159</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>564843</TeamId>
+          <TeamName>Football Runners</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1863300</TeamId>
+          <TeamName>Bilro F. C. </TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416160</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>737675</TeamId>
+          <TeamName>BABIBA F.C</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1425654</TeamId>
+          <TeamName>Balde Cheio</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416161</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2484507</TeamId>
+          <TeamName>USRF</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1413077</TeamId>
+          <TeamName>GIANT Da'Borda</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416162</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1426823</TeamId>
+          <TeamName>Seixas FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1876281</TeamId>
+          <TeamName>Fishermans FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416163</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>86017</TeamId>
+          <TeamName>Lajense</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1880188</TeamId>
+          <TeamName>Pedrouceiros F. C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416164</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>88322</TeamId>
+          <TeamName>inferno5</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1408357</TeamId>
+          <TeamName>Gargalo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416165</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1429492</TeamId>
+          <TeamName>Caceteiros Futebol Clube</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>88355</TeamId>
+          <TeamName>Ribeirense CP</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416166</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1426690</TeamId>
+          <TeamName>Sporting Club Carregado</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1860390</TeamId>
+          <TeamName>Pauliteiros_de_Miranda</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416167</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>562870</TeamId>
+          <TeamName>Os Golfinhos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>860557</TeamId>
+          <TeamName>PAKgervide</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416168</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>738377</TeamId>
+          <TeamName>Foot a la carte</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>563989</TeamId>
+          <TeamName>Fatwomen F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>8</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416169</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2627565</TeamId>
+          <TeamName>MarinhoAC FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>87411</TeamId>
+          <TeamName>CHAVASCO SPORT CLUB</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416170</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1424486</TeamId>
+          <TeamName>Venenosos FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1881901</TeamId>
+          <TeamName>GDC Rio de Moinhos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416171</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2259285</TeamId>
+          <TeamName>Vilarinha Foot Union 2024</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>862112</TeamId>
+          <TeamName>Leões de Alpiarça</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416172</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>862803</TeamId>
+          <TeamName>S.k.O.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>732135</TeamId>
+          <TeamName>Raccoons FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416173</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>865235</TeamId>
+          <TeamName>AMO-TE BENFICA</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1868592</TeamId>
+          <TeamName>Paçó</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416174</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1409647</TeamId>
+          <TeamName>Setúbal United FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>567561</TeamId>
+          <TeamName>JoR86</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416175</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1869873</TeamId>
+          <TeamName>VICEROOM</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86955</TeamId>
+          <TeamName>Os Magníficosficoscosos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416176</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>563446</TeamId>
+          <TeamName>Real Benfica</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>89862</TeamId>
+          <TeamName>1919Belenenses</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416177</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2434587</TeamId>
+          <TeamName>Prata SC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1412066</TeamId>
+          <TeamName>Clube Imperial do Algarve</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416178</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1859228</TeamId>
+          <TeamName>VampTeam</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84404</TeamId>
+          <TeamName>G.D. Estoril Praia</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416179</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1860717</TeamId>
+          <TeamName>joninhas</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1885900</TeamId>
+          <TeamName>Bola-Prá-Frente F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416180</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2225779</TeamId>
+          <TeamName>Papagovas FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>863000</TeamId>
+          <TeamName>F.C. Fontecosa</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416181</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2691412</TeamId>
+          <TeamName>Sport Burinhosa &amp; Pataias FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1408091</TeamId>
+          <TeamName>Kebeki United</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416182</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1864439</TeamId>
+          <TeamName>Zrwini FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1410491</TeamId>
+          <TeamName>Bibemi TVD</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416183</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1870509</TeamId>
+          <TeamName>Roxo United</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865505</TeamId>
+          <TeamName>Sporting Clube Etterbeek</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416184</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>84357</TeamId>
+          <TeamName>PTM-TITANS</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1863135</TeamId>
+          <TeamName>An Epic Trail</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416185</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2235373</TeamId>
+          <TeamName>G.D."Os Ornitorrincos" da Graça</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1426731</TeamId>
+          <TeamName>Albi SC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416186</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>88825</TeamId>
+          <TeamName>2 de Junho</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1863006</TeamId>
+          <TeamName>FC DATEX</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416187</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>84709</TeamId>
+          <TeamName>SC Bracara Augusta</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1875103</TeamId>
+          <TeamName>Amiguinhos da Bola</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416188</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>730936</TeamId>
+          <TeamName>Arrebanas FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1868685</TeamId>
+          <TeamName>Hockey Alvalade</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416189</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1876445</TeamId>
+          <TeamName>CHEGA SS</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>88812</TeamId>
+          <TeamName>Elvas_Presley</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416190</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1887845</TeamId>
+          <TeamName>rosadosventos fc</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1874615</TeamId>
+          <TeamName>batoco</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416191</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1862906</TeamId>
+          <TeamName>Cinfães</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86940</TeamId>
+          <TeamName>Candysnow fc</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416192</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2551353</TeamId>
+          <TeamName>FC SAO</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2224481</TeamId>
+          <TeamName>Pernas de Cacholeira</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416193</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1879507</TeamId>
+          <TeamName>Rosysport</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1882070</TeamId>
+          <TeamName>Leões Indomáveis FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416194</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2595741</TeamId>
+          <TeamName>Futebol Clube Sintra</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>860720</TeamId>
+          <TeamName>FC Bazarocos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416195</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>84966</TeamId>
+          <TeamName>Spartak da Choromela</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>565715</TeamId>
+          <TeamName>Viana e Benfica</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416196</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>858954</TeamId>
+          <TeamName>Kikiriki United</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>83263</TeamId>
+          <TeamName>Souto Club</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>8</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416197</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2331600</TeamId>
+          <TeamName>Ovar FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1406718</TeamId>
+          <TeamName>AC Miran</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416198</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2185322</TeamId>
+          <TeamName>Eagle FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>567439</TeamId>
+          <TeamName>Comendador FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416199</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>861423</TeamId>
+          <TeamName>Os Caldas</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1876791</TeamId>
+          <TeamName>PINSIL</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416200</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>83598</TeamId>
+          <TeamName>FUZILEIROS F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2238596</TeamId>
+          <TeamName>JM 1964</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416201</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1423790</TeamId>
+          <TeamName>Bognor FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>860245</TeamId>
+          <TeamName>Slipknoters IF</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416202</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>862232</TeamId>
+          <TeamName>UnitedPor</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>565642</TeamId>
+          <TeamName>Vitória F_C</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416203</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2266397</TeamId>
+          <TeamName>Olympique de Almarys</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1858342</TeamId>
+          <TeamName>T33TEAM</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416204</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>561574</TeamId>
+          <TeamName>Ermida F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>735595</TeamId>
+          <TeamName>Lampreias do Minho</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416205</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>91316</TeamId>
+          <TeamName>Amadora Clube</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>738049</TeamId>
+          <TeamName>Leões de Vnc</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416206</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>859849</TeamId>
+          <TeamName>Quinta da Marialva</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>736774</TeamId>
+          <TeamName>Ovaryus</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416207</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1428651</TeamId>
+          <TeamName>Louletano FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>860405</TeamId>
+          <TeamName>SC Fermilou</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416208</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1860325</TeamId>
+          <TeamName>Estábembomdizela</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1422766</TeamId>
+          <TeamName>Baixa Rasa FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416209</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2333147</TeamId>
+          <TeamName>MendesTeam</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1429148</TeamId>
+          <TeamName>csalvad C</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416210</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>91524</TeamId>
+          <TeamName>Preußen Funchal</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>732873</TeamId>
+          <TeamName>Sportomar1</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416211</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2157177</TeamId>
+          <TeamName>Loki Team</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>88850</TeamId>
+          <TeamName>Field Hawks F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416212</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>561993</TeamId>
+          <TeamName>Matias Utd</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1408893</TeamId>
+          <TeamName>Hello FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416213</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>737806</TeamId>
+          <TeamName>São Sebastião</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1867364</TeamId>
+          <TeamName>MDBenfica</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416214</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2339195</TeamId>
+          <TeamName>Lagares United</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1406751</TeamId>
+          <TeamName>Sarrafeiros</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416215</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1413199</TeamId>
+          <TeamName>Lobos Viana</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1864365</TeamId>
+          <TeamName>KATRAPUM</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416216</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1876456</TeamId>
+          <TeamName>Neotorre CL</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1424548</TeamId>
+          <TeamName>Pratas FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416217</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1426010</TeamId>
+          <TeamName>Boidobra FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>862855</TeamId>
+          <TeamName>Doc crx</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416218</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>860357</TeamId>
+          <TeamName>FC_Alfa75</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1412494</TeamId>
+          <TeamName>Setenta 70</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416219</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1408171</TeamId>
+          <TeamName>Sarrazola Sad</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1870479</TeamId>
+          <TeamName>TodosADefesa</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416220</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1864490</TeamId>
+          <TeamName>Scallabis F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1857794</TeamId>
+          <TeamName>SintrenseFC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416221</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>561458</TeamId>
+          <TeamName>S.O.S. Golos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>565626</TeamId>
+          <TeamName>jimidrix</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416222</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>86185</TeamId>
+          <TeamName>MANCHESTER - MIRENSE</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86126</TeamId>
+          <TeamName>unstopble eagles fc</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416223</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2175090</TeamId>
+          <TeamName>Ba Team</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>567781</TeamId>
+          <TeamName>BARQUEIROS FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416224</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1866495</TeamId>
+          <TeamName>Joga Sujo</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>734676</TeamId>
+          <TeamName>Luso Futebol do Dafundo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416225</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1858229</TeamId>
+          <TeamName>CF Abramão e Agarraki</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>82800</TeamId>
+          <TeamName>Ricacas Sporting Club</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416226</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>563360</TeamId>
+          <TeamName>FUZOS8</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1410251</TeamId>
+          <TeamName>Irudoide</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416227</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>863716</TeamId>
+          <TeamName>Estoril Benfica</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1865319</TeamId>
+          <TeamName>Brogui FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416228</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>567088</TeamId>
+          <TeamName>Armada Lusitana</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2622153</TeamId>
+          <TeamName>Epipaphany</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416229</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1858217</TeamId>
+          <TeamName>Ultras Sousa</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>736183</TeamId>
+          <TeamName>Leões da Invicta</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416230</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>568042</TeamId>
+          <TeamName>abramao&amp;agaraqui</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865469</TeamId>
+          <TeamName>BEN2018</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416231</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>736058</TeamId>
+          <TeamName>BSF UNITED FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>81674</TeamId>
+          <TeamName>S.C.U.T.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>10</HomeGoals>
+          <AwayGoals>8</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416232</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1877616</TeamId>
+          <TeamName>MsM CP</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>863325</TeamId>
+          <TeamName>Espinho Master, H. C. P.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416233</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1409739</TeamId>
+          <TeamName>Josés Cids</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84883</TeamId>
+          <TeamName>Qta Grande FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416234</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1872796</TeamId>
+          <TeamName>A.D.Sao Nicolau</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>81741</TeamId>
+          <TeamName>DOMC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416235</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1406750</TeamId>
+          <TeamName>sportinguelisboa</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>85360</TeamId>
+          <TeamName>Futebol clube ''Mercenarios''</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416236</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>738051</TeamId>
+          <TeamName>Ermida FHD</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>567107</TeamId>
+          <TeamName>Os_Mochos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416237</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1409416</TeamId>
+          <TeamName>Hiroku Saikaro F.C</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86485</TeamId>
+          <TeamName>F. C. Carcavelinhos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416238</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1865990</TeamId>
+          <TeamName>S. L. Cobilhões</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>83891</TeamId>
+          <TeamName>FC Ratinha de baixo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416239</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>33518</TeamId>
+          <TeamName>Cecassei FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1889942</TeamId>
+          <TeamName>Black 10</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416240</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1865436</TeamId>
+          <TeamName>Mancini S. C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>82761</TeamId>
+          <TeamName>Os Karkeijas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416241</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2603121</TeamId>
+          <TeamName>The Celts United</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>860292</TeamId>
+          <TeamName>benfica4ever</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416242</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>733903</TeamId>
+          <TeamName>tolosa</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86503</TeamId>
+          <TeamName>SportingPM</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416243</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1865801</TeamId>
+          <TeamName>F.C.SCANIA</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1888026</TeamId>
+          <TeamName>Benfiliga</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416244</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>566505</TeamId>
+          <TeamName>clube de portugal</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>88318</TeamId>
+          <TeamName>Fc vadios</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416245</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1859231</TeamId>
+          <TeamName>em9mh</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>86853</TeamId>
+          <TeamName>Zazesse Futebol Club</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416246</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>863548</TeamId>
+          <TeamName>LimitedEdition</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>861271</TeamId>
+          <TeamName>Cruz Maltina Lobanense</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416247</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>733851</TeamId>
+          <TeamName>Homens da pinga</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>864122</TeamId>
+          <TeamName>Os Pinos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416248</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1425185</TeamId>
+          <TeamName>Cabazadas_FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>566395</TeamId>
+          <TeamName>Truca truca</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416249</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1408809</TeamId>
+          <TeamName>DDarko</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>569070</TeamId>
+          <TeamName>Palancas Atletico Club</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416250</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2223448</TeamId>
+          <TeamName>Fazenda Futebol Clube</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>564207</TeamId>
+          <TeamName>Overkillls</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416251</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2248019</TeamId>
+          <TeamName>jukateam fc</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>566876</TeamId>
+          <TeamName>The G_killer</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416252</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>568018</TeamId>
+          <TeamName>Buraca FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>862154</TeamId>
+          <TeamName>Vanicelos Villa Park</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416253</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>87178</TeamId>
+          <TeamName>Unia0 de Leiria</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>562725</TeamId>
+          <TeamName>Primitivos FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416254</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1409153</TeamId>
+          <TeamName>Sporting Titans </TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1405815</TeamId>
+          <TeamName>Kick and Score</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416255</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1887286</TeamId>
+          <TeamName>GRQM</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1408264</TeamId>
+          <TeamName>Veleda Vikings</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416256</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1412327</TeamId>
+          <TeamName>FC3M</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1422518</TeamId>
+          <TeamName>Efémeros</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416257</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1413460</TeamId>
+          <TeamName>Ratos Cegos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>564645</TeamId>
+          <TeamName>Unidos da Matumba</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>8</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416258</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2253306</TeamId>
+          <TeamName>Juve Seixo </TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1881174</TeamId>
+          <TeamName>FC Dákoças</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416259</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1426804</TeamId>
+          <TeamName>Adega Boys FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1884128</TeamId>
+          <TeamName>Middle Finger For All</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416260</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>731986</TeamId>
+          <TeamName>Encfur F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1412869</TeamId>
+          <TeamName>Lynx Bobcat</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416261</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>564515</TeamId>
+          <TeamName>OTNIP FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>735027</TeamId>
+          <TeamName>Pernetas de Rio Tinto</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416262</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>85027</TeamId>
+          <TeamName>Tara Perdida</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>568891</TeamId>
+          <TeamName>FC Vendanovense</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416263</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>863308</TeamId>
+          <TeamName>Leões do Castelo</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2509056</TeamId>
+          <TeamName>Onosato's Disciples</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416264</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>864153</TeamId>
+          <TeamName>O mundo termina em 2102</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>731297</TeamId>
+          <TeamName>ADRenegados</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416265</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>84756</TeamId>
+          <TeamName>F.C.LAGOAS</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>87492</TeamId>
+          <TeamName>Beirinha</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416266</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1408409</TeamId>
+          <TeamName>killer.f.c</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1408925</TeamId>
+          <TeamName>Areeiro FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416267</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1406731</TeamId>
+          <TeamName>Belavista Sport Clube</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865638</TeamId>
+          <TeamName>Roseira Brava</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416268</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1871795</TeamId>
+          <TeamName>Spartak Académica</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>33404</TeamId>
+          <TeamName>RAUNIA Futebol Clube</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416269</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>734757</TeamId>
+          <TeamName>M.A.O.P.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>83738</TeamId>
+          <TeamName>Sport Lisboa e Infante Santo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416270</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>859889</TeamId>
+          <TeamName>Leiria F.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2166232</TeamId>
+          <TeamName>Quantum Phantom</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416271</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1422243</TeamId>
+          <TeamName>Tabimba</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>33016</TeamId>
+          <TeamName>C.F."Os Belenenses" </TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416272</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1429944</TeamId>
+          <TeamName>F C Coimbra Sad</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>564541</TeamId>
+          <TeamName>Crambalheira é Ofensivo FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416273</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2318964</TeamId>
+          <TeamName>Lobos da Charneca B</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>85197</TeamId>
+          <TeamName>Foot Ball Club Porto</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416274</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>565037</TeamId>
+          <TeamName>Lord's Albicastrenses</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>737035</TeamId>
+          <TeamName>Quebra-Ossos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>8</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416275</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1428353</TeamId>
+          <TeamName>PENATINAIKOS</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>564248</TeamId>
+          <TeamName>Sport Lisboa Azelhas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416276</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>567216</TeamId>
+          <TeamName>ATÓMICOS' 95</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1425339</TeamId>
+          <TeamName>ICC MANKUS</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416277</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1429639</TeamId>
+          <TeamName>Oeiras Sporting</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84984</TeamId>
+          <TeamName>pedruskus,sad</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416278</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1425505</TeamId>
+          <TeamName>CD Coixas de Baixo</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1861196</TeamId>
+          <TeamName>Grupo Desportivo Nazarenos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416279</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>84682</TeamId>
+          <TeamName>Ourique</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1857951</TeamId>
+          <TeamName>aguias de carcavelos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>6</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416280</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>564834</TeamId>
+          <TeamName>Del Rio F.C</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>862313</TeamId>
+          <TeamName>KeyserSoze Club</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416281</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1407807</TeamId>
+          <TeamName>El Jacaré Social Club</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1429794</TeamId>
+          <TeamName>MILEMARI F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416282</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>565362</TeamId>
+          <TeamName>Futebol Clube de Alverca</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>859543</TeamId>
+          <TeamName>E=mc2</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416283</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>860702</TeamId>
+          <TeamName>Viriatos 2015</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865034</TeamId>
+          <TeamName>S.R.C.Pinteus</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416284</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1424534</TeamId>
+          <TeamName>U.D.Leiria</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2256564</TeamId>
+          <TeamName>Coboianos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416285</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1426054</TeamId>
+          <TeamName>Leões de Portugal</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>735238</TeamId>
+          <TeamName>zepido desportivo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416286</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>738719</TeamId>
+          <TeamName>Lampião do Mártir</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1429825</TeamId>
+          <TeamName>Futebol Clube Cesarense</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>6</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416287</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>861547</TeamId>
+          <TeamName>Futeboladas Returns</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>861488</TeamId>
+          <TeamName>Ordem da Santa Cruz</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416288</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1411536</TeamId>
+          <TeamName>Fama F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>566462</TeamId>
+          <TeamName>Brandoa Depor</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416289</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1429264</TeamId>
+          <TeamName>C. F. "Os Pastelenses"</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>732644</TeamId>
+          <TeamName>Gangue do Chefe</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416290</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>735283</TeamId>
+          <TeamName>Zapan's</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1427020</TeamId>
+          <TeamName>kimoro</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416291</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1857950</TeamId>
+          <TeamName>Nune fc</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>736354</TeamId>
+          <TeamName>Valdevez SC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416292</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>862215</TeamId>
+          <TeamName>PMAC F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>567641</TeamId>
+          <TeamName>Lukas Soccer</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416293</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>864584</TeamId>
+          <TeamName>RedTeamUtd</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84958</TeamId>
+          <TeamName>RIO-ESTE FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416294</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>738924</TeamId>
+          <TeamName>Lions of Hattrick</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1406798</TeamId>
+          <TeamName>DISCRETA CAUSA FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>5</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416295</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2243207</TeamId>
+          <TeamName>Team Dogma FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>864745</TeamId>
+          <TeamName>GVEREIROS FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416296</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>563544</TeamId>
+          <TeamName>Princesa Laureana</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>87366</TeamId>
+          <TeamName>CDNacional_Madeira</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416297</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1406236</TeamId>
+          <TeamName>Lions of Alverca</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>567398</TeamId>
+          <TeamName>Leite Warriors</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416298</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1864871</TeamId>
+          <TeamName>Caveirinhas</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1877913</TeamId>
+          <TeamName>Lions of Lisboa</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416299</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2246614</TeamId>
+          <TeamName>Unidos Ao Toby</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1868911</TeamId>
+          <TeamName>D.D.S</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416300</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>568903</TeamId>
+          <TeamName>Clube Recreativo de vila do bispo</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2261883</TeamId>
+          <TeamName>VaFe 304</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416301</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1865859</TeamId>
+          <TeamName>Sporting 41</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>564744</TeamId>
+          <TeamName>La Bruge</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416302</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>566767</TeamId>
+          <TeamName>totos unidos</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>83369</TeamId>
+          <TeamName>Atlético Clube do Restelo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416303</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1863560</TeamId>
+          <TeamName>SL Camdajo 2</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2511890</TeamId>
+          <TeamName>Pra baixo do pescoço é tudo Canela FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416304</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1427540</TeamId>
+          <TeamName>SmackFC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>564789</TeamId>
+          <TeamName>Dão Tintu Wasabi F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>7</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416305</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>85175</TeamId>
+          <TeamName>SoProKu</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2320870</TeamId>
+          <TeamName>Old but gold 33</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416306</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>858923</TeamId>
+          <TeamName>A.C.STYLE</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1861186</TeamId>
+          <TeamName>loucos</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416307</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>33424</TeamId>
+          <TeamName>Teo7 FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1882484</TeamId>
+          <TeamName>Quid Iuris</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416308</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>733657</TeamId>
+          <TeamName>galo de ouro</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>862762</TeamId>
+          <TeamName>AD Pampulha</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416309</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>864279</TeamId>
+          <TeamName>Sabugal FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>858770</TeamId>
+          <TeamName>AlCoBaS FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>7</HomeGoals>
+          <AwayGoals>8</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416310</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>33259</TeamId>
+          <TeamName>Raf Boys</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>864859</TeamId>
+          <TeamName>copo fonia team </TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416311</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>84142</TeamId>
+          <TeamName>portanove</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>566150</TeamId>
+          <TeamName>U.F.C.I.Tomar</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416312</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>734677</TeamId>
+          <TeamName>Furão 55.0</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1409129</TeamId>
+          <TeamName>FFSC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416313</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>2168133</TeamId>
+          <TeamName>Mendro FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865817</TeamId>
+          <TeamName>Caiano Team</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416314</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>733571</TeamId>
+          <TeamName>Fagulas FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1859778</TeamId>
+          <TeamName>PFC10</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>6</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416315</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1863948</TeamId>
+          <TeamName>Azores Stars</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>563127</TeamId>
+          <TeamName>FCCapone</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416316</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>738709</TeamId>
+          <TeamName>C.D. Santa Clara</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2321733</TeamId>
+          <TeamName>Old but gold V2.0</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>6</HomeGoals>
+          <AwayGoals>7</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416317</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1406876</TeamId>
+          <TeamName>XETAG</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>864017</TeamId>
+          <TeamName>mafral fc</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416318</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>566477</TeamId>
+          <TeamName>F. C, RedWave</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>33589</TeamId>
+          <TeamName>Algés F.C</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416319</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>859975</TeamId>
+          <TeamName>cap_team</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1407425</TeamId>
+          <TeamName>Imbatíveis F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>6</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416320</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>732247</TeamId>
+          <TeamName>SC Melgacense</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>864432</TeamId>
+          <TeamName>GARANHOES F.C.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416321</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1000002</TeamId>
+          <TeamName>Example FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1877141</TeamId>
+          <TeamName>LMCA FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416322</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1860987</TeamId>
+          <TeamName>Poetas do Asfalto F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1882912</TeamId>
+          <TeamName>S.O.S. Dream Security</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416323</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1411057</TeamId>
+          <TeamName>Onzonze FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2179199</TeamId>
+          <TeamName>tolinhas</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416324</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>737013</TeamId>
+          <TeamName>PORTO DA CRUZ</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1426307</TeamId>
+          <TeamName>Wazzup!</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416325</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>863561</TeamId>
+          <TeamName>AC87</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1887978</TeamId>
+          <TeamName>ARD Vila Maior</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416326</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1860045</TeamId>
+          <TeamName>Peniche</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>564114</TeamId>
+          <TeamName>Super Stars de Avintes</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416327</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>85953</TeamId>
+          <TeamName>S.R.C.D.R.F. Monte Godel</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2175738</TeamId>
+          <TeamName>Rio Tejo Futebol Clube</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416328</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>562238</TeamId>
+          <TeamName>Soiotoiomoio</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>737026</TeamId>
+          <TeamName>realfoot f.c.</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416329</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>562773</TeamId>
+          <TeamName>Ethereal Bretheren</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>736791</TeamId>
+          <TeamName>AVALER FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>6</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416330</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>736705</TeamId>
+          <TeamName>Equipa do Ker</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>732730</TeamId>
+          <TeamName>FCC1</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416331</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>733880</TeamId>
+          <TeamName>a_dormir</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1405848</TeamId>
+          <TeamName>Lagoia Lions</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416332</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>858419</TeamId>
+          <TeamName>Hills Team FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>91189</TeamId>
+          <TeamName>Sporting Peartree</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416333</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1863770</TeamId>
+          <TeamName>HTTUGAS</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1890419</TeamId>
+          <TeamName>Lagartos do Sardoal</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416334</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>563864</TeamId>
+          <TeamName>Miratejo Scorpions F. C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1863131</TeamId>
+          <TeamName>Nightland </TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416335</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1409889</TeamId>
+          <TeamName>A.C.C.B.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>858553</TeamId>
+          <TeamName>D.A.N. FUTEBOL CLUBE</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416336</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1412665</TeamId>
+          <TeamName>Desfalke_04</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>731729</TeamId>
+          <TeamName>Tagus</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416337</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>33578</TeamId>
+          <TeamName>1.FC Märklin 1859</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>865357</TeamId>
+          <TeamName>Gamboss</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416338</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>85377</TeamId>
+          <TeamName>Torpedo Verde FC</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>1405850</TeamId>
+          <TeamName>Mete Gelo FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>1</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416339</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1889572</TeamId>
+          <TeamName>#AllBlacks#</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>84424</TeamId>
+          <TeamName>bairro6 fc</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416340</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>83998</TeamId>
+          <TeamName>A Cautela</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>2316644</TeamId>
+          <TeamName>ECG</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>2</HomeGoals>
+          <AwayGoals>3</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416341</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>732205</TeamId>
+          <TeamName>Futebol Clube Dragões</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>82927</TeamId>
+          <TeamName>S.S.B. Almada</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>3</HomeGoals>
+          <AwayGoals>1</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416342</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1410634</TeamId>
+          <TeamName>Sarapitolas F.C.</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>734314</TeamId>
+          <TeamName>C.D.Madeira</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>4</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416343</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>1864712</TeamId>
+          <TeamName>FC CONDEIXA</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>82078</TeamId>
+          <TeamName>FC Eborae</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>0</HomeGoals>
+          <AwayGoals>2</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416344</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>89882</TeamId>
+          <TeamName>die4fun</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>3417248</TeamId>
+          <TeamName>olhovivo</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>5</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+      <Match>
+        <MatchID>776416345</MatchID>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <HomeTeam>
+          <TeamId>733279</TeamId>
+          <TeamName>IZNOGOUD TEAM</TeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <TeamId>3276015</TeamId>
+          <TeamName>Careca Deslizante FC</TeamName>
+        </AwayTeam>
+        <MatchResult Available="True">
+          <HomeGoals>4</HomeGoals>
+          <AwayGoals>0</AwayGoals>
+        </MatchResult>
+        <LeagueInfo Available="False" />
+      </Match>
+    </MatchList>
+  </Cup>
+</HattrickData>

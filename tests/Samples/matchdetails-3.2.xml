@@ -1,0 +1,521 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>matchdetails.xml</FileName>
+  <Version>3.2</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:25</FetchedDate>
+  <UserSupporterTier>none</UserSupporterTier>
+  <SourceSystem>Hattrick</SourceSystem>
+  <Match>
+    <MatchID>776092189</MatchID>
+    <MatchType>3</MatchType>
+    <MatchContextId>663</MatchContextId>
+    <MatchRuleId>0</MatchRuleId>
+    <CupLevel>2</CupLevel>
+    <CupLevelIndex>2</CupLevelIndex>
+    <MatchDate>2026-11-25 22:15:00</MatchDate>
+    <FinishedDate>2026-11-26 00:01:00</FinishedDate>
+    <AddedMinutes>1</AddedMinutes>
+    <HomeTeam>
+      <HomeTeamID>3296115</HomeTeamID>
+      <HomeTeamName>FC Silva Escura</HomeTeamName>
+      <DressURI>//res.hattrick.org/kits/35/343/3422/3421339/matchKitSmall.png</DressURI>
+      <Formation>5-2-3</Formation>
+      <HomeGoals>0</HomeGoals>
+      <TacticType>7</TacticType>
+      <TacticSkill>11</TacticSkill>
+      <RatingMidfield>18</RatingMidfield>
+      <RatingRightDef>22</RatingRightDef>
+      <RatingMidDef>27</RatingMidDef>
+      <RatingLeftDef>22</RatingLeftDef>
+      <RatingRightAtt>17</RatingRightAtt>
+      <RatingMidAtt>30</RatingMidAtt>
+      <RatingLeftAtt>15</RatingLeftAtt>
+      <RatingIndirectSetPiecesDef>21</RatingIndirectSetPiecesDef>
+      <RatingIndirectSetPiecesAtt>19</RatingIndirectSetPiecesAtt>
+      <NrOfChancesLeft>0</NrOfChancesLeft>
+      <NrOfChancesCenter>0</NrOfChancesCenter>
+      <NrOfChancesRight>2</NrOfChancesRight>
+      <NrOfChancesSpecialEvents>0</NrOfChancesSpecialEvents>
+      <NrOfChancesOther>0</NrOfChancesOther>
+    </HomeTeam>
+    <AwayTeam>
+      <AwayTeamID>1000002</AwayTeamID>
+      <AwayTeamName>Example FC</AwayTeamName>
+      <DressURI>//res.hattrick.org/kits/1/1/1/2/matchKitSmall.png</DressURI>
+      <Formation>2-5-3</Formation>
+      <AwayGoals>3</AwayGoals>
+      <TacticType>0</TacticType>
+      <TacticSkill>0</TacticSkill>
+      <RatingMidfield>25</RatingMidfield>
+      <RatingRightDef>30</RatingRightDef>
+      <RatingMidDef>21</RatingMidDef>
+      <RatingLeftDef>19</RatingLeftDef>
+      <RatingRightAtt>26</RatingRightAtt>
+      <RatingMidAtt>24</RatingMidAtt>
+      <RatingLeftAtt>32</RatingLeftAtt>
+      <TeamAttitude>0</TeamAttitude>
+      <RatingIndirectSetPiecesDef>24</RatingIndirectSetPiecesDef>
+      <RatingIndirectSetPiecesAtt>21</RatingIndirectSetPiecesAtt>
+      <NrOfChancesLeft>1</NrOfChancesLeft>
+      <NrOfChancesCenter>3</NrOfChancesCenter>
+      <NrOfChancesRight>3</NrOfChancesRight>
+      <NrOfChancesSpecialEvents>1</NrOfChancesSpecialEvents>
+      <NrOfChancesOther>2</NrOfChancesOther>
+      <HasReplay>False</HasReplay>
+      <NrOfReplays>0</NrOfReplays>
+    </AwayTeam>
+    <Arena>
+      <ArenaID>3292858</ArenaID>
+      <ArenaName>Estádio Diagonal</ArenaName>
+      <WeatherID>2</WeatherID>
+      <SoldTotal>11407</SoldTotal>
+      <SoldTerraces>6886</SoldTerraces>
+      <SoldBasic>2994</SoldBasic>
+      <SoldRoof>1251</SoldRoof>
+      <SoldVIP>276</SoldVIP>
+    </Arena>
+    <MatchOfficials>
+      <Referee>
+        <RefereeId>438085666</RefereeId>
+        <RefereeName>Reinhardt Fridrich</RefereeName>
+        <RefereeCountryId>3</RefereeCountryId>
+        <RefereeCountryName>Deutschland</RefereeCountryName>
+        <RefereeTeamId>2067077</RefereeTeamId>
+        <RefereeTeamname>Atletico de San Juan</RefereeTeamname>
+      </Referee>
+      <RefereeAssistant1>
+        <RefereeId>480858861</RefereeId>
+        <RefereeName>Sergio Melotti</RefereeName>
+        <RefereeCountryId>4</RefereeCountryId>
+        <RefereeCountryName>Italia</RefereeCountryName>
+        <RefereeTeamId>1039878</RefereeTeamId>
+        <RefereeTeamname>Beatrix F.C.</RefereeTeamname>
+      </RefereeAssistant1>
+      <RefereeAssistant2>
+        <RefereeId>441771301</RefereeId>
+        <RefereeName>Sami Lahti</RefereeName>
+        <RefereeCountryId>12</RefereeCountryId>
+        <RefereeCountryName>Suomi</RefereeCountryName>
+        <RefereeTeamId>784821</RefereeTeamId>
+        <RefereeTeamname>FC HURRIKAANI UNITED</RefereeTeamname>
+      </RefereeAssistant2>
+    </MatchOfficials>
+    <Scorers>
+      <Goal Index="0">
+        <ScorerPlayerID>514054002</ScorerPlayerID>
+        <ScorerPlayerName>Ícaro Gabriel Alves</ScorerPlayerName>
+        <ScorerTeamID>1000002</ScorerTeamID>
+        <ScorerHomeGoals>0</ScorerHomeGoals>
+        <ScorerAwayGoals>1</ScorerAwayGoals>
+        <ScorerMinute>4</ScorerMinute>
+        <MatchPart>1</MatchPart>
+      </Goal>
+      <Goal Index="1">
+        <ScorerPlayerID>512826177</ScorerPlayerID>
+        <ScorerPlayerName>Thomas Cruz</ScorerPlayerName>
+        <ScorerTeamID>1000002</ScorerTeamID>
+        <ScorerHomeGoals>0</ScorerHomeGoals>
+        <ScorerAwayGoals>2</ScorerAwayGoals>
+        <ScorerMinute>22</ScorerMinute>
+        <MatchPart>1</MatchPart>
+      </Goal>
+      <Goal Index="2">
+        <ScorerPlayerID>513902928</ScorerPlayerID>
+        <ScorerPlayerName>Tino Schüermann</ScorerPlayerName>
+        <ScorerTeamID>1000002</ScorerTeamID>
+        <ScorerHomeGoals>0</ScorerHomeGoals>
+        <ScorerAwayGoals>3</ScorerAwayGoals>
+        <ScorerMinute>49</ScorerMinute>
+        <MatchPart>2</MatchPart>
+      </Goal>
+    </Scorers>
+    <Bookings />
+    <Injuries>
+      <Injury Index="0">
+        <InjuryPlayerID>475253790</InjuryPlayerID>
+        <InjuryPlayerName>Zekai Lirik</InjuryPlayerName>
+        <InjuryTeamID>1000002</InjuryTeamID>
+        <InjuryType>2</InjuryType>
+        <InjuryMinute>26</InjuryMinute>
+        <MatchPart>1</MatchPart>
+      </Injury>
+    </Injuries>
+    <PossessionFirstHalfHome>39</PossessionFirstHalfHome>
+    <PossessionFirstHalfAway>61</PossessionFirstHalfAway>
+    <PossessionSecondHalfHome>45</PossessionSecondHalfHome>
+    <PossessionSecondHalfAway>55</PossessionSecondHalfAway>
+    <EventList>
+      <Event Index="0">
+        <Minute>0</Minute>
+        <SubjectPlayerID>3292858</SubjectPlayerID>
+        <SubjectTeamID>28800</SubjectTeamID>
+        <ObjectPlayerID>11407</ObjectPlayerID>
+        <MatchPart>0</MatchPart>
+        <EventTypeID>32</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText>Numa tarde de céu parcialmente limpo, 11407 adeptos assistem ao jogo nas bancadas do &lt;a href="/Club/Stadium/?stadiumId=3292858"&gt;Estádio Diagonal&lt;/a&gt;. &lt;a href="/Club/HallOfFame/Player.aspx?playerId=438085666"&gt;Reinhardt Fridrich&lt;/a&gt; foi nomeado árbitro para o encontro, sendo assistido por &lt;a href="/Club/HallOfFame/Player.aspx?playerId=480858861"&gt;Sergio Melotti&lt;/a&gt; e &lt;a href="/Club/HallOfFame/Player.aspx?playerId=441771301"&gt;Sami Lahti&lt;/a&gt;.</EventText>
+      </Event>
+      <Event Index="1">
+        <Minute>0</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>0</MatchPart>
+        <EventTypeID>19</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="2">
+        <Minute>0</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>0</MatchPart>
+        <EventTypeID>21</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText>Titulares: &lt;a href="/Club/Players/Player.aspx?playerId=512055812" title="de Ara&amp;#250;jo" class="homeplayer"&gt;de Araújo&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=512055819" title="Belchior" class="homeplayer"&gt;Belchior&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=512055822" title="de Jesus" class="homeplayer"&gt;de Jesus&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=516657117" title="Feiteira" class="homeplayer"&gt;Feiteira&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=512055821" title="Martins" class="homeplayer"&gt;Martins&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=515931834" title="Cotrim" class="homeplayer"&gt;Cotrim&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=475860741" title="Sotomayor" class="homeplayer"&gt;Sotomayor&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=512418057" title="Ferreira" class="homeplayer"&gt;Ferreira&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=512496946" title="Quintela" class="homeplayer"&gt;Quintela&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=459658446" title="Barbăscumpă" class="homeplayer"&gt;Barbăscumpă&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=512055827" title="Teixeira" class="homeplayer"&gt;Teixeira&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;</EventText>
+      </Event>
+      <Event Index="3">
+        <Minute>0</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>0</MatchPart>
+        <EventTypeID>21</EventTypeID>
+        <EventVariation>4</EventVariation>
+        <EventText>Entram em campo os jogadores: &lt;a href="/Club/Players/Player.aspx?playerId=440565440" title="Torres" class="awayplayer"&gt;Torres&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=475230732" title="Rosowski" class="awayplayer"&gt;Rosowski&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=474979431" title="Bara" class="awayplayer"&gt;Bara&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=458046083" title="Cs&amp;#225;bi" class="awayplayer"&gt;Csábi&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=468636759" title="Rimbert" class="awayplayer"&gt;Rimbert&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=463727626" title="Torrecilla" class="awayplayer"&gt;Torrecilla&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Lirik" class="awayplayer"&gt;Lirik&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=454390628" title="Tiller" class="awayplayer"&gt;Tiller&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=514054002" title="Alves" class="awayplayer"&gt;Alves&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=512826177" title="Cruz" class="awayplayer"&gt;Cruz&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=513902928" title="Sch&amp;#252;ermann" class="awayplayer"&gt;Schüermann&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;</EventText>
+      </Event>
+      <Event Index="4">
+        <Minute>0</Minute>
+        <SubjectPlayerID>1050203</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>1020503</ObjectPlayerID>
+        <MatchPart>0</MatchPart>
+        <EventTypeID>24</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>A equipa &lt;span class="hometeam"&gt;FC Silva Escura&lt;/span&gt; apresentou uma formação em 5-2-3. Quanto à equipa &lt;span class="awayteam"&gt;Example FC&lt;/span&gt;, a formação de eleição foi um 2-5-3. </EventText>
+      </Event>
+      <Event Index="5">
+        <Minute>0</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>0</MatchPart>
+        <EventTypeID>598</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="6">
+        <Minute>0</Minute>
+        <SubjectPlayerID>144</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>335</EventTypeID>
+        <EventVariation>4</EventVariation>
+        <EventText>O treinador da equipa &lt;span class="hometeam"&gt;Escura&lt;/span&gt; afirmou: "Na minha equipa sabemos o que cada jogador vai fazer a qualquer momento. Os automatismos estão implantados e a mecanização das movimentações é uma realidade. Nada foge ao que programámos e treinámos durante a semana. Somos um autêntico relógio suíço. Em suma, vamos jogar em espontaneidade."</EventText>
+      </Event>
+      <Event Index="7">
+        <Minute>4</Minute>
+        <SubjectPlayerID>514054002</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>172</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText>Uma rápida troca de bola na esquerda ao minuto 4 do encontro deixou o jogador da equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=514054002" title="&amp;#205;caro Gabriel Alves" class="awayplayer"&gt;Ícaro Gabriel Alves&lt;/a&gt;, isolado para marcar. 0 - 1 para os visitantes.</EventText>
+      </Event>
+      <Event Index="8">
+        <Minute>12</Minute>
+        <SubjectPlayerID>458046083</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>285</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText>Após 12 minutos de jogo, a equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt; beneficiou de um livre indireto. A opção do marcador recaiu num lance estudado que, estranhamente, surpreendeu a maior parte dos seus próprios colegas. &lt;a href="/Club/Players/Player.aspx?playerId=458046083" title="Bence Cs&amp;#225;bi" class="awayplayer"&gt;Bence Csábi&lt;/a&gt; acabou por conseguir rematar de um ângulo difícil mas a bola passou bastante ao lado da baliza.</EventText>
+      </Event>
+      <Event Index="9">
+        <Minute>17</Minute>
+        <SubjectPlayerID>36</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>471</EventTypeID>
+        <EventVariation>3</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="10">
+        <Minute>20</Minute>
+        <SubjectPlayerID>513902928</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>283</EventTypeID>
+        <EventVariation>4</EventVariation>
+        <EventText>Muita sorte agora para a equipa da casa! Depois de uma jogada rápida de entendimento da equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt;,  pelo lado direito, &lt;a href="/Club/Players/Player.aspx?playerId=513902928" title="Tino Sch&amp;#252;ermann" class="awayplayer"&gt;Tino Schüermann&lt;/a&gt; apareceu no um para um com o guarda-redes adversário… passou por ele… e quando os jornalistas presentes já se preparavam para gritar golo, um defesa caseiro consegue fazer o corte de carrinho na hora H, evitando o golo ao minuto 20.</EventText>
+      </Event>
+      <Event Index="11">
+        <Minute>21</Minute>
+        <SubjectPlayerID>468636759</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512418057</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>239</EventTypeID>
+        <EventVariation>3</EventVariation>
+        <EventText>Algumas fintas rápidas de &lt;a href="/Club/Players/Player.aspx?playerId=468636759" title="Luc Rimbert" class="awayplayer"&gt;Luc Rimbert&lt;/a&gt; deixaram &lt;a href="/Club/Players/Player.aspx?playerId=512418057" title="Augusto Ferreira" class="homeplayer"&gt;Augusto Ferreira&lt;/a&gt; para trás ao 21º minuto, o remate errou o alvo por pouco.</EventText>
+      </Event>
+      <Event Index="12">
+        <Minute>22</Minute>
+        <SubjectPlayerID>512826177</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>181</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText>No 22º minuto, a equipa  &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt; aumentou a sua vantagem quando &lt;a href="/Club/Players/Player.aspx?playerId=512826177" title="Thomas Cruz" class="awayplayer"&gt;Thomas Cruz&lt;/a&gt; surgiu no meio dos defesas e disparou para a baliza, marcando o 0 - 2 para os visitantes.</EventText>
+      </Event>
+      <Event Index="13">
+        <Minute>26</Minute>
+        <SubjectPlayerID>475253790</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>1</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>416</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>Aos 26 minutos de jogo, o &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Zekai Lirik" class="awayplayer"&gt;Zekai Lirik&lt;/a&gt; da equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt; torceu a mão direita num choque com um adversário e teve que sair de campo com uma lesão ligeira.</EventText>
+      </Event>
+      <Event Index="14">
+        <Minute>26</Minute>
+        <SubjectPlayerID>475253790</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>425</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>Devido a esta trágica mudança de acontecimentos, a equipa teve que continuar a partida com um jogador a menos.</EventText>
+      </Event>
+      <Event Index="15">
+        <Minute>28</Minute>
+        <SubjectPlayerID>468636759</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>283</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText>Após uma saída extemporânea do guardião aos 28 minutos, foi necessário um corte de cabeça em cima da linha de golo por parte de um jogador da casa, que impediu assim o golo da equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt;, depois de uma boa jogada pelo lado direito.</EventText>
+      </Event>
+      <Event Index="16">
+        <Minute>30</Minute>
+        <SubjectPlayerID>475253790</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>1</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>454</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="17">
+        <Minute>45</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>45</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>O árbitro apitou para o intervalo, o resultado registado é de 0 para a equipa da casa, 2 para a equipa visitante.</EventText>
+      </Event>
+      <Event Index="18">
+        <Minute>45</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>61</ObjectPlayerID>
+        <MatchPart>1</MatchPart>
+        <EventTypeID>40</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText>&lt;span class="awayteam"&gt;Desportivo&lt;/span&gt; dominou o jogo, controlou a posse de bola durante 61% do tempo destes quarenta e cinco minutos.&lt;br /&gt;&lt;br /&gt;</EventText>
+      </Event>
+      <Event Index="19">
+        <Minute>46</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>597</EventTypeID>
+        <EventVariation>3</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="20">
+        <Minute>49</Minute>
+        <SubjectPlayerID>513902928</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>183</EventTypeID>
+        <EventVariation>4</EventVariation>
+        <EventText>Os adeptos da equipa da casa ficaram muito dececionados quando o jogador &lt;a href="/Club/Players/Player.aspx?playerId=513902928" title="Tino Sch&amp;#252;ermann" class="awayplayer"&gt;Tino Schüermann&lt;/a&gt; apareceu pela direita, rematando forte para a baliza. O remate indefensável resultou em mais um golo para a equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt;, ao 49º minuto, que agora está a ganhar por 0 - 3.</EventText>
+      </Event>
+      <Event Index="21">
+        <Minute>58</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>11407</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>464</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="22">
+        <Minute>65</Minute>
+        <SubjectPlayerID>459658446</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>463005910</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>352</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>Ao 65º minuto, o árbitro permitiu que se procedesse à substituição na equipa &lt;span class="hometeam"&gt;Escura&lt;/span&gt;. &lt;a href="/Club/Players/Player.aspx?playerId=463005910" title="Jo&amp;#227;o Lu&amp;#237;s Diogo" class="homeplayer"&gt;João Luís Diogo&lt;/a&gt; entrou para o lugar de &lt;a href="/Club/Players/Player.aspx?playerId=459658446" title="Gabriel Barbăscumpă" class="homeplayer"&gt;Gabriel Barbăscumpă&lt;/a&gt;.</EventText>
+      </Event>
+      <Event Index="23">
+        <Minute>65</Minute>
+        <SubjectPlayerID>459658446</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>512055827</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>81</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>O jogador &lt;a href="/Club/Players/Player.aspx?playerId=459658446" title="Gabriel Barbăscumpă" class="homeplayer"&gt;Gabriel Barbăscumpă&lt;/a&gt; fez o seu trabalho e marcou o seu último livre do dia. O &lt;a href="/Club/Players/Player.aspx?playerId=512055827" title="Josu&amp;#233; Teixeira" class="homeplayer"&gt;Josué Teixeira&lt;/a&gt; terá agora a oportunidade de mostrar as suas capacidades nos lances de bola parada.</EventText>
+      </Event>
+      <Event Index="24">
+        <Minute>65</Minute>
+        <SubjectPlayerID>512826177</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>281</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText>Decorria o minuto 65 da partida, quando &lt;a href="/Club/Players/Player.aspx?playerId=512826177" title="Thomas Cruz" class="awayplayer"&gt;Thomas Cruz&lt;/a&gt; encontrou maneira de furar a muralha defensiva adversária pelo centro, quase acrescentando mais um golo ao marcador. Apesar da boa jogada, o remate deixou muito a desejar e saiu fraco ao lado da baliza.</EventText>
+      </Event>
+      <Event Index="25">
+        <Minute>69</Minute>
+        <SubjectPlayerID>513902928</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>281</EventTypeID>
+        <EventVariation>3</EventVariation>
+        <EventText>Após 69 minutos &lt;a href="/Club/Players/Player.aspx?playerId=513902928" title="Tino Sch&amp;#252;ermann" class="awayplayer"&gt;Tino Schüermann&lt;/a&gt; esteve perto de aumentar a liderança dos forasteiros com um cabeceamento, mas &lt;a href="/Club/Players/Player.aspx?playerId=512055812" title="Rafael de Ara&amp;#250;jo" class="homeplayer"&gt;Rafael de Araújo&lt;/a&gt; com excelentes reflexos afastou o perigo.</EventText>
+      </Event>
+      <Event Index="26">
+        <Minute>72</Minute>
+        <SubjectPlayerID>474979431</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>512055812</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>207</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText>Ao 72º minuto de jogo &lt;a href="/Club/Players/Player.aspx?playerId=474979431" title="Laurenţiu-Cristian Bara" class="awayplayer"&gt;Laurenţiu-Cristian Bara&lt;/a&gt; disparou um potente remate do meio da rua, infelizmente com pouca direção.</EventText>
+      </Event>
+      <Event Index="27">
+        <Minute>74</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>921</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>451</EventTypeID>
+        <EventVariation>3</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="28">
+        <Minute>78</Minute>
+        <SubjectPlayerID>512055827</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>440565440</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>203</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText>&lt;a href="/Club/Players/Player.aspx?playerId=512055827" title="Josu&amp;#233; Teixeira" class="homeplayer"&gt;Josué Teixeira&lt;/a&gt; quase reduziu quando se desmarcou pelo lado direito, mas o remate saiu torto acabando por morrer nas mãos do guardião.</EventText>
+      </Event>
+      <Event Index="29">
+        <Minute>89</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>75</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>O árbitro anunciou que se iriam jogar mais 1 minuto, dando aos adeptos uma esperança de um último ataque da sua equipa antes do apito final.</EventText>
+      </Event>
+      <Event Index="30">
+        <Minute>89</Minute>
+        <SubjectPlayerID>512055819</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>440565440</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>203</EventTypeID>
+        <EventVariation>3</EventVariation>
+        <EventText>&lt;a href="/Club/Players/Player.aspx?playerId=512055819" title="David Belchior" class="homeplayer"&gt;David Belchior&lt;/a&gt; correspondeu a um belo trabalho da equipa &lt;span class="hometeam"&gt;Escura&lt;/span&gt; no flanco direito, mas &lt;a href="/Club/Players/Player.aspx?playerId=440565440" title="Regino Torres" class="awayplayer"&gt;Regino Torres&lt;/a&gt; opôs-se com sucesso.</EventText>
+      </Event>
+      <Event Index="31">
+        <Minute>91</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>0</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>599</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText>O encontro acabou com 0 - 3 no marcador.</EventText>
+      </Event>
+      <Event Index="32">
+        <Minute>91</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>601</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="33">
+        <Minute>91</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>921</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>603</EventTypeID>
+        <EventVariation>1</EventVariation>
+        <EventText></EventText>
+      </Event>
+      <Event Index="34">
+        <Minute>91</Minute>
+        <SubjectPlayerID>0</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>55</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>40</EventTypeID>
+        <EventVariation>3</EventVariation>
+        <EventText>Os jogadores da equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt; conseguiram levar a melhor na batalha do meio-campo com 55% de posse de bola.&lt;br /&gt;&lt;br /&gt;</EventText>
+      </Event>
+      <Event Index="35">
+        <Minute>91</Minute>
+        <SubjectPlayerID>512055821</SubjectPlayerID>
+        <SubjectTeamID>3296115</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>41</EventTypeID>
+        <EventVariation>2</EventVariation>
+        <EventText>&lt;a href="/Club/Players/Player.aspx?playerId=512055821" title="Jesus Martins" class="homeplayer"&gt;Jesus Martins&lt;/a&gt; fez uma exibição excecional e decerto todos os canais vão repetir as jogadas do jogador da equipa &lt;span class="hometeam"&gt;Escura&lt;/span&gt; várias vezes.</EventText>
+      </Event>
+      <Event Index="36">
+        <Minute>91</Minute>
+        <SubjectPlayerID>514054002</SubjectPlayerID>
+        <SubjectTeamID>1000002</SubjectTeamID>
+        <ObjectPlayerID>0</ObjectPlayerID>
+        <MatchPart>2</MatchPart>
+        <EventTypeID>41</EventTypeID>
+        <EventVariation>5</EventVariation>
+        <EventText>Uma força da Natureza, &lt;a href="/Club/Players/Player.aspx?playerId=514054002" title="&amp;#205;caro Gabriel Alves" class="awayplayer"&gt;Ícaro Gabriel Alves&lt;/a&gt; mostrou o porquê de ser chamado "A Relíquia" pelos colegas da equipa &lt;span class="awayteam"&gt;Desportivo&lt;/span&gt;!</EventText>
+      </Event>
+    </EventList>
+  </Match>
+</HattrickData>

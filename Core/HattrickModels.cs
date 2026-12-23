@@ -1,149 +1,131 @@
+using System.Net;
+using i28511.Hattrick.OAuth.Models;
+
 namespace i28511.Hattrick.ApiTrick.Core;
 
 /// <summary>
-/// Base request for all Hattrick API calls.
+/// Base request for all Hattrick CHPP calls. Properties marked with <see cref="QueryParameterAttribute"/>
+/// go in the query string; properties marked with <see cref="FormParameterAttribute"/> go in the body of a
+/// signed POST request.
 /// </summary>
 public abstract record HattrickRequest
 {
-    /// <summary>
-    /// OAuth access token.
-    /// </summary>
+    /// <summary>OAuth access token of the user.</summary>
     public required string AccessToken { get; init; }
 
-    /// <summary>
-    /// OAuth access token secret.
-    /// </summary>
+    /// <summary>OAuth access token secret of the user.</summary>
     public required string AccessTokenSecret { get; init; }
 
-    /// <summary>
-    /// API version to use. If null, uses the latest version.
-    /// </summary>
+    /// <summary>CHPP file version to request. Null uses the latest version registered for the file.</summary>
     public string? Version { get; init; }
 
-    /// <summary>
-    /// Gets the file name for this request.
-    /// </summary>
+    /// <summary>The CHPP file name (the <c>file</c> parameter).</summary>
     internal abstract string FileName { get; }
+
+    /// <summary>The extended permission a write action needs, or null for reads and free actions.</summary>
+    internal virtual OAuthScope? RequiredScope => null;
 }
 
-/// <summary>
-/// Represents the raw XML response from Hattrick.
-/// </summary>
+/// <summary>A parsed CHPP response: the common header plus the file's data.</summary>
 public sealed record HattrickResponse<T> where T : class
 {
-    /// <summary>
-    /// The file name from the response.
-    /// </summary>
+    /// <summary>The file name the server reports (for example <c>teamdetails.xml</c>).</summary>
     public required string FileName { get; init; }
 
-    /// <summary>
-    /// The API version from the response.
-    /// </summary>
+    /// <summary>The version the server answered with.</summary>
     public required string Version { get; init; }
 
-    /// <summary>
-    /// The user ID associated with the request.
-    /// </summary>
-    public required string UserId { get; init; }
+    /// <summary>The ID of the user the access token belongs to, when present.</summary>
+    public long? UserId { get; init; }
 
-    /// <summary>
-    /// When the data was fetched.
-    /// </summary>
-    public required DateTime FetchedDate { get; init; }
+    /// <summary>When the server produced the response (Hattrick time).</summary>
+    public DateTime? FetchedDate { get; init; }
 
-    /// <summary>
-    /// The parsed data payload.
-    /// </summary>
-    public T? Data { get; init; }
-
-    /// <summary>
-    /// Error information if the request failed.
-    /// </summary>
-    public HattrickError? Error { get; init; }
-
-    /// <summary>
-    /// Whether the response contains an error.
-    /// </summary>
-    public bool IsError => Error is not null;
-
-    /// <summary>
-    /// Whether the response was successful.
-    /// </summary>
-    public bool IsSuccess => Error is null && Data is not null;
+    /// <summary>The parsed data.</summary>
+    public required T Data { get; init; }
 }
 
-/// <summary>
-/// Represents an error from the Hattrick API.
-/// </summary>
+/// <summary>An error element returned by CHPP.</summary>
 public sealed record HattrickError
 {
-    /// <summary>
-    /// Error message.
-    /// </summary>
+    /// <summary>Error message.</summary>
     public required string Message { get; init; }
 
-    /// <summary>
-    /// Error code.
-    /// </summary>
+    /// <summary>CHPP error code (for example 51 for an unknown match).</summary>
     public required int Code { get; init; }
 
-    /// <summary>
-    /// Error GUID for tracking.
-    /// </summary>
+    /// <summary>Error GUID, useful when reporting the problem to Hattrick.</summary>
     public string? Guid { get; init; }
 
-    /// <summary>
-    /// Server that generated the error.
-    /// </summary>
+    /// <summary>Server that generated the error.</summary>
     public string? Server { get; init; }
 
-    /// <summary>
-    /// The request that caused the error.
-    /// </summary>
+    /// <summary>The request as the server saw it.</summary>
     public string? Request { get; init; }
-
-    /// <summary>
-    /// Line number where the error occurred (if applicable).
-    /// </summary>
-    public int? LineNumber { get; init; }
 }
 
 /// <summary>
-/// Exception thrown when a Hattrick API call fails.
+/// Thrown when a CHPP call fails: an HTTP error (<see cref="HttpStatus"/>), a CHPP error element
+/// (<see cref="Error"/>), an unsupported version, or a response that cannot be parsed.
+/// Messages never contain tokens or signatures.
 /// </summary>
-public sealed class HattrickApiException : Exception
-{    /// <summary>The error details.</summary>
-    public HattrickError Error { get; }    /// <summary>Creates an exception from an error response.</summary>
-
+public class HattrickApiException : Exception
+{
+    /// <summary>Creates an exception from a CHPP error element.</summary>
     public HattrickApiException(HattrickError error)
         : base($"Hattrick API error {error.Code}: {error.Message}")
     {
         Error = error;
-    }    /// <summary>Creates an exception with a message.</summary>
+    }
 
+    /// <summary>Creates an exception for an HTTP error status.</summary>
+    public HattrickApiException(HttpStatusCode status, string message) : base(message)
+    {
+        HttpStatus = status;
+    }
+
+    /// <summary>Creates an exception with a message.</summary>
     public HattrickApiException(string message) : base(message)
     {
-        Error = new HattrickError
-        {
-            Message = message,
-            Code = -1
-        };
-    }    /// <summary>Creates an exception with a message and inner exception.</summary>
-
-    public HattrickApiException(string message, Exception innerException)
-        : base(message, innerException)
-    {
-        Error = new HattrickError
-        {
-            Message = message,
-            Code = -1
-        };
     }
+
+    /// <summary>Creates an exception with a message and inner exception.</summary>
+    public HattrickApiException(string message, Exception innerException) : base(message, innerException)
+    {
+    }
+
+    /// <summary>The CHPP error element, when the server returned one.</summary>
+    public HattrickError? Error { get; }
+
+    /// <summary>The HTTP status, when the server answered with an HTTP error.</summary>
+    public HttpStatusCode? HttpStatus { get; }
+
+    /// <summary>The CHPP error code, when the server returned one.</summary>
+    public int? ErrorCode => Error?.Code;
 }
 
 /// <summary>
-/// Marks a property as a query parameter for the request.
+/// Thrown when Hattrick refuses a write action because the access token lacks the extended permission
+/// (<see cref="RequiredScope"/>). Authorize again requesting that scope.
 /// </summary>
+public sealed class InsufficientPermissionException : HattrickApiException
+{
+    /// <summary>Creates the exception for <paramref name="error"/> and the scope the action needs.</summary>
+    public InsufficientPermissionException(HattrickError error, OAuthScope requiredScope)
+        : base(error)
+    {
+        RequiredScope = requiredScope;
+    }
+
+    /// <summary>The extended permission the action needs.</summary>
+    public OAuthScope RequiredScope { get; }
+
+    /// <inheritdoc/>
+    public override string Message =>
+        $"{base.Message} (the access token needs the extended permission '{RequiredScope.ToScopeString()}')";
+}
+
+/// <summary>Marks a request property as a query string parameter.</summary>
 [AttributeUsage(AttributeTargets.Property)]
 public sealed class QueryParameterAttribute : Attribute
 {
@@ -160,4 +142,21 @@ public sealed class QueryParameterAttribute : Attribute
 
     /// <summary>The CHPP parameter name, or null to use the property name in camelCase.</summary>
     public string? Name { get; }
+}
+
+/// <summary>
+/// Marks a request property as a form parameter: the request is sent as a signed POST with the
+/// parameter in an <c>application/x-www-form-urlencoded</c> body.
+/// </summary>
+[AttributeUsage(AttributeTargets.Property)]
+public sealed class FormParameterAttribute : Attribute
+{
+    /// <summary>Uses <paramref name="name"/> as the parameter name, exactly as CHPP expects it.</summary>
+    public FormParameterAttribute(string name)
+    {
+        Name = name;
+    }
+
+    /// <summary>The CHPP parameter name.</summary>
+    public string Name { get; }
 }

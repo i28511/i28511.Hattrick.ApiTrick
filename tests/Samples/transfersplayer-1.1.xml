@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>transfersplayer.xml</FileName>
+  <Version>1.1</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:21</FetchedDate>
+  <Transfers>
+    <StartDate>2023-03-08 11:41:00</StartDate>
+    <EndDate>2023-03-08 11:41:00</EndDate>
+    <Player>
+      <PlayerID>475253790</PlayerID>
+      <PlayerName>Zekai Lirik</PlayerName>
+      <TeamId>1000002</TeamId>
+    </Player>
+    <Transfer>
+      <TransferID>362327299</TransferID>
+      <Deadline>2023-03-08 11:41:00</Deadline>
+      <Buyer>
+        <BuyerTeamID>1000002</BuyerTeamID>
+        <BuyerTeamName>Example FC</BuyerTeamName>
+      </Buyer>
+      <Seller>
+        <SellerTeamID>1963392</SellerTeamID>
+        <SellerTeamName>Beşiktaş.FK</SellerTeamName>
+      </Seller>
+      <Price>1500000</Price>
+      <TSI>1540</TSI>
+    </Transfer>
+  </Transfers>
+</HattrickData>

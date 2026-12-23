@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>youthplayerlist.xml</FileName>
+  <Version>1.4</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:43</FetchedDate>
+  <PlayerList>
+    <YouthPlayer>
+      <YouthPlayerID>428140355</YouthPlayerID>
+      <FirstName>Albano</FirstName>
+      <NickName />
+      <LastName>Zúquete</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>439733793</YouthPlayerID>
+      <FirstName>Albino</FirstName>
+      <NickName />
+      <LastName>Santos</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>447181308</YouthPlayerID>
+      <FirstName>Arlindo</FirstName>
+      <NickName />
+      <LastName>Craveiro</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>429609185</YouthPlayerID>
+      <FirstName>Arménio</FirstName>
+      <NickName />
+      <LastName>de Almeida</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>453108665</YouthPlayerID>
+      <FirstName>Brandão Maria</FirstName>
+      <NickName />
+      <LastName>Isidro</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>434270716</YouthPlayerID>
+      <FirstName>Domingos</FirstName>
+      <NickName />
+      <LastName>Vítor</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>446672920</YouthPlayerID>
+      <FirstName>Edgar</FirstName>
+      <NickName />
+      <LastName>Silva</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>437634061</YouthPlayerID>
+      <FirstName>Elias</FirstName>
+      <NickName />
+      <LastName>Montoia</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>443632088</YouthPlayerID>
+      <FirstName>Emílio</FirstName>
+      <NickName />
+      <LastName>Fonte</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>434170670</YouthPlayerID>
+      <FirstName>Gilberto</FirstName>
+      <NickName />
+      <LastName>Gabriel</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>451241615</YouthPlayerID>
+      <FirstName>Hernâni</FirstName>
+      <NickName />
+      <LastName>Lemos</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>445265652</YouthPlayerID>
+      <FirstName>Hilário</FirstName>
+      <NickName />
+      <LastName>Duarte</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>447378034</YouthPlayerID>
+      <FirstName>Jacob</FirstName>
+      <NickName />
+      <LastName>Noronha</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>433214562</YouthPlayerID>
+      <FirstName>Julião</FirstName>
+      <NickName />
+      <LastName>Delfim</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>439981622</YouthPlayerID>
+      <FirstName>Marcos António</FirstName>
+      <NickName />
+      <LastName>Soares</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>440948416</YouthPlayerID>
+      <FirstName>Miguel</FirstName>
+      <NickName />
+      <LastName>Melícia</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>431739105</YouthPlayerID>
+      <FirstName>Rui</FirstName>
+      <NickName />
+      <LastName>Iria</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+    <YouthPlayer>
+      <YouthPlayerID>434458380</YouthPlayerID>
+      <FirstName>Zebedeu</FirstName>
+      <NickName />
+      <LastName>Pinho</LastName>
+      <GenderID>1</GenderID>
+    </YouthPlayer>
+  </PlayerList>
+</HattrickData>

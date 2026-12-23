@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>leaguedetails.xml</FileName>
+  <Version>1.6</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:28</FetchedDate>
+  <LeagueID>25</LeagueID>
+  <LeagueName>Portugal</LeagueName>
+  <LeagueLevel>4</LeagueLevel>
+  <MaxLevel>7</MaxLevel>
+  <LeagueLevelUnitID>3775</LeagueLevelUnitID>
+  <LeagueLevelUnitName>IV.50</LeagueLevelUnitName>
+  <CurrentMatchRound>7</CurrentMatchRound>
+  <Rank>38</Rank>
+  <Team>
+    <UserId>7068150</UserId>
+    <TeamID>83901</TeamID>
+    <TeamName>Académica do Corvo</TeamName>
+    <Position>1</Position>
+    <PositionChange>0</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>27</GoalsFor>
+    <GoalsAgainst>6</GoalsAgainst>
+    <Points>16</Points>
+    <Won>5</Won>
+    <Draws>1</Draws>
+    <Lost>0</Lost>
+  </Team>
+  <Team>
+    <UserId>11689634</UserId>
+    <TeamID>563721</TeamID>
+    <TeamName>PASTILHADOS</TeamName>
+    <Position>2</Position>
+    <PositionChange>0</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>23</GoalsFor>
+    <GoalsAgainst>8</GoalsAgainst>
+    <Points>15</Points>
+    <Won>5</Won>
+    <Draws>0</Draws>
+    <Lost>1</Lost>
+  </Team>
+  <Team>
+    <UserId>7184992</UserId>
+    <TeamID>1407424</TeamID>
+    <TeamName>FC Jorgito</TeamName>
+    <Position>3</Position>
+    <PositionChange>0</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>19</GoalsFor>
+    <GoalsAgainst>12</GoalsAgainst>
+    <Points>11</Points>
+    <Won>3</Won>
+    <Draws>2</Draws>
+    <Lost>1</Lost>
+  </Team>
+  <Team>
+    <UserId>12184301</UserId>
+    <TeamID>1885812</TeamID>
+    <TeamName>Pax F.C.</TeamName>
+    <Position>4</Position>
+    <PositionChange>1</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>12</GoalsFor>
+    <GoalsAgainst>14</GoalsAgainst>
+    <Points>9</Points>
+    <Won>3</Won>
+    <Draws>0</Draws>
+    <Lost>3</Lost>
+  </Team>
+  <Team>
+    <UserId>9072788</UserId>
+    <TeamID>1863751</TeamID>
+    <TeamName>Clube Real Football</TeamName>
+    <Position>5</Position>
+    <PositionChange>2</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>12</GoalsFor>
+    <GoalsAgainst>19</GoalsAgainst>
+    <Points>7</Points>
+    <Won>2</Won>
+    <Draws>1</Draws>
+    <Lost>3</Lost>
+  </Team>
+  <Team>
+    <UserId>1000001</UserId>
+    <TeamID>1000002</TeamID>
+    <TeamName>Example FC</TeamName>
+    <Position>6</Position>
+    <PositionChange>0</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>14</GoalsFor>
+    <GoalsAgainst>17</GoalsAgainst>
+    <Points>5</Points>
+    <Won>1</Won>
+    <Draws>2</Draws>
+    <Lost>3</Lost>
+  </Team>
+  <Team>
+    <UserId>384343</UserId>
+    <TeamID>86542</TeamID>
+    <TeamName>Ratinhos Cegos</TeamName>
+    <Position>7</Position>
+    <PositionChange>0</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>6</GoalsFor>
+    <GoalsAgainst>21</GoalsAgainst>
+    <Points>4</Points>
+    <Won>1</Won>
+    <Draws>1</Draws>
+    <Lost>4</Lost>
+  </Team>
+  <Team>
+    <UserId>12444102</UserId>
+    <TeamID>1408462</TeamID>
+    <TeamName>Dinamo Garajau</TeamName>
+    <Position>8</Position>
+    <PositionChange>0</PositionChange>
+    <Matches>6</Matches>
+    <GoalsFor>7</GoalsFor>
+    <GoalsAgainst>23</GoalsAgainst>
+    <Points>1</Points>
+    <Won>0</Won>
+    <Draws>1</Draws>
+    <Lost>5</Lost>
+  </Team>
+</HattrickData>

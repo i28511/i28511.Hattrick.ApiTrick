@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>playerdetails.xml</FileName>
+  <Version>3.3</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:19</FetchedDate>
+  <UserSupporterTier>none</UserSupporterTier>
+  <IsPlayingMatch>False</IsPlayingMatch>
+  <Player>
+    <PlayerID>475253790</PlayerID>
+    <FirstName>Zekai</FirstName>
+    <NickName></NickName>
+    <LastName>Lirik</LastName>
+    <PlayerNumber>3</PlayerNumber>
+    <PlayerCategoryID>0</PlayerCategoryID>
+    <OwnerNotes></OwnerNotes>
+    <Age>29</Age>
+    <AgeDays>102</AgeDays>
+    <NextBirthDay>2027-01-02 11:40:00</NextBirthDay>
+    <GenderID>1</GenderID>
+    <ArrivalDate>2023-03-08 11:42:00</ArrivalDate>
+    <PlayerForm>6</PlayerForm>
+    <Cards>0</Cards>
+    <InjuryLevel>-1</InjuryLevel>
+    <Statement></Statement>
+    <PlayerLanguage>Türkçe</PlayerLanguage>
+    <PlayerLanguageID>19</PlayerLanguageID>
+    <TrainerData />
+    <OwningTeam>
+      <TeamID>1000002</TeamID>
+      <TeamName>Example FC</TeamName>
+      <LeagueID>25</LeagueID>
+    </OwningTeam>
+    <Salary>253560</Salary>
+    <IsAbroad>True</IsAbroad>
+    <Agreeability>2</Agreeability>
+    <Aggressiveness>4</Aggressiveness>
+    <Honesty>1</Honesty>
+    <Experience>8</Experience>
+    <Loyalty>20</Loyalty>
+    <MotherClubBonus>False</MotherClubBonus>
+    <MotherClub>
+      <TeamID>1963392</TeamID>
+      <TeamName>Beşiktaş.FK</TeamName>
+    </MotherClub>
+    <Leadership>5</Leadership>
+    <Specialty>1</Specialty>
+    <NativeCountryID>31</NativeCountryID>
+    <NativeLeagueID>32</NativeLeagueID>
+    <NativeLeagueName>Türkiye</NativeLeagueName>
+    <TSI>140170</TSI>
+    <PlayerSkills>
+      <StaminaSkill>6</StaminaSkill>
+      <KeeperSkill>1</KeeperSkill>
+      <PlaymakerSkill>14</PlaymakerSkill>
+      <ScorerSkill>7</ScorerSkill>
+      <PassingSkill>10</PassingSkill>
+      <WingerSkill>4</WingerSkill>
+      <DefenderSkill>13</DefenderSkill>
+      <SetPiecesSkill>3</SetPiecesSkill>
+    </PlayerSkills>
+    <Caps>0</Caps>
+    <CapsU20>0</CapsU20>
+    <CareerGoals>35</CareerGoals>
+    <CareerHattricks>0</CareerHattricks>
+    <LeagueGoals>2</LeagueGoals>
+    <CupGoals>0</CupGoals>
+    <FriendliesGoals>0</FriendliesGoals>
+    <MatchesCurrentTeam>300</MatchesCurrentTeam>
+    <GoalsCurrentTeam>35</GoalsCurrentTeam>
+    <AssistsCurrentTeam>28</AssistsCurrentTeam>
+    <CareerAssists>28</CareerAssists>
+    <TransferListed>False</TransferListed>
+    <TransferDetails />
+    <TransferCompareAverage>20179000</TransferCompareAverage>
+    <TransferCompareAverageDate>2026-09-12 04:32:00</TransferCompareAverageDate>
+    <FamilyRelation />
+    <TrophyList />
+  </Player>
+</HattrickData>

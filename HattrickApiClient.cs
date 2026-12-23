@@ -1,7 +1,9 @@
 using System.Globalization;
+using System.Net;
 using System.Reflection;
 using System.Xml;
-using System.Xml.Serialization;
+using System.Xml.Linq;
+using i28511.Hattrick.ApiTrick.Parsing;
 using i28511.Hattrick.ApiTrick.Versioning;
 using i28511.Hattrick.OAuth.Abstractions;
 using i28511.Hattrick.OAuth.Models;
@@ -9,27 +11,32 @@ using Microsoft.Extensions.Options;
 
 namespace i28511.Hattrick.ApiTrick;
 
-/// <summary>
-/// Main client for interacting with the Hattrick CHPP API.
-/// </summary>
+/// <summary>Sends CHPP requests and parses the responses.</summary>
 public interface IHattrickApiClient
 {
     /// <summary>
-    /// Executes a request to the Hattrick API.
+    /// Sends <paramref name="request"/> (a signed GET, or a signed POST when the request has form
+    /// parameters) and parses the response with the parser registered for <typeparamref name="TDomain"/>
+    /// and the resolved version.
     /// </summary>
+    /// <exception cref="HattrickApiException">
+    /// HTTP error, CHPP error element, unsupported version or unparseable response.
+    /// </exception>
+    /// <exception cref="InsufficientPermissionException">
+    /// A write action refused because the token lacks its extended permission.
+    /// </exception>
     Task<HattrickResponse<TDomain>> ExecuteAsync<TDomain>(
         HattrickRequest request,
         CancellationToken cancellationToken = default) where TDomain : class;
 }
 
 /// <summary>
-/// Default implementation of the Hattrick API client. Requests are signed by
-/// <see cref="IChppRequestSigner"/> from the i28511.Hattrick.OAuth package.
+/// Default client. Requests are signed by <see cref="IChppRequestSigner"/> from the i28511.Hattrick.OAuth
+/// package; tokens travel in each request and are never stored.
 /// </summary>
 public sealed class HattrickApiClient : IHattrickApiClient
 {
     private readonly HttpClient _httpClient;
-    private readonly HattrickApiOptions _options;
     private readonly IVersionRegistry _versionRegistry;
     private readonly IServiceProvider _serviceProvider;
     private readonly IChppRequestSigner _requestSigner;
@@ -43,83 +50,83 @@ public sealed class HattrickApiClient : IHattrickApiClient
         IChppRequestSigner requestSigner)
     {
         _httpClient = httpClient ?? throw new ArgumentNullException(nameof(httpClient));
-        _options = options?.Value ?? throw new ArgumentNullException(nameof(options));
+        ArgumentNullException.ThrowIfNull(options);
         _versionRegistry = versionRegistry ?? throw new ArgumentNullException(nameof(versionRegistry));
         _serviceProvider = serviceProvider ?? throw new ArgumentNullException(nameof(serviceProvider));
         _requestSigner = requestSigner ?? throw new ArgumentNullException(nameof(requestSigner));
 
-        _httpClient.Timeout = _options.RequestTimeout;
-    }    /// <inheritdoc/>
+        _httpClient.Timeout = options.Value.RequestTimeout;
+    }
 
+    /// <inheritdoc/>
     public async Task<HattrickResponse<TDomain>> ExecuteAsync<TDomain>(
         HattrickRequest request,
         CancellationToken cancellationToken = default) where TDomain : class
     {
         ArgumentNullException.ThrowIfNull(request);
 
+        // Resolved before anything is sent: an unsupported version never reaches the server.
         var version = _versionRegistry.ResolveVersion(request.FileName, request.Version);
+        var parser = GetParserFactory<TDomain>().GetParser(version);
 
         using var signedRequest = CreateSignedRequest(request, version);
-        using var response = await _httpClient.SendAsync(signedRequest, cancellationToken);
-        response.EnsureSuccessStatusCode();
+        using var response = await _httpClient.SendAsync(signedRequest, cancellationToken).ConfigureAwait(false);
+        var body = await response.Content.ReadAsStringAsync(cancellationToken).ConfigureAwait(false);
 
-        await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken);
-        
-        var wrapper = await DeserializeWrapperAsync(stream, cancellationToken);
-
-        if (wrapper.Error is not null)
+        if (!response.IsSuccessStatusCode)
         {
-            return new HattrickResponse<TDomain>
-            {
-                FileName = wrapper.FileName,
-                Version = wrapper.Version,
-                UserId = wrapper.UserId,
-                FetchedDate = wrapper.FetchedDate,
-                Error = wrapper.Error,
-                Data = null
-            };
+            throw HttpError(request.FileName, response.StatusCode);
         }
 
-        var parserFactory = GetParserFactory<TDomain>();
-        var parser = parserFactory.GetParser(version);
-        
-        stream.Position = 0;
-        var data = await parser.ParseAsync(stream, cancellationToken);
+        var document = ParseDocument(request.FileName, body);
+        var root = document.Root!;
+
+        if (ReadError(root) is { } error)
+        {
+            throw ChppWriteActions.IsPermissionError(error) && request.RequiredScope is { } scope
+                ? new InsufficientPermissionException(error, scope)
+                : new HattrickApiException(error);
+        }
 
         return new HattrickResponse<TDomain>
         {
-            FileName = wrapper.FileName,
-            Version = wrapper.Version,
-            UserId = wrapper.UserId,
-            FetchedDate = wrapper.FetchedDate,
-            Data = data,
-            Error = null
+            FileName = root.OptStr("FileName") ?? request.FileName,
+            Version = root.OptStr("Version") ?? version,
+            UserId = TryRead(() => root.OptLong("UserID")),
+            FetchedDate = TryRead(() => root.OptDate("FetchedDate")),
+            Data = parser.Parse(document)
         };
     }
 
     /// <summary>Builds the signed CHPP request for <paramref name="request"/>.</summary>
     internal HttpRequestMessage CreateSignedRequest(HattrickRequest request, string version)
     {
-        var parameters = new Dictionary<string, string?>(StringComparer.Ordinal)
-        {
-            ["version"] = version
-        };
-
+        var query = new Dictionary<string, string?>(StringComparer.Ordinal) { ["version"] = version };
         foreach (var (name, value) in GetQueryParameters(request))
         {
-            parameters[name] = value;
+            query[name] = value;
         }
 
-        return _requestSigner.CreateRequest(
+        var token = new OAuthAccessToken(request.AccessToken, request.AccessTokenSecret);
+        var form = GetFormParameters(request).ToList();
+
+        if (form.Count == 0)
+        {
+            return _requestSigner.CreateRequest(request.FileName, query, token);
+        }
+
+        return _requestSigner.CreatePostRequest(
             request.FileName,
-            parameters,
-            new OAuthAccessToken(request.AccessToken, request.AccessTokenSecret));
+            query,
+            form.ToDictionary(p => p.Key, p => p.Value, StringComparer.Ordinal),
+            token);
     }
 
     /// <summary>
     /// Reads the properties marked with <see cref="QueryParameterAttribute"/>. The name is the attribute's
     /// <see cref="QueryParameterAttribute.Name"/> or the property name in camelCase. Booleans are sent as
-    /// <c>true</c>/<c>false</c> and numbers and dates with the invariant culture.
+    /// <c>true</c>/<c>false</c>, dates as <c>yyyy-MM-dd</c> (or with the time when it is not midnight),
+    /// enumerations as their number and other values with the invariant culture.
     /// </summary>
     internal static IEnumerable<KeyValuePair<string, string?>> GetQueryParameters(HattrickRequest request)
     {
@@ -136,111 +143,91 @@ public sealed class HattrickApiClient : IHattrickApiClient
         }
     }
 
-    private static string? FormatValue(object? value) => value switch
+    /// <summary>Reads the properties marked with <see cref="FormParameterAttribute"/>.</summary>
+    internal static IEnumerable<KeyValuePair<string, string?>> GetFormParameters(HattrickRequest request)
+    {
+        foreach (var property in request.GetType().GetProperties())
+        {
+            if (property.GetCustomAttribute<FormParameterAttribute>(inherit: true) is { } attribute)
+            {
+                yield return new(attribute.Name, FormatValue(property.GetValue(request)));
+            }
+        }
+    }
+
+    /// <summary>Formats a parameter value as CHPP expects it.</summary>
+    internal static string? FormatValue(object? value) => value switch
     {
         null => null,
         bool b => b ? "true" : "false",
+        DateOnly d => d.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture),
+        DateTime d when d.TimeOfDay == TimeSpan.Zero => d.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture),
         DateTime d => d.ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture),
         Enum e => Convert.ToInt64(e, CultureInfo.InvariantCulture).ToString(CultureInfo.InvariantCulture),
         IFormattable f => f.ToString(null, CultureInfo.InvariantCulture),
         _ => value.ToString()
     };
 
-    private static Task<ResponseWrapper> DeserializeWrapperAsync(Stream stream, CancellationToken cancellationToken)
+    private static HattrickApiException HttpError(string file, HttpStatusCode status)
     {
-        var serializer = new XmlSerializer(typeof(ResponseWrapper));
-        using var reader = XmlReader.Create(stream, new XmlReaderSettings
+        var reason = status switch
         {
-            Async = true,
-            IgnoreWhitespace = true,
-            IgnoreComments = true
-        });
+            HttpStatusCode.Unauthorized => "authentication failed: the consumer key or the access token is invalid or was revoked",
+            HttpStatusCode.Forbidden => "access denied",
+            HttpStatusCode.NotFound => "the file or action does not exist",
+            >= HttpStatusCode.InternalServerError => "server error, try again later",
+            _ => "request failed"
+        };
 
-        var wrapper = (ResponseWrapper?)serializer.Deserialize(reader);        return Task.FromResult(wrapper ?? throw new HattrickApiException("Failed to deserialize response wrapper."));
+        return new HattrickApiException(status, $"CHPP request for '{file}' returned HTTP {(int)status}: {reason}.");
     }
 
-    private IParserFactory<TDomain> GetParserFactory<TDomain>() where TDomain : class
+    private static XDocument ParseDocument(string file, string body)
     {
-        var factory = _serviceProvider.GetService(typeof(IParserFactory<TDomain>)) as IParserFactory<TDomain>;
-        
-        if (factory is null)
+        try
         {
-            throw new HattrickApiException(
-                $"No parser factory registered for type '{typeof(TDomain).Name}'.");
+            var document = XDocument.Parse(body);
+            return document.Root is null
+                ? throw new HattrickApiException($"CHPP response for '{file}' is empty.")
+                : document;
+        }
+        catch (XmlException ex)
+        {
+            throw new HattrickApiException($"CHPP response for '{file}' is not valid XML.", ex);
+        }
+    }
+
+    /// <summary>Reads the CHPP error element, if the response is an error.</summary>
+    internal static HattrickError? ReadError(XElement root)
+    {
+        if (root.Element("ErrorCode") is not { } code)
+        {
+            return null;
         }
 
-        return factory;
-    }
-
-    /// <summary>
-    /// Internal XML wrapper for Hattrick API responses.
-    /// </summary>
-    [XmlRoot("HattrickData")]
-    public sealed class ResponseWrapper
-    {
-        /// <summary>The file name from the response.</summary>
-        [XmlElement("FileName")]
-        public string FileName { get; set; } = string.Empty;
-
-        /// <summary>The API version from the response.</summary>
-        [XmlElement("Version")]
-        public string Version { get; set; } = string.Empty;
-
-        /// <summary>The user ID associated with the request.</summary>
-        [XmlElement("UserID")]
-        public string UserId { get; set; } = string.Empty;
-
-        /// <summary>The fetched date as a string.</summary>
-        [XmlElement("FetchedDate")]
-        public string FetchedDateString { get; set; } = string.Empty;
-
-        /// <summary>When the data was fetched.</summary>
-        public DateTime FetchedDate => DateTime.ParseExact(
-            FetchedDateString,
-            "yyyy-MM-dd HH:mm:ss",
-            System.Globalization.CultureInfo.InvariantCulture);
-
-        /// <summary>Error XML if present.</summary>
-        [XmlElement("Error")]
-        public ErrorXml? ErrorXml { get; set; }
-
-        /// <summary>Parsed error information.</summary>
-        public HattrickError? Error => ErrorXml is null ? null : new HattrickError
+        return new HattrickError
         {
-            Message = ErrorXml.Message,
-            Code = ErrorXml.Code,
-            Guid = ErrorXml.Guid,
-            Server = ErrorXml.Server,
-            Request = ErrorXml.Request,
-            LineNumber = ErrorXml.LineNumber == 0 ? null : ErrorXml.LineNumber
+            Code = int.TryParse(code.Value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var number) ? number : -1,
+            Message = root.OptStr("Error") ?? "Unknown CHPP error",
+            Guid = root.OptStr("ErrorGUID"),
+            Server = root.OptStr("Server"),
+            Request = root.OptStr("Request")
         };
     }
 
-    /// <summary>Error element of a Hattrick API response.</summary>
-    public sealed class ErrorXml
+    private static T? TryRead<T>(Func<T?> read) where T : struct
     {
-        /// <summary>The error message.</summary>
-        [XmlElement("Error")]
-        public string Message { get; set; } = string.Empty;
-
-        /// <summary>The error code.</summary>
-        [XmlElement("ErrorCode")]
-        public int Code { get; set; }
-
-        /// <summary>Error GUID for tracking.</summary>
-        [XmlElement("ErrorGUID")]
-        public string? Guid { get; set; }
-
-        /// <summary>Server that generated the error.</summary>
-        [XmlElement("Server")]
-        public string? Server { get; set; }
-
-        /// <summary>The request that caused the error.</summary>
-        [XmlElement("Request")]
-        public string? Request { get; set; }
-
-        /// <summary>Line number where error occurred.</summary>
-        [XmlElement("LineNumber")]
-        public int LineNumber { get; set; }
+        try
+        {
+            return read();
+        }
+        catch (FormatException)
+        {
+            return null;
+        }
     }
+
+    private IParserFactory<TDomain> GetParserFactory<TDomain>() where TDomain : class =>
+        _serviceProvider.GetService(typeof(IParserFactory<TDomain>)) as IParserFactory<TDomain>
+        ?? throw new HattrickApiException($"No parser registered for '{typeof(TDomain).Name}': add its provider.");
 }

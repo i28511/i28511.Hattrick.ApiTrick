@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>staffavatars.xml</FileName>
+  <Version>1.1</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:13</FetchedDate>
+  <Trainer>
+    <TrainerId>454711769</TrainerId>
+    <Avatar>
+      <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+      </Layer>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/bodies/f5man5c.png</Image>
+      </Layer>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/faces/f5d.png</Image>
+      </Layer>
+      <Layer x="23" y="7">
+        <Image>/Img/Avatar/eyes/e7c.png</Image>
+      </Layer>
+      <Layer x="27" y="46">
+        <Image>/Img/Avatar/mouths/m21c.png</Image>
+      </Layer>
+      <Layer x="17" y="9">
+        <Image>/Img/Avatar/noses/n29.png</Image>
+      </Layer>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/hair/f5h2i.png</Image>
+      </Layer>
+    </Avatar>
+  </Trainer>
+  <StaffMembers>
+    <Staff>
+      <StaffId>2488123</StaffId>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/bodies/f6man5a.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f6f.png</Image>
+        </Layer>
+        <Layer x="24" y="19">
+          <Image>/Img/Avatar/eyes/e3b.png</Image>
+        </Layer>
+        <Layer x="30" y="56">
+          <Image>/Img/Avatar/mouths/m2b.png</Image>
+        </Layer>
+        <Layer x="22" y="21">
+          <Image>/Img/Avatar/noses/n1.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f6h9f.png</Image>
+        </Layer>
+      </Avatar>
+    </Staff>
+    <Staff>
+      <StaffId>2488156</StaffId>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/bodies/f5man5a.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f5d.png</Image>
+        </Layer>
+        <Layer x="24" y="10">
+          <Image>/Img/Avatar/eyes/e34b.png</Image>
+        </Layer>
+        <Layer x="29" y="51">
+          <Image>/Img/Avatar/mouths/m35b.png</Image>
+        </Layer>
+        <Layer x="18" y="40">
+          <Image>/Img/Avatar/goatees/g4.png</Image>
+        </Layer>
+        <Layer x="18" y="15">
+          <Image>/Img/Avatar/noses/n37.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f5h8h.png</Image>
+        </Layer>
+      </Avatar>
+    </Staff>
+    <Staff>
+      <StaffId>2506171</StaffId>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/bodies/f2man1a.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f2a.png</Image>
+        </Layer>
+        <Layer x="26" y="24">
+          <Image>/Img/Avatar/eyes/e2c.png</Image>
+        </Layer>
+        <Layer x="31" y="58">
+          <Image>/Img/Avatar/mouths/m2c.png</Image>
+        </Layer>
+        <Layer x="20" y="56">
+          <Image>/Img/Avatar/goatees/g1.png</Image>
+        </Layer>
+        <Layer x="22" y="30">
+          <Image>/Img/Avatar/noses/n8.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f2h12b.png</Image>
+        </Layer>
+      </Avatar>
+    </Staff>
+    <Staff>
+      <StaffId>2815474</StaffId>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/bodies/f6man5b.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f6b.png</Image>
+        </Layer>
+        <Layer x="22" y="15">
+          <Image>/Img/Avatar/eyes/e16c.png</Image>
+        </Layer>
+        <Layer x="29" y="58">
+          <Image>/Img/Avatar/mouths/m21c.png</Image>
+        </Layer>
+        <Layer x="20" y="27">
+          <Image>/Img/Avatar/noses/n11.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f6h14e.png</Image>
+        </Layer>
+      </Avatar>
+    </Staff>
+  </StaffMembers>
+</HattrickData>

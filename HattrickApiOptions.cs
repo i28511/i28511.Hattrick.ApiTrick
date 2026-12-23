@@ -1,4 +1,4 @@
-﻿namespace i28511.Hattrick.ApiTrick;
+namespace i28511.Hattrick.ApiTrick;
 
 /// <summary>
 /// Configuration options for the Hattrick API client.
@@ -24,19 +24,4 @@ public sealed class HattrickApiOptions
     /// Default timeout for HTTP requests.
     /// </summary>
     public TimeSpan RequestTimeout { get; set; } = TimeSpan.FromSeconds(30);
-
-    /// <summary>
-    /// Whether to enable automatic retries on transient failures.
-    /// </summary>
-    public bool EnableRetries { get; set; } = true;
-
-    /// <summary>
-    /// Maximum number of retry attempts.
-    /// </summary>
-    public int MaxRetryAttempts { get; set; } = 3;
-
-    /// <summary>
-    /// Whether to validate XML schemas.
-    /// </summary>
-    public bool ValidateXmlSchema { get; set; } = false;
 }

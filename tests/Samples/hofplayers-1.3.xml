@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>hofplayers.xml</FileName>
+  <Version>1.3</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:17</FetchedDate>
+  <PlayerList>
+    <Player>
+      <PlayerId>370096121</PlayerId>
+      <FirstName>António Norberto</FirstName>
+      <NickName></NickName>
+      <LastName>Conceição Neves</LastName>
+      <Age>63</Age>
+      <NextBirthday>2027-03-18 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2012-12-19 11:13:00</ArrivalDate>
+      <ExpertType>15</ExpertType>
+      <HofDate>2022-04-17 04:03:00</HofDate>
+      <HofAge>47</HofAge>
+      <MatchesInClub>466</MatchesInClub>
+      <BestPerformanceValue>11</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>40</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>3406</FaithfulToTheClub>
+      <NoOfCleanSheet>1</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>361675322</PlayerId>
+      <FirstName>Evaristo</FirstName>
+      <NickName></NickName>
+      <LastName>Pires</LastName>
+      <Age>63</Age>
+      <NextBirthday>2027-02-14 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2012-09-17 10:10:00</ArrivalDate>
+      <ExpertType>19</ExpertType>
+      <HofDate>2017-12-28 00:08:00</HofDate>
+      <HofAge>34</HofAge>
+      <MatchesInClub>296</MatchesInClub>
+      <BestPerformanceValue>11.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>52</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>1645</FaithfulToTheClub>
+      <NoOfCleanSheet>0</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>416257727</PlayerId>
+      <FirstName>Delfino</FirstName>
+      <NickName></NickName>
+      <LastName>Pereira Esteves</LastName>
+      <Age>52</Age>
+      <NextBirthday>2027-02-10 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2016-02-18 18:13:00</ArrivalDate>
+      <ExpertType>19</ExpertType>
+      <HofDate>2023-10-08 00:32:00</HofDate>
+      <HofAge>42</HofAge>
+      <MatchesInClub>491</MatchesInClub>
+      <BestPerformanceValue>11.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>17</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>2789</FaithfulToTheClub>
+      <NoOfCleanSheet>3</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>205011217</PlayerId>
+      <FirstName>Rami</FirstName>
+      <NickName></NickName>
+      <LastName>Shavit</LastName>
+      <Age>78</Age>
+      <NextBirthday>2027-02-05 00:00:00</NextBirthday>
+      <CountryID>7</CountryID>
+      <ArrivalDate>2008-06-08 05:06:00</ArrivalDate>
+      <ExpertType>29</ExpertType>
+      <HofDate>2015-04-07 19:07:00</HofDate>
+      <HofAge>40</HofAge>
+      <MatchesInClub>333</MatchesInClub>
+      <BestPerformanceValue>7.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>18</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>2494</FaithfulToTheClub>
+      <NoOfCleanSheet>1</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>407776727</PlayerId>
+      <FirstName>Bruno Vicente</FirstName>
+      <NickName></NickName>
+      <LastName>Lima</LastName>
+      <Age>55</Age>
+      <NextBirthday>2027-04-05 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2015-05-04 12:12:00</ArrivalDate>
+      <ExpertType>18</ExpertType>
+      <HofDate>2022-04-21 01:03:00</HofDate>
+      <HofAge>39</HofAge>
+      <MatchesInClub>247</MatchesInClub>
+      <BestPerformanceValue>10</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>4</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>1315</FaithfulToTheClub>
+      <NoOfCleanSheet>0</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>333231011</PlayerId>
+      <FirstName>Eduardo Fernando</FirstName>
+      <NickName></NickName>
+      <LastName>Nunes Reis</LastName>
+      <Age>66</Age>
+      <NextBirthday>2027-02-12 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2011-10-14 18:59:00</ArrivalDate>
+      <ExpertType>24</ExpertType>
+      <HofDate>2017-12-29 22:48:00</HofDate>
+      <HofAge>37</HofAge>
+      <MatchesInClub>258</MatchesInClub>
+      <BestPerformanceValue>9.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>13</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>1531</FaithfulToTheClub>
+      <NoOfCleanSheet>0</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>273676731</PlayerId>
+      <FirstName>Lourenço</FirstName>
+      <NickName></NickName>
+      <LastName>Lima</LastName>
+      <Age>72</Age>
+      <NextBirthday>2027-03-21 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2010-01-18 12:00:00</ArrivalDate>
+      <ExpertType>23</ExpertType>
+      <HofDate>2018-08-01 11:17:00</HofDate>
+      <HofAge>44</HofAge>
+      <MatchesInClub>448</MatchesInClub>
+      <BestPerformanceValue>9</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>13</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>3117</FaithfulToTheClub>
+      <NoOfCleanSheet>3</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>200918456</PlayerId>
+      <FirstName>Sérgio</FirstName>
+      <NickName></NickName>
+      <LastName>Corte-Real</LastName>
+      <Age>78</Age>
+      <NextBirthday>2027-01-10 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2009-03-02 11:42:00</ArrivalDate>
+      <ExpertType>24</ExpertType>
+      <HofDate>2017-03-03 01:38:00</HofDate>
+      <HofAge>46</HofAge>
+      <MatchesInClub>423</MatchesInClub>
+      <BestPerformanceValue>7.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>28</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>2923</FaithfulToTheClub>
+      <NoOfCleanSheet>7</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>426816154</PlayerId>
+      <FirstName>Licínio</FirstName>
+      <NickName></NickName>
+      <LastName>Pedra</LastName>
+      <Age>48</Age>
+      <NextBirthday>2027-01-23 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2017-04-01 01:02:00</ArrivalDate>
+      <ExpertType>31</ExpertType>
+      <HofDate>2026-04-03 20:18:00</HofDate>
+      <HofAge>46</HofAge>
+      <MatchesInClub>473</MatchesInClub>
+      <BestPerformanceValue>11</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>14</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>3289</FaithfulToTheClub>
+      <NoOfCleanSheet>2</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>412432067</PlayerId>
+      <FirstName>João Rosa</FirstName>
+      <NickName></NickName>
+      <LastName>Martinho</LastName>
+      <Age>53</Age>
+      <NextBirthday>2027-01-23 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2015-09-21 11:29:00</ArrivalDate>
+      <ExpertType>1</ExpertType>
+      <HofDate>2021-04-21 01:45:00</HofDate>
+      <HofAge>35</HofAge>
+      <MatchesInClub>235</MatchesInClub>
+      <BestPerformanceValue>10.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>7</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>1356</FaithfulToTheClub>
+      <NoOfCleanSheet>0</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>404980001</PlayerId>
+      <FirstName>José</FirstName>
+      <NickName></NickName>
+      <LastName>Mendes</LastName>
+      <Age>55</Age>
+      <NextBirthday>2027-02-09 00:00:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2015-02-24 10:18:00</ArrivalDate>
+      <ExpertType>24</ExpertType>
+      <HofDate>2022-03-25 22:50:00</HofDate>
+      <HofAge>40</HofAge>
+      <MatchesInClub>215</MatchesInClub>
+      <BestPerformanceValue>10</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>3</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>1211</FaithfulToTheClub>
+      <NoOfCleanSheet>0</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>345919080</PlayerId>
+      <FirstName>Paolo</FirstName>
+      <NickName></NickName>
+      <LastName>Sadile</LastName>
+      <Age>65</Age>
+      <NextBirthday>2027-02-28 14:59:00</NextBirthday>
+      <CountryID>4</CountryID>
+      <ArrivalDate>2014-01-18 20:14:00</ArrivalDate>
+      <ExpertType>16</ExpertType>
+      <HofDate>2021-03-10 10:48:00</HofDate>
+      <HofAge>46</HofAge>
+      <MatchesInClub>346</MatchesInClub>
+      <BestPerformanceValue>11</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>36</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>2608</FaithfulToTheClub>
+      <NoOfCleanSheet>3</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>397000666</PlayerId>
+      <FirstName>Rodrigo</FirstName>
+      <NickName></NickName>
+      <LastName>De Angelis</LastName>
+      <Age>58</Age>
+      <NextBirthday>2027-03-20 00:00:00</NextBirthday>
+      <CountryID>40</CountryID>
+      <ArrivalDate>2017-01-11 17:48:00</ArrivalDate>
+      <ExpertType>17</ExpertType>
+      <HofDate>2023-10-08 00:34:00</HofDate>
+      <HofAge>47</HofAge>
+      <MatchesInClub>319</MatchesInClub>
+      <BestPerformanceValue>9</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>17</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>2461</FaithfulToTheClub>
+      <NoOfCleanSheet>109</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>75512178</PlayerId>
+      <FirstName>António</FirstName>
+      <NickName></NickName>
+      <LastName>Igreja</LastName>
+      <Age>88</Age>
+      <NextBirthday>2027-04-05 22:06:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2011-02-12 22:04:00</ArrivalDate>
+      <ExpertType>6</ExpertType>
+      <HofDate>2013-12-28 20:02:00</HofDate>
+      <HofAge>45</HofAge>
+      <MatchesInClub>39</MatchesInClub>
+      <BestPerformanceValue>3.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>0</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>1050</FaithfulToTheClub>
+      <NoOfCleanSheet>10</NoOfCleanSheet>
+    </Player>
+    <Player>
+      <PlayerId>57100467</PlayerId>
+      <FirstName>José</FirstName>
+      <NickName></NickName>
+      <LastName>Amado</LastName>
+      <Age>88</Age>
+      <NextBirthday>2027-03-23 22:12:00</NextBirthday>
+      <CountryID>23</CountryID>
+      <ArrivalDate>2009-08-16 00:13:00</ArrivalDate>
+      <ExpertType>9</ExpertType>
+      <HofDate>2012-06-04 10:35:00</HofDate>
+      <HofAge>40</HofAge>
+      <MatchesInClub>40</MatchesInClub>
+      <BestPerformanceValue>4.5</BestPerformanceValue>
+      <NoOfTimesTrainingMatchHero>0</NoOfTimesTrainingMatchHero>
+      <FaithfulToTheClub>1023</FaithfulToTheClub>
+      <NoOfCleanSheet>0</NoOfCleanSheet>
+    </Player>
+  </PlayerList>
+</HattrickData>

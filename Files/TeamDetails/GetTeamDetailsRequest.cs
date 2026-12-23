@@ -13,14 +13,14 @@ public sealed record GetTeamDetailsRequest : HattrickRequest
     /// can only be accessed if submitting a teamID.
     /// </summary>
     [QueryParameter("teamID")]
-    public int? TeamId { get; init; }
+    public long? TeamId { get; init; }
 
     /// <summary>
     /// User ID to get details for. If null and TeamId is also null, 
     /// returns details for the authenticated user.
     /// </summary>
     [QueryParameter("userID")]
-    public int? UserId { get; init; }
+    public long? UserId { get; init; }
 
     /// <summary>
     /// Whether or not the team's own country should be included in the flag collections.

@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>matchesArchive.xml</FileName>
+  <Version>1.6</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:24</FetchedDate>
+  <IsYouth>False</IsYouth>
+  <Team>
+    <TeamID>1000002</TeamID>
+    <TeamName>Example FC</TeamName>
+    <FirstMatchDate>2026-09-23 03:27:24</FirstMatchDate>
+    <LastMatchDate>2026-12-23 03:27:24</LastMatchDate>
+    <MatchList>
+      <Match>
+        <MatchID>771637682</MatchID>
+        <HomeTeam>
+          <HomeTeamID>2608712</HomeTeamID>
+          <HomeTeamName>Tigres85</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-09-23 12:30:00</MatchDate>
+        <MatchType>8</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>0</HomeGoals>
+        <AwayGoals>6</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>768870006</MatchID>
+        <HomeTeam>
+          <HomeTeamID>81777</HomeTeamID>
+          <HomeTeamName>Os Amigos FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-09-26 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>9953</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>2</HomeGoals>
+        <AwayGoals>4</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>771723253</MatchID>
+        <HomeTeam>
+          <HomeTeamID>2248338</HomeTeamID>
+          <HomeTeamName>Implante FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-09-30 21:50:00</MatchDate>
+        <MatchType>4</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>3</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>768870009</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1411406</AwayTeamID>
+          <AwayTeamName>RML</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-03 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>9953</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>4</HomeGoals>
+        <AwayGoals>0</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>771808302</MatchID>
+        <HomeTeam>
+          <HomeTeamID>2066370</HomeTeamID>
+          <HomeTeamName>Ragazzi di Marino</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-07 17:15:00</MatchDate>
+        <MatchType>9</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>1</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>768870014</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1426929</HomeTeamID>
+          <HomeTeamName>Bunhosa Sport Club</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-10 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>9953</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>0</HomeGoals>
+        <AwayGoals>6</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>771893130</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1410869</AwayTeamID>
+          <AwayTeamName>Estralancadinhos dos Ovários</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-14 21:50:00</MatchDate>
+        <MatchType>4</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>4</HomeGoals>
+        <AwayGoals>1</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>768870018</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>732819</AwayTeamID>
+          <AwayTeamName>FC Poço Mouro</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-17 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>9953</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>2</HomeGoals>
+        <AwayGoals>3</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>771977966</MatchID>
+        <HomeTeam>
+          <HomeTeamID>3239655</HomeTeamID>
+          <HomeTeamName>CDMACM</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-21 21:50:00</MatchDate>
+        <MatchType>4</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>3</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>768870021</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1427015</HomeTeamID>
+          <HomeTeamName>pastelinhos</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-24 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>9953</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>1</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>772143248</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1094045</HomeTeamID>
+          <HomeTeamName>MS Tel-Mond</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-27 20:30:00</MatchDate>
+        <MatchType>8</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>3</HomeGoals>
+        <AwayGoals>3</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>772080313</MatchID>
+        <HomeTeam>
+          <HomeTeamID>858422</HomeTeamID>
+          <HomeTeamName>BotelhasFC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-10-31 22:00:00</MatchDate>
+        <MatchType>2</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>1</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>772252817</MatchID>
+        <HomeTeam>
+          <HomeTeamID>56685</HomeTeamID>
+          <HomeTeamName>Blancminster Borderers</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-03 21:00:00</MatchDate>
+        <MatchType>8</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>1</HomeGoals>
+        <AwayGoals>4</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>772294170</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>566495</AwayTeamID>
+          <AwayTeamName>Aguiasderm</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-07 22:00:00</MatchDate>
+        <MatchType>4</MatchType>
+        <MatchContextId>0</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>4</HomeGoals>
+        <AwayGoals>1</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>772480474</MatchID>
+        <HomeTeam>
+          <HomeTeamID>-71063797</HomeTeamID>
+          <HomeTeamName>Equipa de rua</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-11 21:45:00</MatchDate>
+        <MatchType>3</MatchType>
+        <MatchContextId>26</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>26</CupId>
+        <CupLevel>1</CupLevel>
+        <CupLevelIndex>1</CupLevelIndex>
+        <HomeGoals>0</HomeGoals>
+        <AwayGoals>10</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>773230989</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1407424</AwayTeamID>
+          <AwayTeamName>FC Jorgito</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-14 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>3775</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>2</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>775909407</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1423828</HomeTeamID>
+          <HomeTeamName>Seixinho FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-18 21:45:00</MatchDate>
+        <MatchType>3</MatchType>
+        <MatchContextId>26</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>26</CupId>
+        <CupLevel>1</CupLevel>
+        <CupLevelIndex>1</CupLevelIndex>
+        <HomeGoals>5</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>773230995</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1408462</HomeTeamID>
+          <HomeTeamName>Dinamo Garajau</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-21 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>3775</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>1</HomeGoals>
+        <AwayGoals>4</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>776092189</MatchID>
+        <HomeTeam>
+          <HomeTeamID>3296115</HomeTeamID>
+          <HomeTeamName>FC Silva Escura</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-25 22:15:00</MatchDate>
+        <MatchType>3</MatchType>
+        <MatchContextId>663</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>663</CupId>
+        <CupLevel>2</CupLevel>
+        <CupLevelIndex>2</CupLevelIndex>
+        <HomeGoals>0</HomeGoals>
+        <AwayGoals>3</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>773230997</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1885812</HomeTeamID>
+          <HomeTeamName>Pax F.C.</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-11-28 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>3775</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>4</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>776237982</MatchID>
+        <HomeTeam>
+          <HomeTeamID>86759</HomeTeamID>
+          <HomeTeamName>SEQUEIRA18</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-12-02 22:15:00</MatchDate>
+        <MatchType>3</MatchType>
+        <MatchContextId>663</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>663</CupId>
+        <CupLevel>2</CupLevel>
+        <CupLevelIndex>2</CupLevelIndex>
+        <HomeGoals>1</HomeGoals>
+        <AwayGoals>4</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>773231002</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>86542</AwayTeamID>
+          <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-12-05 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>3775</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>2</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>776350013</MatchID>
+        <HomeTeam>
+          <HomeTeamID>2439671</HomeTeamID>
+          <HomeTeamName>aleijados, cochos e paraplégicos</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-12-09 22:15:00</MatchDate>
+        <MatchType>3</MatchType>
+        <MatchContextId>663</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>663</CupId>
+        <CupLevel>2</CupLevel>
+        <CupLevelIndex>2</CupLevelIndex>
+        <HomeGoals>0</HomeGoals>
+        <AwayGoals>2</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>773231007</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1863751</HomeTeamID>
+          <HomeTeamName>Clube Real Football</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1000002</AwayTeamID>
+          <AwayTeamName>Example FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-12-12 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>3775</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>4</HomeGoals>
+        <AwayGoals>3</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>776416321</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>1877141</AwayTeamID>
+          <AwayTeamName>LMCA FC</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-12-16 22:15:00</MatchDate>
+        <MatchType>3</MatchType>
+        <MatchContextId>663</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>663</CupId>
+        <CupLevel>2</CupLevel>
+        <CupLevelIndex>2</CupLevelIndex>
+        <HomeGoals>4</HomeGoals>
+        <AwayGoals>1</AwayGoals>
+      </Match>
+      <Match>
+        <MatchID>773231008</MatchID>
+        <HomeTeam>
+          <HomeTeamID>1000002</HomeTeamID>
+          <HomeTeamName>Example FC</HomeTeamName>
+        </HomeTeam>
+        <AwayTeam>
+          <AwayTeamID>83901</AwayTeamID>
+          <AwayTeamName>Académica do Corvo</AwayTeamName>
+        </AwayTeam>
+        <MatchDate>2026-12-19 22:00:00</MatchDate>
+        <MatchType>1</MatchType>
+        <MatchContextId>3775</MatchContextId>
+        <SourceSystem>Hattrick</SourceSystem>
+        <MatchRuleId>0</MatchRuleId>
+        <CupId>0</CupId>
+        <CupLevel>0</CupLevel>
+        <CupLevelIndex>0</CupLevelIndex>
+        <HomeGoals>1</HomeGoals>
+        <AwayGoals>4</AwayGoals>
+      </Match>
+    </MatchList>
+  </Team>
+</HattrickData>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>club.xml</FileName>
+  <Version>1.5</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:10</FetchedDate>
+  <Team>
+    <TeamID>1000002</TeamID>
+    <TeamName>Example FC</TeamName>
+    <Staff>
+      <AssistantTrainerLevels>10</AssistantTrainerLevels>
+      <FinancialDirectorLevels>0</FinancialDirectorLevels>
+      <FormCoachLevels>5</FormCoachLevels>
+      <MedicLevels>5</MedicLevels>
+      <SpokespersonLevels>0</SpokespersonLevels>
+      <SportPsychologistLevels>0</SportPsychologistLevels>
+      <TacticalAssistantLevels>0</TacticalAssistantLevels>
+    </Staff>
+    <YouthSquad>
+      <Investment>0</Investment>
+      <HasPromoted>False</HasPromoted>
+      <YouthLevel>0</YouthLevel>
+    </YouthSquad>
+  </Team>
+</HattrickData>

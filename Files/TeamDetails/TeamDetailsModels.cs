@@ -1,541 +1,277 @@
-﻿using i28511.Hattrick.ApiTrick.Enums;
-
 namespace i28511.Hattrick.ApiTrick.Files.TeamDetails;
 
-/// <summary>
-/// Complete team details data including user and team information.
-/// </summary>
+/// <summary>teamdetails: the user and their teams.</summary>
 public sealed record TeamDetailsData
 {
-    /// <summary>User information.</summary>
-    public required UserInfo User { get; init; }
-    
-    /// <summary>List of teams owned by the user.</summary>
-    public required IReadOnlyList<TeamInfo> Teams { get; init; }
+    /// <summary>The team owner.</summary>
+    public required TeamDetailsUser User { get; init; }
+
+    /// <summary>The user's teams (primary club first, then any secondary clubs).</summary>
+    public required IReadOnlyList<TeamDetailsTeam> Teams { get; init; }
 }
 
-/// <summary>
-/// User information including login details and manager status.
-/// </summary>
-public sealed record UserInfo
+/// <summary>The owner of the teams.</summary>
+public sealed record TeamDetailsUser
 {
-    /// <summary>The globally unique user ID.</summary>
-    public required int UserId { get; init; }
-    
-    /// <summary>User's language preference.</summary>
-    public required LanguageInfo Language { get; init; }
-    
-    /// <summary>Current supporter tier level.</summary>
-    public SupporterTier? SupporterTier { get; init; }
-    
-    /// <summary>Username or nickname used in forums.</summary>
-    public string? Loginname { get; init; }
-    
-    /// <summary>User's personal name or 'HIDDEN'.</summary>
+    /// <summary>User ID.</summary>
+    public required long UserId { get; init; }
+
+    /// <summary>Language ID.</summary>
+    public int? LanguageId { get; init; }
+
+    /// <summary>Language name.</summary>
+    public string? LanguageName { get; init; }
+
+    /// <summary>Currency name (for example €).</summary>
+    public string? CurrencyName { get; init; }
+
+    /// <summary>Currency rate against the Swedish krona used internally by Hattrick.</summary>
+    public decimal? CurrencyRate { get; init; }
+
+    /// <summary>Supporter tier as Hattrick names it (<c>none</c>, <c>silver</c>, <c>gold</c>, <c>platinum</c>, <c>diamond</c>).</summary>
+    public string? SupporterTier { get; init; }
+
+    /// <summary>Login name.</summary>
+    public string? LoginName { get; init; }
+
+    /// <summary>Real name, or <c>HIDDEN</c>.</summary>
     public string? Name { get; init; }
-    
-    /// <summary>User's ICQ number if any.</summary>
-    public string? ICQ { get; init; }
-    
-    /// <summary>Date when the user signed up for Hattrick.</summary>
+
+    /// <summary>ICQ number, when published.</summary>
+    public string? Icq { get; init; }
+
+    /// <summary>When the user signed up.</summary>
     public DateTime? SignupDate { get; init; }
-    
-    /// <summary>Date when the user gained control of this team.</summary>
+
+    /// <summary>When the user activated the account.</summary>
     public DateTime? ActivationDate { get; init; }
-    
-    /// <summary>Date when the user last logged in.</summary>
+
+    /// <summary>Last login.</summary>
     public DateTime? LastLoginDate { get; init; }
-    
-    /// <summary>Whether the user has received the manager license.</summary>
-    public required bool HasManagerLicense { get; init; }
-    
-    /// <summary>National teams the user is involved with.</summary>
-    public IReadOnlyList<NationalTeamInfo>? NationalTeams { get; init; }
+
+    /// <summary>Whether the user holds the manager license.</summary>
+    public bool? HasManagerLicense { get; init; }
+
+    /// <summary>National teams the user coaches.</summary>
+    public required IReadOnlyList<TeamDetailsNationalTeam> NationalTeams { get; init; }
 }
 
-/// <summary>
-/// Language information.
-/// </summary>
-public sealed record LanguageInfo
-{
-    /// <summary>The globally unique language ID.</summary>
-    public required int LanguageId { get; init; }
-    
-    /// <summary>The language name.</summary>
-    public required string LanguageName { get; init; }
-}
+/// <summary>A national team coached by the user.</summary>
+public sealed record TeamDetailsNationalTeam(int NationalTeamId, string? NationalTeamName);
 
-/// <summary>
-/// National team information.
-/// </summary>
-public sealed record NationalTeamInfo
+/// <summary>One of the user's teams.</summary>
+public sealed record TeamDetailsTeam
 {
-    /// <summary>The staff type ID from the position the user has in the national team.</summary>
-    public required int NationalTeamStaffType { get; init; }
-    
-    /// <summary>The globally unique identifier of the national team.</summary>
-    public required int NationalTeamId { get; init; }
-    
-    /// <summary>The name of the national team.</summary>
-    public required string NationalTeamName { get; init; }
-}
+    /// <summary>Team ID.</summary>
+    public required long TeamId { get; init; }
 
-/// <summary>
-/// Complete team information including arena, league, and statistics.
-/// </summary>
-public sealed record TeamInfo
-{
-    /// <summary>The globally unique team ID.</summary>
-    public required int TeamId { get; init; }
-    
-    /// <summary>The full team name.</summary>
+    /// <summary>Team name.</summary>
     public required string TeamName { get; init; }
-    
-    /// <summary>The short team name.</summary>
-    public required string ShortTeamName { get; init; }
-    
-    /// <summary>Whether this is the user's primary team.</summary>
-    public required bool IsPrimaryClub { get; init; }
-    
-    /// <summary>Date when club was founded.</summary>
-    public required DateTime FoundedDate { get; init; }
-    
-    /// <summary>Whether the team is deactivated and not part of the league system.</summary>
-    public required bool IsDeactivated { get; init; }
-    
-    /// <summary>Arena information.</summary>
-    public required ArenaInfo Arena { get; init; }
-    
-    /// <summary>League information.</summary>
-    public required LeagueInfo League { get; init; }
-    
-    /// <summary>Country information.</summary>
-    public required CountryInfo Country { get; init; }
-    
-    /// <summary>Region information.</summary>
-    public required RegionInfo Region { get; init; }
-    
-    /// <summary>Trainer (coach) information.</summary>
-    public required TrainerInfo Trainer { get; init; }
-    
-    /// <summary>The home page URL that the team has specified.</summary>
+
+    /// <summary>Short team name.</summary>
+    public string? ShortTeamName { get; init; }
+
+    /// <summary>Whether this is the user's primary club.</summary>
+    public bool? IsPrimaryClub { get; init; }
+
+    /// <summary>When the team was founded.</summary>
+    public DateTime? FoundedDate { get; init; }
+
+    /// <summary>Whether the team is deactivated.</summary>
+    public bool? IsDeactivated { get; init; }
+
+    /// <summary>Gender of the team (1 = men).</summary>
+    public int? GenderId { get; init; }
+
+    /// <summary>League system ID.</summary>
+    public int? LeagueSystemId { get; init; }
+
+    /// <summary>The team's arena.</summary>
+    public TeamDetailsIdName? Arena { get; init; }
+
+    /// <summary>The league (country league system).</summary>
+    public TeamDetailsIdName? League { get; init; }
+
+    /// <summary>The country.</summary>
+    public TeamDetailsIdName? Country { get; init; }
+
+    /// <summary>The region.</summary>
+    public TeamDetailsIdName? Region { get; init; }
+
+    /// <summary>Player ID of the trainer.</summary>
+    public long? TrainerPlayerId { get; init; }
+
+    /// <summary>Home page URL.</summary>
     public string? HomePage { get; init; }
-    
-    /// <summary>URI to an image representing the dress of the team.</summary>
+
+    /// <summary>Kit image URI.</summary>
     public string? DressUri { get; init; }
-    
-    /// <summary>URI to the alternate dress image.</summary>
+
+    /// <summary>Alternate kit image URI.</summary>
     public string? DressAlternateUri { get; init; }
-    
-    /// <summary>League level unit (series) information.</summary>
-    public required LeagueLevelUnitInfo LeagueLevelUnit { get; init; }
-    
-    /// <summary>Bot status information.</summary>
-    public required BotStatusInfo BotStatus { get; init; }
-    
-    /// <summary>Cup status information if team is in a cup.</summary>
-    public CupInfo? Cup { get; init; }
-    
+
+    /// <summary>The series the team plays in, when available.</summary>
+    public TeamDetailsLeagueLevelUnit? LeagueLevelUnit { get; init; }
+
+    /// <summary>Whether the team is a bot.</summary>
+    public bool? IsBot { get; init; }
+
+    /// <summary>When the team became a bot, if it is one.</summary>
+    public DateTime? BotSince { get; init; }
+
+    /// <summary>Cup status, when available.</summary>
+    public TeamDetailsCup? Cup { get; init; }
+
     /// <summary>Power rating and rankings.</summary>
-    public PowerRatingInfo? PowerRating { get; init; }
-    
-    /// <summary>Opponent's team ID if a friendly is booked, 0 if not.</summary>
-    public int? FriendlyTeamId { get; init; }
-    
-    /// <summary>Number of victories in a row (minimum 2).</summary>
+    public TeamDetailsPowerRating? PowerRating { get; init; }
+
+    /// <summary>The team booked for a friendly, or 0.</summary>
+    public long? FriendlyTeamId { get; init; }
+
+    /// <summary>Current winning streak.</summary>
     public int? NumberOfVictories { get; init; }
-    
-    /// <summary>Number of undefeated matches in a row (minimum 2).</summary>
+
+    /// <summary>Current unbeaten streak.</summary>
     public int? NumberOfUndefeated { get; init; }
-    
-    /// <summary>League rank based on level and position.</summary>
+
+    /// <summary>Team rank.</summary>
     public int? TeamRank { get; init; }
-    
-    /// <summary>Fan club information.</summary>
-    public required FanclubInfo Fanclub { get; init; }
-    
-    /// <summary>The logo URL that the team has specified.</summary>
+
+    /// <summary>Fan club.</summary>
+    public TeamDetailsFanclub? Fanclub { get; init; }
+
+    /// <summary>Logo URL.</summary>
     public string? LogoUrl { get; init; }
-    
-    /// <summary>Youth team ID (0 if none).</summary>
-    public int YouthTeamId { get; init; }
-    
+
+    /// <summary>Youth team ID, when the team has one.</summary>
+    public long? YouthTeamId { get; init; }
+
     /// <summary>Youth team name.</summary>
     public string? YouthTeamName { get; init; }
-    
-    /// <summary>Number of visits in the latest day with at least one visit.</summary>
-    public int NumberOfVisits { get; init; }
-    
-    /// <summary>Guestbook information (supporter only).</summary>
-    public GuestbookInfo? Guestbook { get; init; }
-    
-    /// <summary>Most recent press announcement (supporter only).</summary>
-    public PressAnnouncementInfo? PressAnnouncement { get; init; }
-    
-    /// <summary>Team colors (supporter only).</summary>
-    public TeamColorsInfo? TeamColors { get; init; }
-    
-    /// <summary>Acquired team flags.</summary>
-    public FlagsInfo? Flags { get; init; }
-    
-    /// <summary>List of trophies won.</summary>
-    public IReadOnlyList<TrophyInfo>? Trophies { get; init; }
-    
-    /// <summary>Teams that this user supports.</summary>
-    public SupportedTeamsInfo? SupportedTeams { get; init; }
-    
-    /// <summary>Teams that support this user.</summary>
-    public MySupportersInfo? MySupporters { get; init; }
-    
-    /// <summary>Whether the team is possible to challenge for a mid-week friendly.</summary>
-    public bool PossibleToChallengeMidweek { get; init; }
-    
-    /// <summary>Whether the team is possible to challenge for a weekend friendly.</summary>
-    public bool PossibleToChallengeWeekend { get; init; }
+
+    /// <summary>Number of visits to the team page.</summary>
+    public int? NumberOfVisits { get; init; }
+
+    /// <summary>Flags collected away (with <c>includeFlags</c>).</summary>
+    public required IReadOnlyList<TeamDetailsFlag> AwayFlags { get; init; }
+
+    /// <summary>Flags collected at home (with <c>includeFlags</c>).</summary>
+    public required IReadOnlyList<TeamDetailsFlag> HomeFlags { get; init; }
+
+    /// <summary>Trophies.</summary>
+    public required IReadOnlyList<TeamDetailsTrophy> Trophies { get; init; }
+
+    /// <summary>Teams this team supports (with <c>includeSupporters</c>).</summary>
+    public required IReadOnlyList<TeamDetailsSupportedTeam> SupportedTeams { get; init; }
+
+    /// <summary>Whether the team can be challenged for a midweek friendly.</summary>
+    public bool? PossibleToChallengeMidweek { get; init; }
+
+    /// <summary>Whether the team can be challenged for a weekend friendly.</summary>
+    public bool? PossibleToChallengeWeekend { get; init; }
 }
 
-/// <summary>Arena information.</summary>
-public sealed record ArenaInfo
-{
-    /// <summary>The globally unique arena ID.</summary>
-    public required int ArenaId { get; init; }
-    
-    /// <summary>The arena name.</summary>
-    public required string ArenaName { get; init; }
-}
+/// <summary>An ID and a name.</summary>
+public sealed record TeamDetailsIdName(long Id, string? Name);
 
-/// <summary>League information.</summary>
-public sealed record LeagueInfo
-{
-    /// <summary>The globally unique league ID.</summary>
-    public required int LeagueId { get; init; }
-    
-    /// <summary>The league name.</summary>
-    public required string LeagueName { get; init; }
-}
+/// <summary>The series a team plays in.</summary>
+public sealed record TeamDetailsLeagueLevelUnit(long LeagueLevelUnitId, string? LeagueLevelUnitName, int? LeagueLevel);
 
-/// <summary>Country information.</summary>
-public sealed record CountryInfo
-{
-    /// <summary>The globally unique country ID.</summary>
-    public required int CountryId { get; init; }
-    
-    /// <summary>The country name.</summary>
-    public required string CountryName { get; init; }
-}
-
-/// <summary>Region information.</summary>
-public sealed record RegionInfo
-{
-    /// <summary>The globally unique region ID.</summary>
-    public required int RegionId { get; init; }
-    
-    /// <summary>The region name.</summary>
-    public required string RegionName { get; init; }
-}
-
-/// <summary>Trainer (coach) information.</summary>
-public sealed record TrainerInfo
-{
-    /// <summary>The globally unique player ID of the trainer.</summary>
-    public required int PlayerId { get; init; }
-}
-
-/// <summary>League level unit (series) information.</summary>
-public sealed record LeagueLevelUnitInfo
-{
-    /// <summary>The globally unique league level unit ID.</summary>
-    public required int LeagueLevelUnitId { get; init; }
-    
-    /// <summary>The name of the league level unit.</summary>
-    public required string LeagueLevelUnitName { get; init; }
-    
-    /// <summary>The relative level, with 1 being the top series.</summary>
-    public required int LeagueLevel { get; init; }
-}
-
-/// <summary>Bot status information.</summary>
-public sealed record BotStatusInfo
-{
-    /// <summary>Whether the team is currently a bot.</summary>
-    public required bool IsBot { get; init; }
-    
-    /// <summary>Date when the team was made a bot.</summary>
-    public DateTime? BotSince { get; init; }
-}
-
-/// <summary>Cup status information.</summary>
-public sealed record CupInfo
+/// <summary>Cup status of a team.</summary>
+public sealed record TeamDetailsCup
 {
     /// <summary>Whether the team is still in the cup.</summary>
-    public required bool StillInCup { get; init; }
-    
-    /// <summary>The globally unique cup ID.</summary>
-    public int? CupId { get; init; }
-    
-    /// <summary>The name of the cup.</summary>
+    public bool? StillInCup { get; init; }
+
+    /// <summary>Cup ID.</summary>
+    public long? CupId { get; init; }
+
+    /// <summary>Cup name.</summary>
     public string? CupName { get; init; }
-    
-    /// <summary>League level for the cup (0 = National).</summary>
+
+    /// <summary>League level of the cup (0 = national cup).</summary>
     public int? CupLeagueLevel { get; init; }
-    
-    /// <summary>Level of the cup (1 = National/Divisional, 2 = Challenger, 3 = Consolation).</summary>
-    public CupLevel? CupLevel { get; init; }
-    
-    /// <summary>Index of the cup (1 = Emerald, 2 = Ruby, 3 = Sapphire for Challenger).</summary>
-    public CupLevelIndex? CupLevelIndex { get; init; }
-    
-    /// <summary>Next round (or current if matches are ongoing).</summary>
+
+    /// <summary>Cup level (1 = national, 2 = challenger, 3 = consolation).</summary>
+    public int? CupLevel { get; init; }
+
+    /// <summary>Cup level index.</summary>
+    public int? CupLevelIndex { get; init; }
+
+    /// <summary>Current round.</summary>
     public int? MatchRound { get; init; }
-    
-    /// <summary>How many rounds are left in this cup.</summary>
+
+    /// <summary>Rounds left.</summary>
     public int? MatchRoundsLeft { get; init; }
 }
 
-/// <summary>Power rating and rankings information.</summary>
-public sealed record PowerRatingInfo
-{
-    /// <summary>Global power rating ranking.</summary>
-    public required int GlobalRanking { get; init; }
-    
-    /// <summary>League power rating ranking.</summary>
-    public required int LeagueRanking { get; init; }
-    
-    /// <summary>Region power rating ranking.</summary>
-    public required int RegionRanking { get; init; }
-    
-    /// <summary>The power rating value.</summary>
-    public required int PowerRating { get; init; }
-}
+/// <summary>Power rating and rankings.</summary>
+public sealed record TeamDetailsPowerRating(int? GlobalRanking, int? LeagueRanking, int? RegionRanking, int? PowerRating);
 
-/// <summary>Fan club information.</summary>
-public sealed record FanclubInfo
-{
-    /// <summary>The globally unique fan club ID.</summary>
-    public required int FanclubId { get; init; }
-    
-    /// <summary>The name of the fan club.</summary>
-    public string? FanclubName { get; init; }
-    
-    /// <summary>The number of members in the fan club.</summary>
-    public required int FanclubSize { get; init; }
-}
+/// <summary>Fan club of a team.</summary>
+public sealed record TeamDetailsFanclub(long? FanclubId, string? FanclubName, int? FanclubSize);
 
-/// <summary>Guestbook information.</summary>
-public sealed record GuestbookInfo
-{
-    /// <summary>The number of postings in the team's guestbook.</summary>
-    public required int NumberOfGuestbookItems { get; init; }
-}
+/// <summary>A collected flag.</summary>
+public sealed record TeamDetailsFlag(int LeagueId, string? LeagueName, string? CountryCode);
 
-/// <summary>Press announcement information.</summary>
-public sealed record PressAnnouncementInfo
+/// <summary>A trophy won by the team.</summary>
+public sealed record TeamDetailsTrophy
 {
-    /// <summary>The subject text of the press announcement.</summary>
-    public required string Subject { get; init; }
-    
-    /// <summary>The body of the press announcement.</summary>
-    public required string Body { get; init; }
-    
-    /// <summary>When the press announcement was submitted.</summary>
-    public required DateTime SendDate { get; init; }
-}
-
-/// <summary>Team colors information.</summary>
-public sealed record TeamColorsInfo
-{
-    /// <summary>The background color from the club theme.</summary>
-    public required string BackgroundColor { get; init; }
-    
-    /// <summary>The matching text color.</summary>
-    public required string Color { get; init; }
-}
-
-/// <summary>Flags information.</summary>
-public sealed record FlagsInfo
-{
-    /// <summary>Acquired home flags.</summary>
-    public IReadOnlyList<FlagInfo>? HomeFlags { get; init; }
-    
-    /// <summary>Acquired away flags.</summary>
-    public IReadOnlyList<FlagInfo>? AwayFlags { get; init; }
-}
-
-/// <summary>Flag information.</summary>
-public sealed record FlagInfo
-{
-    /// <summary>The league ID for this flag.</summary>
-    public required int LeagueId { get; init; }
-    
-    /// <summary>The league name for this flag.</summary>
-    public required string LeagueName { get; init; }
-    
-    /// <summary>The country code for this flag.</summary>
-    public required string CountryCode { get; init; }
-}
-
-/// <summary>Trophy information.</summary>
-public sealed record TrophyInfo
-{
-    /// <summary>Type ID for the trophy.</summary>
+    /// <summary>Trophy type.</summary>
     public required int TrophyTypeId { get; init; }
-    
-    /// <summary>The season the trophy was won.</summary>
-    public required int TrophySeason { get; init; }
-    
-    /// <summary>The league level won.</summary>
-    public required int LeagueLevel { get; init; }
-    
-    /// <summary>The league level unit ID.</summary>
-    public required string LeagueLevelUnitId { get; init; }
-    
-    /// <summary>The name of the league level unit.</summary>
-    public required string LeagueLevelUnitName { get; init; }
-    
-    /// <summary>Date when the trophy was gained.</summary>
-    public required DateTime GainedDate { get; init; }
-    
-    /// <summary>URL to the trophy image.</summary>
-    public required string ImageUrl { get; init; }
-    
-    /// <summary>League level of the cup (0 for main cups).</summary>
+
+    /// <summary>Season it was won.</summary>
+    public int? TrophySeason { get; init; }
+
+    /// <summary>League level.</summary>
+    public int? LeagueLevel { get; init; }
+
+    /// <summary>Series ID.</summary>
+    public long? LeagueLevelUnitId { get; init; }
+
+    /// <summary>Series name.</summary>
+    public string? LeagueLevelUnitName { get; init; }
+
+    /// <summary>When it was won.</summary>
+    public DateTime? GainedDate { get; init; }
+
+    /// <summary>Image URL.</summary>
+    public string? ImageUrl { get; init; }
+
+    /// <summary>Cup league level, for cup trophies.</summary>
     public int? CupLeagueLevel { get; init; }
-    
-    /// <summary>Level of the cup.</summary>
-    public CupLevel? CupLevel { get; init; }
-    
-    /// <summary>Index of the cup.</summary>
-    public CupLevelIndex? CupLevelIndex { get; init; }
+
+    /// <summary>Cup level, for cup trophies.</summary>
+    public int? CupLevel { get; init; }
+
+    /// <summary>Cup level index, for cup trophies.</summary>
+    public int? CupLevelIndex { get; init; }
 }
 
-/// <summary>Supported teams information.</summary>
-public sealed record SupportedTeamsInfo
+/// <summary>A team supported by this team's owner.</summary>
+public sealed record TeamDetailsSupportedTeam
 {
-    /// <summary>Total number of supported teams.</summary>
-    public required int TotalItems { get; init; }
-    
-    /// <summary>Maximum items that can be shown.</summary>
-    public required int MaxItems { get; init; }
-    
-    /// <summary>List of supported teams.</summary>
-    public required IReadOnlyList<SupportedTeamInfo> Teams { get; init; }
-}
+    /// <summary>Owner's user ID.</summary>
+    public long? UserId { get; init; }
 
-/// <summary>Supported team information.</summary>
-public sealed record SupportedTeamInfo
-{
-    /// <summary>User ID of the supported team owner.</summary>
-    public required int UserId { get; init; }
-    
-    /// <summary>Login name of the supported team owner.</summary>
-    public required string LoginName { get; init; }
-    
-    /// <summary>Team ID of the supported team.</summary>
-    public required int TeamId { get; init; }
-    
-    /// <summary>Name of the supported team.</summary>
-    public required string TeamName { get; init; }
-    
-    /// <summary>League ID of the supported team.</summary>
-    public required int LeagueId { get; init; }
-    
-    /// <summary>League name of the supported team.</summary>
-    public required string LeagueName { get; init; }
-    
-    /// <summary>League level unit ID of the supported team.</summary>
-    public required int LeagueLevelUnitId { get; init; }
-    
-    /// <summary>League level unit name of the supported team.</summary>
-    public required string LeagueLevelUnitName { get; init; }
-    
-    /// <summary>Last match information.</summary>
-    public MatchSummaryInfo? LastMatch { get; init; }
-    
-    /// <summary>Next match information.</summary>
-    public MatchSummaryInfo? NextMatch { get; init; }
-    
-    /// <summary>Most recent press announcement.</summary>
-    public PressAnnouncementSummaryInfo? PressAnnouncement { get; init; }
-}
+    /// <summary>Owner's login name.</summary>
+    public string? LoginName { get; init; }
 
-/// <summary>Match summary information.</summary>
-public sealed record MatchSummaryInfo
-{
-    /// <summary>The globally unique match ID.</summary>
-    public required int MatchId { get; init; }
-    
-    /// <summary>The match date.</summary>
-    public required DateTime MatchDate { get; init; }
-    
-    /// <summary>Home team ID.</summary>
-    public required int HomeTeamId { get; init; }
-    
-    /// <summary>Home team name.</summary>
-    public required string HomeTeamName { get; init; }
-    
-    /// <summary>Home team goals scored.</summary>
-    public int? HomeGoals { get; init; }
-    
-    /// <summary>Away team ID.</summary>
-    public required int AwayTeamId { get; init; }
-    
-    /// <summary>Away team name.</summary>
-    public required string AwayTeamName { get; init; }
-    
-    /// <summary>Away team goals scored.</summary>
-    public int? AwayGoals { get; init; }
-}
+    /// <summary>Team ID.</summary>
+    public long? TeamId { get; init; }
 
-/// <summary>Press announcement summary information.</summary>
-public sealed record PressAnnouncementSummaryInfo
-{
-    /// <summary>When the press announcement was sent.</summary>
-    public required DateTime SendDate { get; init; }
-    
-    /// <summary>The subject of the press announcement.</summary>
-    public required string Subject { get; init; }
-    
-    /// <summary>The body of the press announcement.</summary>
-    public required string Body { get; init; }
-}
+    /// <summary>Team name.</summary>
+    public string? TeamName { get; init; }
 
-/// <summary>My supporters information.</summary>
-public sealed record MySupportersInfo
-{
-    /// <summary>Total number of supporters.</summary>
-    public required int TotalItems { get; init; }
-    
-    /// <summary>Maximum items that can be shown.</summary>
-    public required int MaxItems { get; init; }
-    
-    /// <summary>List of supporter teams.</summary>
-    public required IReadOnlyList<SupporterTeamInfo> Teams { get; init; }
-}
+    /// <summary>League ID.</summary>
+    public int? LeagueId { get; init; }
 
-/// <summary>Supporter team information.</summary>
-public sealed record SupporterTeamInfo
-{
-    /// <summary>User ID of the supporter.</summary>
-    public required int UserId { get; init; }
-    
-    /// <summary>Login name of the supporter.</summary>
-    public required string LoginName { get; init; }
-    
-    /// <summary>Team ID of the supporter.</summary>
-    public required int TeamId { get; init; }
-    
-    /// <summary>Team name of the supporter.</summary>
-    public required string TeamName { get; init; }
-    
-    /// <summary>League ID of the supporter.</summary>
-    public required int LeagueId { get; init; }
-    
-    /// <summary>League name of the supporter.</summary>
-    public required string LeagueName { get; init; }
-    
-    /// <summary>League level unit ID of the supporter.</summary>
-    public required int LeagueLevelUnitId { get; init; }
-    
-    /// <summary>League level unit name of the supporter.</summary>
-    public required string LeagueLevelUnitName { get; init; }
+    /// <summary>League name.</summary>
+    public string? LeagueName { get; init; }
+
+    /// <summary>Series ID.</summary>
+    public long? LeagueLevelUnitId { get; init; }
+
+    /// <summary>Series name.</summary>
+    public string? LeagueLevelUnitName { get; init; }
 }

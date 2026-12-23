@@ -1,0 +1,498 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>YouthAvatars.xml</FileName>
+  <Version>1.2</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:44</FetchedDate>
+  <YouthTeam>
+    <YouthTeamId>1000004</YouthTeamId>
+    <YouthPlayers>
+      <YouthPlayer>
+        <YouthPlayerID>434458380</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd3_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f3a.png</Image>
+          </Layer>
+          <Layer x="25" y="14">
+            <Image>/Img/Avatar/eyes/e26c.png</Image>
+          </Layer>
+          <Layer x="28" y="55">
+            <Image>/Img/Avatar/mouths/m14c.png</Image>
+          </Layer>
+          <Layer x="19" y="26">
+            <Image>/Img/Avatar/noses/n11.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f3h2d.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>429609185</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd3_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f9e.png</Image>
+          </Layer>
+          <Layer x="24" y="12">
+            <Image>/Img/Avatar/eyes/e24c.png</Image>
+          </Layer>
+          <Layer x="29" y="65">
+            <Image>/Img/Avatar/mouths/m27c.png</Image>
+          </Layer>
+          <Layer x="19" y="27">
+            <Image>/Img/Avatar/noses/n11.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f9h12h.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>431739105</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd11_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f1b.png</Image>
+          </Layer>
+          <Layer x="25" y="26">
+            <Image>/Img/Avatar/eyes/e15a.png</Image>
+          </Layer>
+          <Layer x="32" y="68">
+            <Image>/Img/Avatar/mouths/m7a.png</Image>
+          </Layer>
+          <Layer x="19" y="34">
+            <Image>/Img/Avatar/noses/n22.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f1h10c.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>453108665</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd9_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f5e.png</Image>
+          </Layer>
+          <Layer x="24" y="10">
+            <Image>/Img/Avatar/eyes/e34c.png</Image>
+          </Layer>
+          <Layer x="29" y="51">
+            <Image>/Img/Avatar/mouths/m35c.png</Image>
+          </Layer>
+          <Layer x="19" y="20">
+            <Image>/Img/Avatar/noses/n16.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f5h0.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>434170670</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd4_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f3e.png</Image>
+          </Layer>
+          <Layer x="24" y="15">
+            <Image>/Img/Avatar/eyes/e29c.png</Image>
+          </Layer>
+          <Layer x="30" y="65">
+            <Image>/Img/Avatar/mouths/m30c.png</Image>
+          </Layer>
+          <Layer x="19" y="22">
+            <Image>/Img/Avatar/noses/n13.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f3h12i.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>439981622</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd3_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f5d.png</Image>
+          </Layer>
+          <Layer x="22" y="9">
+            <Image>/Img/Avatar/eyes/e12c.png</Image>
+          </Layer>
+          <Layer x="29" y="44">
+            <Image>/Img/Avatar/mouths/m2c.png</Image>
+          </Layer>
+          <Layer x="17" y="18">
+            <Image>/Img/Avatar/noses/n4.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f5h9i.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>437634061</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd2_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f2d.png</Image>
+          </Layer>
+          <Layer x="26" y="20">
+            <Image>/Img/Avatar/eyes/e24a.png</Image>
+          </Layer>
+          <Layer x="31" y="68">
+            <Image>/Img/Avatar/mouths/m38c.png</Image>
+          </Layer>
+          <Layer x="23" y="27">
+            <Image>/Img/Avatar/noses/n23.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f2h5i.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>445265652</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd2_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f2e.png</Image>
+          </Layer>
+          <Layer x="24" y="24">
+            <Image>/Img/Avatar/eyes/e18a.png</Image>
+          </Layer>
+          <Layer x="33" y="69">
+            <Image>/Img/Avatar/mouths/m28a.png</Image>
+          </Layer>
+          <Layer x="20" y="33">
+            <Image>/Img/Avatar/noses/n9.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f2h15h.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>428140355</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd7_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f5b.png</Image>
+          </Layer>
+          <Layer x="23" y="14">
+            <Image>/Img/Avatar/eyes/e13c.png</Image>
+          </Layer>
+          <Layer x="29" y="43">
+            <Image>/Img/Avatar/mouths/m13c.png</Image>
+          </Layer>
+          <Layer x="18" y="16">
+            <Image>/Img/Avatar/noses/n10.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f5h0.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>447378034</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd4_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f6d.png</Image>
+          </Layer>
+          <Layer x="26" y="17">
+            <Image>/Img/Avatar/eyes/e26b.png</Image>
+          </Layer>
+          <Layer x="32" y="65">
+            <Image>/Img/Avatar/mouths/m32b.png</Image>
+          </Layer>
+          <Layer x="22" y="21">
+            <Image>/Img/Avatar/noses/n1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f6h14h.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>433214562</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd11_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f4e.png</Image>
+          </Layer>
+          <Layer x="24" y="16">
+            <Image>/Img/Avatar/eyes/e28c.png</Image>
+          </Layer>
+          <Layer x="27" y="60">
+            <Image>/Img/Avatar/mouths/m16c.png</Image>
+          </Layer>
+          <Layer x="18" y="33">
+            <Image>/Img/Avatar/noses/n21.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f4h5h.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>443632088</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd6_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f9a.png</Image>
+          </Layer>
+          <Layer x="25" y="15">
+            <Image>/Img/Avatar/eyes/e35c.png</Image>
+          </Layer>
+          <Layer x="29" y="57">
+            <Image>/Img/Avatar/mouths/m3c.png</Image>
+          </Layer>
+          <Layer x="20" y="24">
+            <Image>/Img/Avatar/noses/n15.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f9h1d.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>434270716</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd7_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f7e.png</Image>
+          </Layer>
+          <Layer x="24" y="4">
+            <Image>/Img/Avatar/eyes/e20b.png</Image>
+          </Layer>
+          <Layer x="30" y="40">
+            <Image>/Img/Avatar/mouths/m37b.png</Image>
+          </Layer>
+          <Layer x="18" y="8">
+            <Image>/Img/Avatar/noses/n28.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f7h8h.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>439733793</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd12_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f3a.png</Image>
+          </Layer>
+          <Layer x="24" y="13">
+            <Image>/Img/Avatar/eyes/e25c.png</Image>
+          </Layer>
+          <Layer x="30" y="63">
+            <Image>/Img/Avatar/mouths/m4c.png</Image>
+          </Layer>
+          <Layer x="18" y="26">
+            <Image>/Img/Avatar/noses/n18.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f3h13a.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>451241615</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd2_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f2a.png</Image>
+          </Layer>
+          <Layer x="28" y="24">
+            <Image>/Img/Avatar/eyes/e6c.png</Image>
+          </Layer>
+          <Layer x="29" y="60">
+            <Image>/Img/Avatar/mouths/m14c.png</Image>
+          </Layer>
+          <Layer x="22" y="30">
+            <Image>/Img/Avatar/noses/n8.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f2h14a.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>446672920</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd9_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f1e.png</Image>
+          </Layer>
+          <Layer x="24" y="19">
+            <Image>/Img/Avatar/eyes/e24b.png</Image>
+          </Layer>
+          <Layer x="30" y="63">
+            <Image>/Img/Avatar/mouths/m16b.png</Image>
+          </Layer>
+          <Layer x="19" y="34">
+            <Image>/Img/Avatar/noses/n27.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f1h13i.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>447181308</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd1_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f2a.png</Image>
+          </Layer>
+          <Layer x="27" y="20">
+            <Image>/Img/Avatar/eyes/e26c.png</Image>
+          </Layer>
+          <Layer x="32" y="65">
+            <Image>/Img/Avatar/mouths/m35c.png</Image>
+          </Layer>
+          <Layer x="17" y="31">
+            <Image>/Img/Avatar/noses/n35.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f2h5c.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+      <YouthPlayer>
+        <YouthPlayerID>440948416</YouthPlayerID>
+        <Avatar>
+          <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/backgrounds/y_bg_blue.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/bodies/bd7_s1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/faces/f1d.png</Image>
+          </Layer>
+          <Layer x="24" y="19">
+            <Image>/Img/Avatar/eyes/e25c.png</Image>
+          </Layer>
+          <Layer x="29" y="61">
+            <Image>/Img/Avatar/mouths/m14c.png</Image>
+          </Layer>
+          <Layer x="22" y="25">
+            <Image>/Img/Avatar/noses/n1.png</Image>
+          </Layer>
+          <Layer x="9" y="10">
+            <Image>/Img/Avatar/hair/f1h10i.png</Image>
+          </Layer>
+        </Avatar>
+      </YouthPlayer>
+    </YouthPlayers>
+  </YouthTeam>
+</HattrickData>

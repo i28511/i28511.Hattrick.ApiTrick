@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>youthteam.xml</FileName>
+  <Version>1.5</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:42</FetchedDate>
+  <YouthTeam>
+    <YouthTeamID>1000004</YouthTeamID>
+    <YouthTeamName>Example Youth</YouthTeamName>
+    <ShortTeamName>EXY</ShortTeamName>
+    <CreatedDate>2020-08-31 15:12:00</CreatedDate>
+    <UserId>1000001</UserId>
+    <GenderID>1</GenderID>
+    <LeagueSystemID>1</LeagueSystemID>
+    <IsPlayingMatch>False</IsPlayingMatch>
+    <Country>
+      <CountryID>23</CountryID>
+      <CountryName>Portugal</CountryName>
+    </Country>
+    <Region>
+      <RegionID>666</RegionID>
+      <RegionName>Açores</RegionName>
+    </Region>
+    <YouthArena>
+      <YouthArenaID>1000005</YouthArenaID>
+      <YouthArenaName>Example Youth Arena </YouthArenaName>
+    </YouthArena>
+    <YouthLeague>
+      <YouthLeagueID>792287</YouthLeagueID>
+      <YouthLeagueName>Barrabases Cup XV</YouthLeagueName>
+      <YouthLeagueStatus>3</YouthLeagueStatus>
+    </YouthLeague>
+    <OwningTeam>
+      <MotherTeamID>1000002</MotherTeamID>
+      <MotherTeamName>Example FC</MotherTeamName>
+    </OwningTeam>
+    <YouthTrainer>
+      <YouthPlayerID>272909462</YouthPlayerID>
+    </YouthTrainer>
+    <NextTrainingMatchDate>2026-12-28 15:09:00</NextTrainingMatchDate>
+  </YouthTeam>
+</HattrickData>

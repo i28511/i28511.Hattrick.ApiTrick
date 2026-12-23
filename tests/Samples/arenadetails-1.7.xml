@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>arenadetails.xml</FileName>
+  <Version>1.7</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:14</FetchedDate>
+  <Arena>
+    <ArenaID>1000003</ArenaID>
+    <ArenaName>Example Arena</ArenaName>
+    <ArenaImage>//res.hattrick.org/arenas/default/50000/custom-220-100.jpg</ArenaImage>
+    <ArenaFallbackImage>//res.hattrick.org/arenas/default/50000/custom-220-100.jpg</ArenaFallbackImage>
+    <Team>
+      <TeamID>1000002</TeamID>
+      <TeamName>Example FC</TeamName>
+    </Team>
+    <League>
+      <LeagueID>25</LeagueID>
+      <LeagueName>Portugal</LeagueName>
+    </League>
+    <Region>
+      <RegionID>666</RegionID>
+      <RegionName>Açores</RegionName>
+    </Region>
+    <CurrentCapacity>
+      <RebuiltDate Available="True">2025-10-28 11:10:39</RebuiltDate>
+      <Terraces>32215</Terraces>
+      <Basic>12905</Basic>
+      <Roof>7865</Roof>
+      <VIP>1345</VIP>
+      <Total>54330</Total>
+    </CurrentCapacity>
+    <ExpandedCapacity Available="False" />
+  </Arena>
+</HattrickData>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>ladderdetails.xml</FileName>
+  <Version>1.0</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:38</FetchedDate>
+  <Ladder>
+    <LadderId>1258067</LadderId>
+    <Name>Início de Época 75</Name>
+    <NumOfTeams>653</NumOfTeams>
+    <PageSize>25</PageSize>
+    <PageIndex>26</PageIndex>
+    <KingTeamId>2062075</KingTeamId>
+    <KingTeamName>Saint Snylte and the Papayas</KingTeamName>
+    <KingSince>2026-12-02 22:27:00</KingSince>
+    <Team>
+      <TeamId>815209</TeamId>
+      <TeamName>FC Hellmond 73</TeamName>
+      <Position>651</Position>
+      <Wins>0</Wins>
+      <Lost>1</Lost>
+      <WinsInARow>0</WinsInARow>
+      <LostInARow>1</LostInARow>
+    </Team>
+    <Team>
+      <TeamId>1927197</TeamId>
+      <TeamName>A.S Salento</TeamName>
+      <Position>652</Position>
+      <Wins>0</Wins>
+      <Lost>2</Lost>
+      <WinsInARow>0</WinsInARow>
+      <LostInARow>2</LostInARow>
+    </Team>
+    <Team>
+      <TeamId>1023691</TeamId>
+      <TeamName>Team Sperre</TeamName>
+      <Position>653</Position>
+      <Wins>0</Wins>
+      <Lost>1</Lost>
+      <WinsInARow>0</WinsInARow>
+      <LostInARow>1</LostInARow>
+    </Team>
+  </Ladder>
+</HattrickData>

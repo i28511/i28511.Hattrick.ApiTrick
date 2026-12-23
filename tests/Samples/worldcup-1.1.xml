@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>worldcup.xml</FileName>
+  <Version>1.1</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:33</FetchedDate>
+  <CupID>137</CupID>
+  <Season>84</Season>
+  <MatchRound>0</MatchRound>
+  <WorldCupScores />
+  <Rounds />
+</HattrickData>

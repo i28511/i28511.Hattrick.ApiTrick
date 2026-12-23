@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>tournamentlist.xml</FileName>
+  <Version>1.0</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:38</FetchedDate>
+  <Tournaments>
+    <Tournament>
+      <TournamentId>3686738</TournamentId>
+      <Name>Division Battle</Name>
+      <TournamentType>10</TournamentType>
+      <Season>24</Season>
+      <LogoUrl></LogoUrl>
+      <TrophyType>97</TrophyType>
+      <NumberOfTeams>156</NumberOfTeams>
+      <NumberOfGroups>1</NumberOfGroups>
+      <LastMatchRound>3</LastMatchRound>
+      <FirstMatchRoundDate>2026-12-04 21:45:00</FirstMatchRoundDate>
+      <NextMatchRoundDate>2026-12-25 21:45:00</NextMatchRoundDate>
+      <IsMatchesOngoing>0</IsMatchesOngoing>
+      <Creator>
+        <UserId>0</UserId>
+        <Loginname></Loginname>
+      </Creator>
+    </Tournament>
+  </Tournaments>
+</HattrickData>

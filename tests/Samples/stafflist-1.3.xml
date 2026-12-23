@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>stafflist.xml</FileName>
+  <Version>1.3</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:13</FetchedDate>
+  <StaffList>
+    <Trainer>
+      <TrainerId>454711769</TrainerId>
+      <Name>Dinis Martins</Name>
+      <Age>52</Age>
+      <AgeDays>62</AgeDays>
+      <ContractDate>2023-03-07 17:50:00</ContractDate>
+      <Cost>2500</Cost>
+      <CountryID>23</CountryID>
+      <TrainerType>1</TrainerType>
+      <Leadership>2</Leadership>
+      <TrainerSkillLevel>4</TrainerSkillLevel>
+      <TrainerStatus>1</TrainerStatus>
+    </Trainer>
+    <StaffMembers>
+      <Staff>
+        <Name>Carlos Frederico Lordelos</Name>
+        <StaffId>2488123</StaffId>
+        <StaffType>1</StaffType>
+        <StaffLevel>5</StaffLevel>
+        <HiredDate>2023-03-07 16:24:00</HiredDate>
+        <Cost>163200</Cost>
+        <HofPlayerId>0</HofPlayerId>
+        <ContractExpires>2027-03-02 16:24:00</ContractExpires>
+      </Staff>
+      <Staff>
+        <Name>Gregório Pereira Figueira</Name>
+        <StaffId>2488156</StaffId>
+        <StaffType>1</StaffType>
+        <StaffLevel>5</StaffLevel>
+        <HiredDate>2023-03-07 16:24:00</HiredDate>
+        <Cost>163200</Cost>
+        <HofPlayerId>0</HofPlayerId>
+        <ContractExpires>2027-03-02 16:24:00</ContractExpires>
+      </Staff>
+      <Staff>
+        <Name>Ivo Martins</Name>
+        <StaffId>2506171</StaffId>
+        <StaffType>2</StaffType>
+        <StaffLevel>5</StaffLevel>
+        <HiredDate>2023-03-07 16:24:00</HiredDate>
+        <Cost>163200</Cost>
+        <HofPlayerId>0</HofPlayerId>
+        <ContractExpires>2027-03-02 16:24:00</ContractExpires>
+      </Staff>
+      <Staff>
+        <Name>Eduardo Ramalho</Name>
+        <StaffId>2815474</StaffId>
+        <StaffType>5</StaffType>
+        <StaffLevel>5</StaffLevel>
+        <HiredDate>2026-11-24 23:07:00</HiredDate>
+        <Cost>163200</Cost>
+        <HofPlayerId>0</HofPlayerId>
+        <ContractExpires>2027-03-16 23:07:00</ContractExpires>
+      </Staff>
+    </StaffMembers>
+    <TotalStaffMembers>5</TotalStaffMembers>
+    <TotalCost>655300</TotalCost>
+  </StaffList>
+</HattrickData>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>ladderlist.xml</FileName>
+  <Version>1.0</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:37</FetchedDate>
+  <Ladders>
+    <Ladder>
+      <LadderId>1258067</LadderId>
+      <Name>Início de Época 75</Name>
+      <Position>232</Position>
+      <NextMatchDate>2025-08-25 09:56:00</NextMatchDate>
+      <Wins>15</Wins>
+      <Lost>26</Lost>
+    </Ladder>
+    <Ladder>
+      <LadderId>1255896</LadderId>
+      <Name>Açores</Name>
+      <Position>18</Position>
+      <NextMatchDate>2026-11-04 12:10:00</NextMatchDate>
+      <Wins>3</Wins>
+      <Lost>1</Lost>
+    </Ladder>
+  </Ladders>
+</HattrickData>

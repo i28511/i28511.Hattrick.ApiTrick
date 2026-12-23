@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>youthleaguedetails.xml</FileName>
+  <Version>1.1</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:45</FetchedDate>
+  <YouthLeagueID>792287</YouthLeagueID>
+  <YouthLeagueName>Barrabases Cup XV</YouthLeagueName>
+  <YouthLeagueType>3</YouthLeagueType>
+  <Season>32</Season>
+  <LastMatchRound>3</LastMatchRound>
+  <NrOfTeamsInLeague>4</NrOfTeamsInLeague>
+  <LeagueSystemID>1</LeagueSystemID>
+  <Teams>
+    <Team>
+      <TeamID>1000004</TeamID>
+      <TeamName>Example Youth</TeamName>
+      <Position>1</Position>
+      <PositionChange>0</PositionChange>
+      <Matches>3</Matches>
+      <GoalsFor>6</GoalsFor>
+      <GoalsAgainst>2</GoalsAgainst>
+      <Points>7</Points>
+      <Won>2</Won>
+      <Draws>1</Draws>
+      <Lost>0</Lost>
+    </Team>
+    <Team>
+      <TeamID>3176587</TeamID>
+      <TeamName>ifike</TeamName>
+      <Position>2</Position>
+      <PositionChange>0</PositionChange>
+      <Matches>3</Matches>
+      <GoalsFor>5</GoalsFor>
+      <GoalsAgainst>6</GoalsAgainst>
+      <Points>6</Points>
+      <Won>2</Won>
+      <Draws>0</Draws>
+      <Lost>1</Lost>
+    </Team>
+    <Team>
+      <TeamID>3124539</TeamID>
+      <TeamName>Dinamo Draguseni 2</TeamName>
+      <Position>3</Position>
+      <PositionChange>0</PositionChange>
+      <Matches>3</Matches>
+      <GoalsFor>4</GoalsFor>
+      <GoalsAgainst>5</GoalsAgainst>
+      <Points>2</Points>
+      <Won>0</Won>
+      <Draws>2</Draws>
+      <Lost>1</Lost>
+    </Team>
+    <Team>
+      <TeamID>2971426</TeamID>
+      <TeamName>Affori Seeds</TeamName>
+      <Position>4</Position>
+      <PositionChange>0</PositionChange>
+      <Matches>3</Matches>
+      <GoalsFor>3</GoalsFor>
+      <GoalsAgainst>5</GoalsAgainst>
+      <Points>1</Points>
+      <Won>0</Won>
+      <Draws>1</Draws>
+      <Lost>2</Lost>
+    </Team>
+  </Teams>
+</HattrickData>

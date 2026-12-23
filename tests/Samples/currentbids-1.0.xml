@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>currentbids.xml</FileName>
+  <Version>1.0</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:17</FetchedDate>
+  <TeamId>1000002</TeamId>
+  <BidItems TrackingTypeID="3">
+    <BidItem>
+      <TransferId>391235524</TransferId>
+      <PlayerId>486296696</PlayerId>
+      <PlayerName>Clemente Coelho</PlayerName>
+      <HighestBid />
+      <Deadline>2026-12-25 21:00:00</Deadline>
+    </BidItem>
+  </BidItems>
+  <BidItems TrackingTypeID="4">
+    <BidItem>
+      <TransferId>391198896</TransferId>
+      <PlayerId>447401386</PlayerId>
+      <PlayerName>Horia Pârâu</PlayerName>
+      <HighestBid>
+        <Amount>1500000</Amount>
+        <TeamId>301893</TeamId>
+        <TeamName>SCRotbart Stammersdorf</TeamName>
+      </HighestBid>
+      <Deadline>2026-12-23 11:50:10</Deadline>
+    </BidItem>
+  </BidItems>
+</HattrickData>

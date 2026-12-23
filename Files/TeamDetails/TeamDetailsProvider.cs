@@ -1,13 +1,11 @@
-﻿namespace i28511.Hattrick.ApiTrick.Files.TeamDetails;
+namespace i28511.Hattrick.ApiTrick.Files.TeamDetails;
 
-/// <summary>
-/// Default implementation of the team details provider.
-/// </summary>
+/// <summary>Default implementation of <see cref="ITeamDetailsProvider"/>.</summary>
 public sealed class TeamDetailsProvider : ITeamDetailsProvider
 {
     private readonly IHattrickApiClient _client;
 
-    /// <inheritdoc/>
+    /// <summary>Creates the provider.</summary>
     public TeamDetailsProvider(IHattrickApiClient client)
     {
         _client = client ?? throw new ArgumentNullException(nameof(client));
@@ -19,14 +17,6 @@ public sealed class TeamDetailsProvider : ITeamDetailsProvider
         CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(request);
-
-        var response = await _client.ExecuteAsync<TeamDetailsData>(request, cancellationToken);
-
-        if (response.IsError)
-        {
-            throw new HattrickApiException(response.Error!);
-        }
-
-        return response.Data!;
+        return (await _client.ExecuteAsync<TeamDetailsData>(request, cancellationToken).ConfigureAwait(false)).Data;
     }
 }

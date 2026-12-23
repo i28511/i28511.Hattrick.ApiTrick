@@ -1,0 +1,701 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>live.xml</FileName>
+  <Version>2.4</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:27</FetchedDate>
+  <MatchList>
+    <Match>
+      <SourceSystem>Hattrick</SourceSystem>
+      <MatchID>776416321</MatchID>
+      <MatchType>3</MatchType>
+      <MatchDate>2026-12-16 22:15:00</MatchDate>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+        <HomeTeamShortName>Example</HomeTeamShortName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1877141</AwayTeamID>
+        <AwayTeamName>LMCA FC</AwayTeamName>
+        <AwayTeamShortName>LMCA</AwayTeamShortName>
+      </AwayTeam>
+      <EventList>
+        <Event Index="0">
+          <Minute>0</Minute>
+          <SubjectPlayerID>1000003</SubjectPlayerID>
+          <SubjectTeamID>54330</SubjectTeamID>
+          <ObjectPlayerID>17253</ObjectPlayerID>
+          <EventKey>33_2</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>A temperatura é elevada no &lt;a href="/Club/Stadium/?stadiumId=1000003"&gt;Example Arena&lt;/a&gt; onde se acomodam 17253 adeptos. &lt;a href="/Club/HallOfFame/Player.aspx?playerId=487903869"&gt;Leonardo Colmenares&lt;/a&gt; foi nomeado árbitro para o encontro, sendo assistido por &lt;a href="/Club/HallOfFame/Player.aspx?playerId=452836450"&gt;Roly Salsbach&lt;/a&gt; e &lt;a href="/Club/HallOfFame/Player.aspx?playerId=443535514"&gt;Claus Langer&lt;/a&gt;.</EventText>
+        </Event>
+        <Event Index="1">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>391_2</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>Estava um dia soalheiro e os jogadores de Técnica podiam circular a bola com mais facilidade. Mas para aqueles que tinham que correr atrás da bola o tempo não era propriamente apelativo e desgastou particularmente jogadores de Velocidade ou Força. </EventText>
+        </Event>
+        <Event Index="2">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>19_3</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="3">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>21_5</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>Titulares: &lt;a href="/Club/Players/Player.aspx?playerId=471461977" title="Poggiali" class="homeplayer"&gt;Poggiali&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=454669385" title="Zach" class="homeplayer"&gt;Zach&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=474979431" title="Bara" class="homeplayer"&gt;Bara&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Lirik" class="homeplayer"&gt;Lirik&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=468636759" title="Rimbert" class="homeplayer"&gt;Rimbert&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=475230732" title="Rosowski" class="homeplayer"&gt;Rosowski&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=475176683" title="Pacheco" class="homeplayer"&gt;Pacheco&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=448759726" title="Krysa" class="homeplayer"&gt;Krysa&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=514054002" title="Alves" class="homeplayer"&gt;Alves&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=512826177" title="Cruz" class="homeplayer"&gt;Cruz&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=513902928" title="Sch&amp;#252;ermann" class="homeplayer"&gt;Schüermann&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="4">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1877141</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>21_2</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>Alinham os seguintes jogadores: &lt;a href="/Club/Players/Player.aspx?playerId=489878190" title="Rubio" class="awayplayer"&gt;Rubio&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=473000456" title="Młodawski" class="awayplayer"&gt;Młodawski&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=478963392" title="Passarella" class="awayplayer"&gt;Passarella&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=483430384" title="Vuletić" class="awayplayer"&gt;Vuletić&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=488428992" title="Milonov" class="awayplayer"&gt;Milonov&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=490267036" title="Buyukliev" class="awayplayer"&gt;Buyukliev&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=474168436" title="L&amp;#225;zaro Serrano" class="awayplayer"&gt;Lázaro Serrano&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=488200393" title="Isoardi" class="awayplayer"&gt;Isoardi&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=476848189" title="Martins" class="awayplayer"&gt;Martins&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=481118514" title="Feij&amp;#243;" class="awayplayer"&gt;Feijó&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=487787549" title="Qorin" class="awayplayer"&gt;Qorin&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="5">
+          <Minute>0</Minute>
+          <SubjectPlayerID>1020503</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>1030502</ObjectPlayerID>
+          <EventKey>24_5</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>Foi um concurso entre duas filosofias de futebol distintas, já que a equipa da casa começou com um 2-5-3, enquanto os visitantes optaram por um 3-5-2.</EventText>
+        </Event>
+        <Event Index="6">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>598_2</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="7">
+          <Minute>3</Minute>
+          <SubjectPlayerID>475176683</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>106_1</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Com 3 minutos de jogo, &lt;a href="/Club/Players/Player.aspx?playerId=475176683" title="Jay-ar Pacheco" class="homeplayer"&gt;Jay-ar Pacheco&lt;/a&gt; apontou o golo num imprevisível remate à meia-volta! 1 - 0.</EventText>
+        </Event>
+        <Event Index="8">
+          <Minute>6</Minute>
+          <SubjectPlayerID>474168436</SubjectPlayerID>
+          <SubjectTeamID>1877141</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>455_5</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="9">
+          <Minute>9</Minute>
+          <SubjectPlayerID>513902928</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>489878190</ObjectPlayerID>
+          <EventKey>131_1</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>As coisas pioraram para os visitantes. &lt;a href="/Club/Players/Player.aspx?playerId=513902928" title="Tino Sch&amp;#252;ermann" class="homeplayer"&gt;Tino Schüermann&lt;/a&gt; escapou pelo meio dos defesas contrários aos 9 minutos, aumentando para 2 - 0 a vantagem do seu emblema.</EventText>
+        </Event>
+        <Event Index="10">
+          <Minute>11</Minute>
+          <SubjectPlayerID>474979431</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>489878190</ObjectPlayerID>
+          <EventKey>132_4</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>A equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; conseguiu aumentar a sua liderança para  3 - 0 quando &lt;a href="/Club/Players/Player.aspx?playerId=474979431" title="Laurenţiu-Cristian Bara" class="homeplayer"&gt;Laurenţiu-Cristian Bara&lt;/a&gt; apareceu pela esquerda e rematou com força para longe do alcance do guarda-redes dos visitantes.</EventText>
+        </Event>
+        <Event Index="11">
+          <Minute>15</Minute>
+          <SubjectPlayerID>66</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>471_5</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="12">
+          <Minute>17</Minute>
+          <SubjectPlayerID>514054002</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>489878190</ObjectPlayerID>
+          <EventKey>133_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Após 17 minutos &lt;a href="/Club/Players/Player.aspx?playerId=514054002" title="&amp;#205;caro Gabriel Alves" class="homeplayer"&gt;Ícaro Gabriel Alves&lt;/a&gt; colocou a equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; na frente por 4 - 0 ao desviar subtilmente de cabeça um cruzamento milimétrico vindo da direita. Um passe cirúrgico do &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Zekai Lirik" class="homeplayer"&gt;Zekai Lirik&lt;/a&gt; tornou aquele golo possível.</EventText>
+        </Event>
+        <Event Index="13">
+          <Minute>18</Minute>
+          <SubjectPlayerID>475253790</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>489878190</ObjectPlayerID>
+          <EventKey>232_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Ao 18º minuto, surgindo da esquerda, o jogador da equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Zekai Lirik" class="homeplayer"&gt;Zekai Lirik&lt;/a&gt;, fez pontaria ao ângulo superior da baliza, mas a bola bateu na quina e saiu pela linha final.</EventText>
+        </Event>
+        <Event Index="14">
+          <Minute>20</Minute>
+          <SubjectPlayerID>475230732</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>30</ObjectPlayerID>
+          <EventKey>812_2</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="15">
+          <Minute>24</Minute>
+          <SubjectPlayerID>475253790</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>489878190</ObjectPlayerID>
+          <EventKey>232_1</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Uma grande defesa do guarda-redes &lt;a href="/Club/Players/Player.aspx?playerId=489878190" title="David Rubio" class="awayplayer"&gt;David Rubio&lt;/a&gt; ao 24º minuto manteve os visitantes em jogo quando &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Zekai Lirik" class="homeplayer"&gt;Zekai Lirik&lt;/a&gt; pela esquerda disparou uma verdadeira bomba.</EventText>
+        </Event>
+        <Event Index="16">
+          <Minute>45</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>45_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>4 - 0 é o resultado verificado ao intervalo.</EventText>
+        </Event>
+        <Event Index="17">
+          <Minute>45</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>65</ObjectPlayerID>
+          <EventKey>40_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Os jogadores da equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; conseguiram levar a melhor na batalha do meio-campo com 65% de posse de bola.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="18">
+          <Minute>46</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>597_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="19">
+          <Minute>53</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>17253</ObjectPlayerID>
+          <EventKey>464_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="20">
+          <Minute>56</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>495_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="22">
+          <Minute>61</Minute>
+          <SubjectPlayerID>488200393</SubjectPlayerID>
+          <SubjectTeamID>1877141</SubjectTeamID>
+          <ObjectPlayerID>488428992</ObjectPlayerID>
+          <EventKey>138_2</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>&lt;a href="/Club/Players/Player.aspx?playerId=488428992" title="Alexander Milonov" class="awayplayer"&gt;Alexander Milonov&lt;/a&gt; finta um adversário, finta o segundo, e faz o cruzamento perfeito onde aparece &lt;a href="/Club/Players/Player.aspx?playerId=488200393" title="Concetto Isoardi" class="awayplayer"&gt;Concetto Isoardi&lt;/a&gt; solto de marcação a encostar para o fundo das redes, é o 4 - 1 com 61 minutos da partida decorridos.</EventText>
+        </Event>
+        <Event Index="25">
+          <Minute>76</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>495_3</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="28">
+          <Minute>89</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>75_1</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>À medida que o encontro se aproximava do seu final, o árbitro considerou apropriado acrescentar 1 minuto de compensação.</EventText>
+        </Event>
+        <Event Index="29">
+          <Minute>91</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>599_3</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>O jogo chegou ao fim com o resultado de 4 - 1.</EventText>
+        </Event>
+        <Event Index="30">
+          <Minute>91</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>601_2</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="31">
+          <Minute>91</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>602_5</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="32">
+          <Minute>91</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>63</ObjectPlayerID>
+          <EventKey>40_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>&lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; teve maior ascendente nesta parte, com 63% de posse de bola.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="33">
+          <Minute>91</Minute>
+          <SubjectPlayerID>475176683</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>41_1</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>A estrela da equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; e grande fenómeno da bola, &lt;a href="/Club/Players/Player.aspx?playerId=475176683" title="Jay-ar Pacheco" class="homeplayer"&gt;Jay-ar Pacheco&lt;/a&gt; é um exemplo para todos os seus colegas.</EventText>
+        </Event>
+        <Event Index="34">
+          <Minute>91</Minute>
+          <SubjectPlayerID>487787549</SubjectPlayerID>
+          <SubjectTeamID>1877141</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>41_5</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>Uma força da Natureza, &lt;a href="/Club/Players/Player.aspx?playerId=487787549" title="Kubilai Qorin" class="awayplayer"&gt;Kubilai Qorin&lt;/a&gt; mostrou o porquê de ser chamado "A Relíquia" pelos colegas da equipa &lt;span class="awayteam"&gt;LMCA&lt;/span&gt;!</EventText>
+        </Event>
+        <Event Index="35">
+          <Minute>91</Minute>
+          <SubjectPlayerID>18</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>28</ObjectPlayerID>
+          <EventKey>550_5</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="36">
+          <Minute>91</Minute>
+          <SubjectPlayerID>30</SubjectPlayerID>
+          <SubjectTeamID>1877141</SubjectTeamID>
+          <ObjectPlayerID>35</ObjectPlayerID>
+          <EventKey>550_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+      </EventList>
+      <HomeGoals>4</HomeGoals>
+      <AwayGoals>1</AwayGoals>
+      <LastShownEventIndex>36</LastShownEventIndex>
+    </Match>
+    <Match>
+      <SourceSystem>Hattrick</SourceSystem>
+      <MatchID>773231008</MatchID>
+      <MatchType>1</MatchType>
+      <MatchDate>2026-12-19 22:00:00</MatchDate>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+        <HomeTeamShortName>Example</HomeTeamShortName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+        <AwayTeamShortName>Briosa</AwayTeamShortName>
+      </AwayTeam>
+      <EventList>
+        <Event Index="0">
+          <Minute>0</Minute>
+          <SubjectPlayerID>1000003</SubjectPlayerID>
+          <SubjectTeamID>54330</SubjectTeamID>
+          <ObjectPlayerID>41075</ObjectPlayerID>
+          <EventKey>31_4</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>Nuvens negras cobrem o céu, apesar disso 41075 adeptos estão prontos para ver o jogo no &lt;a href="/Club/Stadium/?stadiumId=1000003"&gt;Example Arena&lt;/a&gt;. &lt;a href="/Club/HallOfFame/Player.aspx?playerId=478237852"&gt;杨 (Yang) 海邦 (Haibang)&lt;/a&gt; foi nomeado árbitro para o encontro, sendo assistido por &lt;a href="/Club/HallOfFame/Player.aspx?playerId=474462593"&gt;Jarosław Nowiniak&lt;/a&gt; e &lt;a href="/Club/HallOfFame/Player.aspx?playerId=500869750"&gt;Jordan Warwood&lt;/a&gt;.</EventText>
+        </Event>
+        <Event Index="1">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>19_2</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="2">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>21_4</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>Entram em campo os jogadores: &lt;a href="/Club/Players/Player.aspx?playerId=471461977" title="Poggiali" class="homeplayer"&gt;Poggiali&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=475230732" title="Rosowski" class="homeplayer"&gt;Rosowski&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=474979431" title="Bara" class="homeplayer"&gt;Bara&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Lirik" class="homeplayer"&gt;Lirik&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=463727626" title="Torrecilla" class="homeplayer"&gt;Torrecilla&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=468636759" title="Rimbert" class="homeplayer"&gt;Rimbert&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=475176683" title="Pacheco" class="homeplayer"&gt;Pacheco&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=454390628" title="Tiller" class="homeplayer"&gt;Tiller&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=497800628" title="Arbi&amp;#225;n" class="homeplayer"&gt;Arbián&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=497810856" title="Kvarnst&amp;#229;l" class="homeplayer"&gt;Kvarnstål&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=497834736" title="Sommacal" class="homeplayer"&gt;Sommacal&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="3">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>21_3</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>A equipa que entra em campo é constituída por: &lt;a href="/Club/Players/Player.aspx?playerId=472379468" title="Felay" class="awayplayer"&gt;Felay&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=485812941" title="Cavoni" class="awayplayer"&gt;Cavoni&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=484160274" title="Guzm&amp;#225;n" class="awayplayer"&gt;Guzmán&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=483679596" title="Zapi&amp;#233;n" class="awayplayer"&gt;Zapién&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=476339190" title="Amaral" class="awayplayer"&gt;Amaral&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=491042073" title="Pedra" class="awayplayer"&gt;Pedra&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=485160801" title="Leal" class="awayplayer"&gt;Leal&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=493356082" title="Jorge" class="awayplayer"&gt;Jorge&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=474509414" title="Gomes" class="awayplayer"&gt;Gomes&lt;/a&gt; - &lt;a href="/Club/Players/Player.aspx?playerId=482315823" title="Brito" class="awayplayer"&gt;Brito&lt;/a&gt;, &lt;a href="/Club/Players/Player.aspx?playerId=479190457" title="V&amp;#246;gerle" class="awayplayer"&gt;Vögerle&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="4">
+          <Minute>0</Minute>
+          <SubjectPlayerID>1020503</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>1030502</ObjectPlayerID>
+          <EventKey>24_4</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText>As equipas escolheram formações diferentes para o jogo. A equipa &lt;span class="hometeam"&gt;Example FC&lt;/span&gt;, da casa entrou num 2-5-3, enquanto a equipa &lt;span class="awayteam"&gt;Académica do Corvo&lt;/span&gt; decidiu jogar num 3-5-2.</EventText>
+        </Event>
+        <Event Index="5">
+          <Minute>0</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>598_2</EventKey>
+          <MatchPart>0</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="6">
+          <Minute>4</Minute>
+          <SubjectPlayerID>475253790</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>300</ObjectPlayerID>
+          <EventKey>452_5</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="7">
+          <Minute>8</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>815_1</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="8">
+          <Minute>13</Minute>
+          <SubjectPlayerID>454390628</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>472379468</ObjectPlayerID>
+          <EventKey>121_4</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Os adeptos cantam o nome de &lt;a href="/Club/Players/Player.aspx?playerId=454390628" title="Jostein Tiller" class="homeplayer"&gt;Jostein Tiller&lt;/a&gt; quando ele, ao 13º minuto, se desmarcou pelo centro e marcou o golo que permitiu à equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; passar para a frente do marcador, por 1 - 0. &lt;a href="/Club/Players/Player.aspx?playerId=474979431" title="Laurenţiu-Cristian Bara" class="homeplayer"&gt;Laurenţiu-Cristian Bara&lt;/a&gt; serviu aquele golo no prato!</EventText>
+        </Event>
+        <Event Index="9">
+          <Minute>14</Minute>
+          <SubjectPlayerID>497834736</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>497800628</ObjectPlayerID>
+          <EventKey>208_4</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>O jogador &lt;a href="/Club/Players/Player.aspx?playerId=497800628" title="Alberto Arbi&amp;#225;n" class="homeplayer"&gt;Alberto Arbián&lt;/a&gt; da equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; quis mostrar a sua imagem de marca quando no 14º minuto, fez um passe inesperado. Infelizmente o seu companheiro de equipa, &lt;a href="/Club/Players/Player.aspx?playerId=497834736" title="Tebaldo Sommacal" class="homeplayer"&gt;Tebaldo Sommacal&lt;/a&gt;, também não estava a contar com o passe e não controlou a bola.</EventText>
+        </Event>
+        <Event Index="10">
+          <Minute>18</Minute>
+          <SubjectPlayerID>54</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>471_5</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="12">
+          <Minute>21</Minute>
+          <SubjectPlayerID>485812941</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>471461977</ObjectPlayerID>
+          <EventKey>141_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>A equipa &lt;span class="awayteam"&gt;Briosa&lt;/span&gt; era extremamente rápida a iniciar os contra-ataques, no 21º minuto, num desses contra-ataques &lt;a href="/Club/Players/Player.aspx?playerId=485812941" title="Emilio Cavoni" class="awayplayer"&gt;Emilio Cavoni&lt;/a&gt; apareceu pelo centro e colocou o marcador em 1 - 1.</EventText>
+        </Event>
+        <Event Index="13">
+          <Minute>27</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>494_2</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="14">
+          <Minute>32</Minute>
+          <SubjectPlayerID>493356082</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>471461977</ObjectPlayerID>
+          <EventKey>173_5</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>O jogador &lt;a href="/Club/Players/Player.aspx?playerId=493356082" title="David Jorge" class="awayplayer"&gt;David Jorge&lt;/a&gt; da equipa &lt;span class="awayteam"&gt;Briosa&lt;/span&gt; conseguiu livrar-se dos defesas da equipa da casa e aproveitando uma jogada trabalhada no lado direito do seu ataque marcou, colocando os visitantes na liderança do jogo, ao minuto 32. 1 - 2.</EventText>
+        </Event>
+        <Event Index="16">
+          <Minute>33</Minute>
+          <SubjectPlayerID>497800628</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>510_1</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>O jogador da equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; &lt;a href="/Club/Players/Player.aspx?playerId=497800628" title="Alberto Arbi&amp;#225;n" class="homeplayer"&gt;Alberto Arbián&lt;/a&gt; viu um cartão amarelo depois de uma entrada faltosa sobre um adversário.</EventText>
+        </Event>
+        <Event Index="17">
+          <Minute>33</Minute>
+          <SubjectPlayerID>497800628</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>450_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="18">
+          <Minute>34</Minute>
+          <SubjectPlayerID>479190457</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>423_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="19">
+          <Minute>34</Minute>
+          <SubjectPlayerID>479190457</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>402_1</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Aos 34 minutos, o &lt;a href="/Club/Players/Player.aspx?playerId=479190457" title="Fidelius V&amp;#246;gerle" class="awayplayer"&gt;Fidelius Vögerle&lt;/a&gt; estava agarrado ao joelho direito com um ar preocupado, mas conseguiu levantar-se e continuar em campo.</EventText>
+        </Event>
+        <Event Index="20">
+          <Minute>45</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>45_5</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>O marcador mostrava 1 - 2 ao intervalo.</EventText>
+        </Event>
+        <Event Index="21">
+          <Minute>45</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>54</ObjectPlayerID>
+          <EventKey>40_3</EventKey>
+          <MatchPart>1</MatchPart>
+          <EventText>Os jogadores da equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; conseguiram levar a melhor na batalha do meio-campo com 54% de posse de bola.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="22">
+          <Minute>46</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>597_3</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="23">
+          <Minute>48</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>41075</ObjectPlayerID>
+          <EventKey>464_1</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="24">
+          <Minute>50</Minute>
+          <SubjectPlayerID>475253790</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>472379468</ObjectPlayerID>
+          <EventKey>212_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>Os esforços de &lt;a href="/Club/Players/Player.aspx?playerId=475253790" title="Zekai Lirik" class="homeplayer"&gt;Zekai Lirik&lt;/a&gt; para conseguir ganhar um lance ao defesa lateral direito dos visitantes eram confrangedores. O que aconteceu ao 50º minuto não foi exceção e o empate parecia cada vez mais ser inalcançável.</EventText>
+        </Event>
+        <Event Index="25">
+          <Minute>65</Minute>
+          <SubjectPlayerID>479973112</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>65</ObjectPlayerID>
+          <EventKey>459_2</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="26">
+          <Minute>67</Minute>
+          <SubjectPlayerID>482315823</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>471461977</ObjectPlayerID>
+          <EventKey>181_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>Uma emocionante jogada pelo centro do campo no 67º minuto deu ao jogador &lt;a href="/Club/Players/Player.aspx?playerId=482315823" title="Albertino Brito" class="awayplayer"&gt;Albertino Brito&lt;/a&gt; da equipa &lt;span class="awayteam"&gt;Briosa&lt;/span&gt; a oportunidade para aumentar a liderança da sua equipa. Ele não desapontou os adeptos e marcou o 1 - 3 para os visitantes. &lt;a href="/Club/Players/Player.aspx?playerId=491042073" title="Ladislau Pedra" class="awayplayer"&gt;Ladislau Pedra&lt;/a&gt; puxou os cordelinhos na preparação.</EventText>
+        </Event>
+        <Event Index="27">
+          <Minute>74</Minute>
+          <SubjectPlayerID>476339190</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>491042073</ObjectPlayerID>
+          <EventKey>371_3</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>Procurando defender a sua vantagem, a equipa &lt;span class="awayteam"&gt;Briosa&lt;/span&gt;, o treinador pediu a &lt;a href="/Club/Players/Player.aspx?playerId=491042073" title="Ladislau Pedra" class="awayplayer"&gt;Ladislau Pedra&lt;/a&gt; para desempenhar outro papel no jogo. Aos 74 minutos, disse-lhe para trocar de posição com &lt;a href="/Club/Players/Player.aspx?playerId=476339190" title="Serafim Amaral" class="awayplayer"&gt;Serafim Amaral&lt;/a&gt;.</EventText>
+        </Event>
+        <Event Index="28">
+          <Minute>75</Minute>
+          <SubjectPlayerID>491042073</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>479973112</ObjectPlayerID>
+          <EventKey>352_3</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>Com 75 minutos decorridos, a equipa &lt;span class="awayteam"&gt;Briosa&lt;/span&gt; quis trazer algo de novo ao seu jogo. &lt;a href="/Club/Players/Player.aspx?playerId=491042073" title="Ladislau Pedra" class="awayplayer"&gt;Ladislau Pedra&lt;/a&gt;, ao sair do campo, cumprimentou rapidamente &lt;a href="/Club/Players/Player.aspx?playerId=479973112" title="Marcos Palma Rodrigues" class="awayplayer"&gt;Marcos Palma Rodrigues&lt;/a&gt; que tomou o seu lugar.</EventText>
+        </Event>
+        <Event Index="29">
+          <Minute>82</Minute>
+          <SubjectPlayerID>474509414</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>471461977</ObjectPlayerID>
+          <EventKey>181_2</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>Ao 82º minuto &lt;a href="/Club/Players/Player.aspx?playerId=474509414" title="Porf&amp;#237;rio Gomes" class="awayplayer"&gt;Porfírio Gomes&lt;/a&gt; aumenta a vantagem depois de um erro de marcação dos defesas da casa. 1 - 4 para a equipa &lt;span class="awayteam"&gt;Briosa&lt;/span&gt;.</EventText>
+        </Event>
+        <Event Index="30">
+          <Minute>89</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>75_2</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>O árbitro anunciou que se iriam jogar mais 2 minutos, dando aos adeptos uma esperança de um último ataque da sua equipa antes do apito final.</EventText>
+        </Event>
+        <Event Index="31">
+          <Minute>92</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>0</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>599_4</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>O jogo terminou com o resultado em 1 - 4.</EventText>
+        </Event>
+        <Event Index="32">
+          <Minute>92</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>601_3</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="33">
+          <Minute>92</Minute>
+          <SubjectPlayerID>0</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>51</ObjectPlayerID>
+          <EventKey>40_1</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>Os quarenta e cinco minutos foram dominados pela equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; com  51% de posse de bola.&lt;br /&gt;&lt;br /&gt;</EventText>
+        </Event>
+        <Event Index="34">
+          <Minute>92</Minute>
+          <SubjectPlayerID>497810856</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>41_1</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>A estrela da equipa &lt;span class="hometeam"&gt;Desportivo&lt;/span&gt; e grande fenómeno da bola, &lt;a href="/Club/Players/Player.aspx?playerId=497810856" title="Rasmus Kvarnst&amp;#229;l" class="homeplayer"&gt;Rasmus Kvarnstål&lt;/a&gt; é um exemplo para todos os seus colegas.</EventText>
+        </Event>
+        <Event Index="35">
+          <Minute>92</Minute>
+          <SubjectPlayerID>482315823</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>0</ObjectPlayerID>
+          <EventKey>41_2</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText>&lt;a href="/Club/Players/Player.aspx?playerId=482315823" title="Albertino Brito" class="awayplayer"&gt;Albertino Brito&lt;/a&gt; fez uma exibição excecional e decerto todos os canais vão repetir as jogadas do jogador da equipa &lt;span class="awayteam"&gt;Briosa&lt;/span&gt; várias vezes.</EventText>
+        </Event>
+        <Event Index="36">
+          <Minute>92</Minute>
+          <SubjectPlayerID>26</SubjectPlayerID>
+          <SubjectTeamID>1000002</SubjectTeamID>
+          <ObjectPlayerID>30</ObjectPlayerID>
+          <EventKey>550_3</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+        <Event Index="37">
+          <Minute>92</Minute>
+          <SubjectPlayerID>32</SubjectPlayerID>
+          <SubjectTeamID>83901</SubjectTeamID>
+          <ObjectPlayerID>42</ObjectPlayerID>
+          <EventKey>550_2</EventKey>
+          <MatchPart>2</MatchPart>
+          <EventText></EventText>
+        </Event>
+      </EventList>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>4</AwayGoals>
+      <LastShownEventIndex>37</LastShownEventIndex>
+    </Match>
+    <Match>
+      <SourceSystem>Hattrick</SourceSystem>
+      <MatchID>776493797</MatchID>
+      <MatchType>3</MatchType>
+      <MatchDate>2026-12-23 22:15:00</MatchDate>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+        <HomeTeamShortName>Example</HomeTeamShortName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1426089</AwayTeamID>
+        <AwayTeamName>Prelada United FC</AwayTeamName>
+        <AwayTeamShortName>Prelada</AwayTeamShortName>
+      </AwayTeam>
+      <EventList />
+      <HomeGoals>0</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+    <Match>
+      <SourceSystem>Hattrick</SourceSystem>
+      <MatchID>773231013</MatchID>
+      <MatchType>1</MatchType>
+      <MatchDate>2026-12-26 22:00:00</MatchDate>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+        <HomeTeamShortName>PASTILHADOS</HomeTeamShortName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+        <AwayTeamShortName>Example</AwayTeamShortName>
+      </AwayTeam>
+      <EventList />
+      <HomeGoals>0</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+  </MatchList>
+</HattrickData>

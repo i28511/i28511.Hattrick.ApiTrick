@@ -1,0 +1,1019 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>translations.xml</FileName>
+  <Version>1.2</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:33</FetchedDate>
+  <Language Id="11">Português</Language>
+  <Texts>
+    <SkillNames>
+      <Skill Type="Keeper">Guarda-Redes</Skill>
+      <Skill Type="Stamina">Resistência</Skill>
+      <Skill Type="Defender">Defesa</Skill>
+      <Skill Type="Playmaker">Criatividade</Skill>
+      <Skill Type="Winger">Ala</Skill>
+      <Skill Type="Scorer">Finalização</Skill>
+      <Skill Type="Kicker">Bolas Paradas</Skill>
+      <Skill Type="Passer">Passe</Skill>
+      <Skill Type="Experience">Experiência</Skill>
+      <Skill Type="LeaderShip">Liderança</Skill>
+      <Skill Type="Form">Forma</Skill>
+    </SkillNames>
+    <SkillLevels>
+      <Level Value="0">inexistente</Level>
+      <Level Value="1">desastroso</Level>
+      <Level Value="2">terrível</Level>
+      <Level Value="3">mau</Level>
+      <Level Value="4">fraco</Level>
+      <Level Value="5">inadequado</Level>
+      <Level Value="6">razoável</Level>
+      <Level Value="7">bom</Level>
+      <Level Value="8">excelente</Level>
+      <Level Value="9">formidável</Level>
+      <Level Value="10">fenomenal</Level>
+      <Level Value="11">brilhante</Level>
+      <Level Value="12">magnífico</Level>
+      <Level Value="13">genial</Level>
+      <Level Value="14">soberbo</Level>
+      <Level Value="15">titânico</Level>
+      <Level Value="16">colossal</Level>
+      <Level Value="17">mítico</Level>
+      <Level Value="18">mágico</Level>
+      <Level Value="19">utópico</Level>
+      <Level Value="20">lendário</Level>
+    </SkillLevels>
+    <SkillSubLevels>
+      <SubLevel Value="0">mt baixo</SubLevel>
+      <SubLevel Value="0,25">baixo</SubLevel>
+      <SubLevel Value="0,5">alto</SubLevel>
+      <SubLevel Value="0,75">mt alto</SubLevel>
+    </SkillSubLevels>
+    <PlayerSpecialties Label="Especialidade">
+      <Item Value="0">Sem especialidade</Item>
+      <Item Value="1">Técnica</Item>
+      <Item Value="2">Velocidade</Item>
+      <Item Value="3">Força</Item>
+      <Item Value="4">Imprevisível</Item>
+      <Item Value="5">Jogo aéreo</Item>
+      <Item Value="6">Resiliente</Item>
+      <Item Value="8">Jogador de apoio</Item>
+    </PlayerSpecialties>
+    <PlayerAgreeability Label="Personalidade">
+      <Level Value="0">pessoa antipática</Level>
+      <Level Value="1">pessoa controversa</Level>
+      <Level Value="2">pessoa agradável</Level>
+      <Level Value="3">pessoa simpática</Level>
+      <Level Value="4">pessoa popular</Level>
+      <Level Value="5">pessoa adorável</Level>
+    </PlayerAgreeability>
+    <PlayerAgressiveness Label="Agressividade">
+      <Level Value="0">tranquila</Level>
+      <Level Value="1">calma</Level>
+      <Level Value="2">equilibrada</Level>
+      <Level Value="3">temperamental</Level>
+      <Level Value="4">nervosa</Level>
+      <Level Value="5">instável</Level>
+    </PlayerAgressiveness>
+    <PlayerHonesty Label="Honestidade">
+      <Level Value="0">infame</Level>
+      <Level Value="1">desonesta</Level>
+      <Level Value="2">decente</Level>
+      <Level Value="3">honesta</Level>
+      <Level Value="4">íntegra</Level>
+      <Level Value="5">exemplar</Level>
+    </PlayerHonesty>
+    <TacticTypes Label="Tática">
+      <Item Value="0">Normal</Item>
+      <Item Value="1">Pressing</Item>
+      <Item Value="2">Contra-ataque</Item>
+      <Item Value="3">Ataque pelo meio</Item>
+      <Item Value="4">Ataque pelas alas</Item>
+      <Item Value="5">Desconhecido</Item>
+      <Item Value="6">Desconhecido</Item>
+      <Item Value="7">Espontaneidade</Item>
+      <Item Value="8">Remates de longe</Item>
+    </TacticTypes>
+    <MatchPositions Label="Posição">
+      <Item Type="Keeper">Guarda-Redes</Item>
+      <Item Type="WingBack">Defesa Lateral</Item>
+      <Item Type="CentralDefender">Defesa Central</Item>
+      <Item Type="InnerMidfield">Médio Centro</Item>
+      <Item Type="Winger">Ala</Item>
+      <Item Type="Forward">Avançado</Item>
+    </MatchPositions>
+    <RatingSectors Label="Detalhes das Classificações ">
+      <Item Type="Midfield">Meio Campo</Item>
+      <Item Type="RightDefense">Defesa (dir.)</Item>
+      <Item Type="CentralDefense">Defesa (cen.)</Item>
+      <Item Type="LeftDefense">Defesa (esq.)</Item>
+      <Item Type="RightAttack">Ataque (dir.)</Item>
+      <Item Type="CentralAttack">Ataque (cen.)</Item>
+      <Item Type="LeftAttack">Ataque (esq.)</Item>
+      <Item Type="Indirect set pieces">Livres indiretos</Item>
+      <Item Type="Defense">Defesa</Item>
+      <Item Type="Attack">Ataque</Item>
+    </RatingSectors>
+    <TeamAttitude Label="Atitude da equipa">
+      <Level Value="-1">Jogar com calma</Level>
+      <Level Value="0">Normal</Level>
+      <Level Value="1">Jogo da época</Level>
+    </TeamAttitude>
+    <TeamSpirit Label="Espírito de equipa">
+      <Level Value="0">De cortar à faca</Level>
+      <Level Value="1">Descontrolados</Level>
+      <Level Value="2">Furiosos</Level>
+      <Level Value="3">Irritados</Level>
+      <Level Value="4">Conformados</Level>
+      <Level Value="5">Calmos</Level>
+      <Level Value="6">Contentes</Level>
+      <Level Value="7">Bom</Level>
+      <Level Value="8">Em delírio</Level>
+      <Level Value="9">Nas nuvens</Level>
+      <Level Value="10">Paradisíaco</Level>
+    </TeamSpirit>
+    <Confidence Label="Confiança">
+      <Level Value="0">Inexistente</Level>
+      <Level Value="1">Desastrosa</Level>
+      <Level Value="2">Terrível</Level>
+      <Level Value="3">Má</Level>
+      <Level Value="4">Decente</Level>
+      <Level Value="5">Boa</Level>
+      <Level Value="6">Fantástica</Level>
+      <Level Value="7">Exagerada (mt baixa)</Level>
+      <Level Value="8">Exagerada</Level>
+      <Level Value="9">Exagerada (mt alta)</Level>
+    </Confidence>
+    <TrainingTypes Label="Tipo de treino">
+      <Item Value="0">Geral (Forma)</Item>
+      <Item Value="1">Resistência</Item>
+      <Item Value="2">Bolas Paradas</Item>
+      <Item Value="3">Defesa</Item>
+      <Item Value="4">Finalização</Item>
+      <Item Value="5">Ala</Item>
+      <Item Value="6">Finalização e Bolas Paradas</Item>
+      <Item Value="7">Passe</Item>
+      <Item Value="8">Criatividade</Item>
+      <Item Value="9">Guarda-redes</Item>
+      <Item Value="10">Passe (Defesas + todos os Médios)</Item>
+      <Item Value="11">Defesa (GR, Defesas + todos os Médios)</Item>
+      <Item Value="12">Ala (Alas + Avançados)</Item>
+      <Item Value="13">Individual</Item>
+    </TrainingTypes>
+    <Sponsors Label="Patrocinadores">
+      <Level Value="0">Desesperados</Level>
+      <Level Value="1">Furiosos</Level>
+      <Level Value="2">Irritados</Level>
+      <Level Value="3">Calmos</Level>
+      <Level Value="4">Satisfeitos</Level>
+      <Level Value="5">Contentes</Level>
+      <Level Value="6">Em delírio</Level>
+      <Level Value="7">Eufóricos</Level>
+      <Level Value="8">Nas nuvens</Level>
+      <Level Value="9">A enviarem-te cartas de amor</Level>
+    </Sponsors>
+    <FanMood Label="Moral dos adeptos">
+      <Level Value="0">Desesperados</Level>
+      <Level Value="1">Furiosos</Level>
+      <Level Value="2">Coléricos</Level>
+      <Level Value="3">Irritados</Level>
+      <Level Value="4">Desiludidos</Level>
+      <Level Value="5">Calmos</Level>
+      <Level Value="6">Satisfeitos</Level>
+      <Level Value="7">Contentes</Level>
+      <Level Value="8">Em delírio</Level>
+      <Level Value="9">Eufóricos</Level>
+      <Level Value="10">Nas nuvens</Level>
+      <Level Value="11">A enviarem-lhe cartas de amor</Level>
+    </FanMood>
+    <FanMatchExpectations Label="Expectativas dos adeptos para o jogo">
+      <Level Value="0">Vamos ser massacrados</Level>
+      <Level Value="1">Não temos hipóteses</Level>
+      <Level Value="2">Vamos perder</Level>
+      <Level Value="3">Eles são favoritos</Level>
+      <Level Value="4">Eles têm vantagem</Level>
+      <Level Value="5">Vai ser equilibrado</Level>
+      <Level Value="6">Temos vantagem</Level>
+      <Level Value="7">Somos favoritos</Level>
+      <Level Value="8">Vamos ganhar</Level>
+      <Level Value="9">Vai ser um passeio</Level>
+      <Level Value="10">Vamos humilhá-los</Level>
+    </FanMatchExpectations>
+    <FanSeasonExpectations Label="Expectativas dos adeptos para a época">
+      <Level Value="0">Somos maus demais para estar nesta divisão</Level>
+      <Level Value="1">Todos os dias nesta divisão são um bónus</Level>
+      <Level Value="2">Iremos lutar para não descer</Level>
+      <Level Value="3">Ficaremos a meio da tabela</Level>
+      <Level Value="4">Devemos ficar nos primeiros 4</Level>
+      <Level Value="5">Vamos tentar disputar o título!</Level>
+      <Level Value="6">Temos de vencer esta época</Level>
+      <Level Value="7">Somos bons demais para estar nesta divisão!</Level>
+    </FanSeasonExpectations>
+    <LeagueNames>
+      <League>
+        <LeagueId>1</LeagueId>
+        <LocalLeagueName>Sverige</LocalLeagueName>
+        <LanguageLeagueName>Suécia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>2</LeagueId>
+        <LocalLeagueName>England</LocalLeagueName>
+        <LanguageLeagueName>Inglaterra</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>3</LeagueId>
+        <LocalLeagueName>Deutschland</LocalLeagueName>
+        <LanguageLeagueName>Alemanha</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>4</LeagueId>
+        <LocalLeagueName>Italia</LocalLeagueName>
+        <LanguageLeagueName>Itália</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>5</LeagueId>
+        <LocalLeagueName>France</LocalLeagueName>
+        <LanguageLeagueName>França</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>6</LeagueId>
+        <LocalLeagueName>México</LocalLeagueName>
+        <LanguageLeagueName>México</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>7</LeagueId>
+        <LocalLeagueName>Argentina</LocalLeagueName>
+        <LanguageLeagueName>Argentina</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>8</LeagueId>
+        <LocalLeagueName>USA</LocalLeagueName>
+        <LanguageLeagueName>EUA</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>9</LeagueId>
+        <LocalLeagueName>Norge</LocalLeagueName>
+        <LanguageLeagueName>Noruega</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>11</LeagueId>
+        <LocalLeagueName>Danmark</LocalLeagueName>
+        <LanguageLeagueName>Dinamarca</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>12</LeagueId>
+        <LocalLeagueName>Suomi</LocalLeagueName>
+        <LanguageLeagueName>Finlândia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>14</LeagueId>
+        <LocalLeagueName>Nederland</LocalLeagueName>
+        <LanguageLeagueName>Holanda</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>15</LeagueId>
+        <LocalLeagueName>Oceania</LocalLeagueName>
+        <LanguageLeagueName>Oceania</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>16</LeagueId>
+        <LocalLeagueName>Brasil</LocalLeagueName>
+        <LanguageLeagueName>Brasil</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>17</LeagueId>
+        <LocalLeagueName>Canada</LocalLeagueName>
+        <LanguageLeagueName>Canadá</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>18</LeagueId>
+        <LocalLeagueName>Chile</LocalLeagueName>
+        <LanguageLeagueName>Chile</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>19</LeagueId>
+        <LocalLeagueName>Colombia</LocalLeagueName>
+        <LanguageLeagueName>Colômbia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>20</LeagueId>
+        <LocalLeagueName>India</LocalLeagueName>
+        <LanguageLeagueName>Índia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>21</LeagueId>
+        <LocalLeagueName>Ireland</LocalLeagueName>
+        <LanguageLeagueName>Irlanda</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>22</LeagueId>
+        <LocalLeagueName>Nippon</LocalLeagueName>
+        <LanguageLeagueName>Japão</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>23</LeagueId>
+        <LocalLeagueName>Perú</LocalLeagueName>
+        <LanguageLeagueName>Peru</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>24</LeagueId>
+        <LocalLeagueName>Polska</LocalLeagueName>
+        <LanguageLeagueName>Polónia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>25</LeagueId>
+        <LocalLeagueName>Portugal</LocalLeagueName>
+        <LanguageLeagueName>Portugal</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>26</LeagueId>
+        <LocalLeagueName>Scotland</LocalLeagueName>
+        <LanguageLeagueName>Escócia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>27</LeagueId>
+        <LocalLeagueName>South Africa</LocalLeagueName>
+        <LanguageLeagueName>África do Sul</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>28</LeagueId>
+        <LocalLeagueName>Uruguay</LocalLeagueName>
+        <LanguageLeagueName>Uruguai</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>29</LeagueId>
+        <LocalLeagueName>Venezuela</LocalLeagueName>
+        <LanguageLeagueName>Venezuela</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>30</LeagueId>
+        <LocalLeagueName>Hanguk</LocalLeagueName>
+        <LanguageLeagueName>Coreia do Sul</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>31</LeagueId>
+        <LocalLeagueName>Prathet Thai</LocalLeagueName>
+        <LanguageLeagueName>Tailândia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>32</LeagueId>
+        <LocalLeagueName>Türkiye</LocalLeagueName>
+        <LanguageLeagueName>Turquia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>33</LeagueId>
+        <LocalLeagueName>Misr</LocalLeagueName>
+        <LanguageLeagueName>Egipto</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>34</LeagueId>
+        <LocalLeagueName>China</LocalLeagueName>
+        <LanguageLeagueName>República Popular da China</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>35</LeagueId>
+        <LocalLeagueName>Rossiya</LocalLeagueName>
+        <LanguageLeagueName>Rússia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>36</LeagueId>
+        <LocalLeagueName>España</LocalLeagueName>
+        <LanguageLeagueName>Espanha</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>37</LeagueId>
+        <LocalLeagueName>România</LocalLeagueName>
+        <LanguageLeagueName>Roménia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>38</LeagueId>
+        <LocalLeagueName>Ísland</LocalLeagueName>
+        <LanguageLeagueName>Islândia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>39</LeagueId>
+        <LocalLeagueName>Österreich</LocalLeagueName>
+        <LanguageLeagueName>Áustria</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>44</LeagueId>
+        <LocalLeagueName>Belgium</LocalLeagueName>
+        <LanguageLeagueName>Bélgica</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>45</LeagueId>
+        <LocalLeagueName>Malaysia</LocalLeagueName>
+        <LanguageLeagueName>Malásia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>46</LeagueId>
+        <LocalLeagueName>Schweiz</LocalLeagueName>
+        <LanguageLeagueName>Suiça</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>47</LeagueId>
+        <LocalLeagueName>Singapore</LocalLeagueName>
+        <LanguageLeagueName>Singapura</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>50</LeagueId>
+        <LocalLeagueName>Hellas</LocalLeagueName>
+        <LanguageLeagueName>Grécia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>51</LeagueId>
+        <LocalLeagueName>Magyarország</LocalLeagueName>
+        <LanguageLeagueName>Hungria</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>52</LeagueId>
+        <LocalLeagueName>Česko</LocalLeagueName>
+        <LanguageLeagueName>Chéquia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>53</LeagueId>
+        <LocalLeagueName>Latvija</LocalLeagueName>
+        <LanguageLeagueName>Letónia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>54</LeagueId>
+        <LocalLeagueName>Indonesia</LocalLeagueName>
+        <LanguageLeagueName>Indonésia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>55</LeagueId>
+        <LocalLeagueName>Pilipinas</LocalLeagueName>
+        <LanguageLeagueName>Filipinas</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>56</LeagueId>
+        <LocalLeagueName>Eesti</LocalLeagueName>
+        <LanguageLeagueName>Estónia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>57</LeagueId>
+        <LocalLeagueName>Srbija</LocalLeagueName>
+        <LanguageLeagueName>Sérvia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>58</LeagueId>
+        <LocalLeagueName>Hrvatska</LocalLeagueName>
+        <LanguageLeagueName>Croácia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>59</LeagueId>
+        <LocalLeagueName>Hong Kong, China</LocalLeagueName>
+        <LanguageLeagueName>Hong Kong, China</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>60</LeagueId>
+        <LocalLeagueName>Chinese Taipei</LocalLeagueName>
+        <LanguageLeagueName>República da China</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>61</LeagueId>
+        <LocalLeagueName>Cymru</LocalLeagueName>
+        <LanguageLeagueName>País de Gales</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>62</LeagueId>
+        <LocalLeagueName>Bulgaria</LocalLeagueName>
+        <LanguageLeagueName>Bulgária</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>63</LeagueId>
+        <LocalLeagueName>Israel</LocalLeagueName>
+        <LanguageLeagueName>Israel</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>64</LeagueId>
+        <LocalLeagueName>Slovenija</LocalLeagueName>
+        <LanguageLeagueName>Eslovénia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>66</LeagueId>
+        <LocalLeagueName>Lietuva</LocalLeagueName>
+        <LanguageLeagueName>Lituânia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>67</LeagueId>
+        <LocalLeagueName>Slovensko</LocalLeagueName>
+        <LanguageLeagueName>Eslováquia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>68</LeagueId>
+        <LocalLeagueName>Ukraina</LocalLeagueName>
+        <LanguageLeagueName>Ucrânia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>69</LeagueId>
+        <LocalLeagueName>Bosna i Hercegovina</LocalLeagueName>
+        <LanguageLeagueName>Bósnia e Herzegovina</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>70</LeagueId>
+        <LocalLeagueName>Việt Nam</LocalLeagueName>
+        <LanguageLeagueName>Vietname</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>71</LeagueId>
+        <LocalLeagueName>Pakistan</LocalLeagueName>
+        <LanguageLeagueName>Paquistão</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>72</LeagueId>
+        <LocalLeagueName>Paraguay</LocalLeagueName>
+        <LanguageLeagueName>Paraguai</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>73</LeagueId>
+        <LocalLeagueName>Ecuador</LocalLeagueName>
+        <LanguageLeagueName>Equador</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>74</LeagueId>
+        <LocalLeagueName>Bolivia</LocalLeagueName>
+        <LanguageLeagueName>Bolívia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>75</LeagueId>
+        <LocalLeagueName>Nigeria</LocalLeagueName>
+        <LanguageLeagueName>Nigéria</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>76</LeagueId>
+        <LocalLeagueName>Føroyar</LocalLeagueName>
+        <LanguageLeagueName>Ilhas Faroé</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>77</LeagueId>
+        <LocalLeagueName>Al Maghrib</LocalLeagueName>
+        <LanguageLeagueName>Marrocos</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>79</LeagueId>
+        <LocalLeagueName>Saudi Arabia</LocalLeagueName>
+        <LanguageLeagueName>Arábia Saudita</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>80</LeagueId>
+        <LocalLeagueName>Tounes</LocalLeagueName>
+        <LanguageLeagueName>Tunísia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>81</LeagueId>
+        <LocalLeagueName>Costa Rica</LocalLeagueName>
+        <LanguageLeagueName>Costa Rica</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>83</LeagueId>
+        <LocalLeagueName>United Arab Emirates</LocalLeagueName>
+        <LanguageLeagueName>Emirados Árabes Unidos</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>84</LeagueId>
+        <LocalLeagueName>Lëtzebuerg</LocalLeagueName>
+        <LanguageLeagueName>Luxemburgo</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>85</LeagueId>
+        <LocalLeagueName>Iran</LocalLeagueName>
+        <LanguageLeagueName>Irão</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>88</LeagueId>
+        <LocalLeagueName>República Dominicana</LocalLeagueName>
+        <LanguageLeagueName>República Dominicana</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>89</LeagueId>
+        <LocalLeagueName>Cyprus</LocalLeagueName>
+        <LanguageLeagueName>Chipre</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>91</LeagueId>
+        <LocalLeagueName>Belarus</LocalLeagueName>
+        <LanguageLeagueName>Bielorrússia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>93</LeagueId>
+        <LocalLeagueName>Northern Ireland</LocalLeagueName>
+        <LanguageLeagueName>Irlanda do Norte</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>94</LeagueId>
+        <LocalLeagueName>Jamaica</LocalLeagueName>
+        <LanguageLeagueName>Jamaica</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>95</LeagueId>
+        <LocalLeagueName>Kenya</LocalLeagueName>
+        <LanguageLeagueName>Quénia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>96</LeagueId>
+        <LocalLeagueName>Panamá</LocalLeagueName>
+        <LanguageLeagueName>Panamá</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>97</LeagueId>
+        <LocalLeagueName>Severna Makedonija</LocalLeagueName>
+        <LanguageLeagueName>Macedónia do Norte</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>98</LeagueId>
+        <LocalLeagueName>Shqipëria</LocalLeagueName>
+        <LanguageLeagueName>Albânia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>99</LeagueId>
+        <LocalLeagueName>Honduras</LocalLeagueName>
+        <LanguageLeagueName>Honduras</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>100</LeagueId>
+        <LocalLeagueName>El Salvador</LocalLeagueName>
+        <LanguageLeagueName>El Salvador</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>101</LeagueId>
+        <LocalLeagueName>Malta</LocalLeagueName>
+        <LanguageLeagueName>Malta</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>102</LeagueId>
+        <LocalLeagueName>Kyrgyz Republic</LocalLeagueName>
+        <LanguageLeagueName>Quirguistão</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>103</LeagueId>
+        <LocalLeagueName>Moldova</LocalLeagueName>
+        <LanguageLeagueName>Moldávia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>104</LeagueId>
+        <LocalLeagueName>Sakartvelo</LocalLeagueName>
+        <LanguageLeagueName>Geórgia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>105</LeagueId>
+        <LocalLeagueName>Andorra</LocalLeagueName>
+        <LanguageLeagueName>Andorra</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>106</LeagueId>
+        <LocalLeagueName>Al Urdun</LocalLeagueName>
+        <LanguageLeagueName>Jordânia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>107</LeagueId>
+        <LocalLeagueName>Guatemala</LocalLeagueName>
+        <LanguageLeagueName>Guatemala</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>110</LeagueId>
+        <LocalLeagueName>Trinidad &amp; Tobago</LocalLeagueName>
+        <LanguageLeagueName>Trinidade e Tobago</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>111</LeagueId>
+        <LocalLeagueName>Nicaragua</LocalLeagueName>
+        <LanguageLeagueName>Nicarágua</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>112</LeagueId>
+        <LocalLeagueName>Kazakhstan</LocalLeagueName>
+        <LanguageLeagueName>Cazaquistão</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>113</LeagueId>
+        <LocalLeagueName>Suriname</LocalLeagueName>
+        <LanguageLeagueName>Suriname</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>117</LeagueId>
+        <LocalLeagueName>Liechtenstein</LocalLeagueName>
+        <LanguageLeagueName>Liechtenstein</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>118</LeagueId>
+        <LocalLeagueName>Algérie</LocalLeagueName>
+        <LanguageLeagueName>Argélia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>119</LeagueId>
+        <LocalLeagueName>Mongol Uls</LocalLeagueName>
+        <LanguageLeagueName>Mongólia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>120</LeagueId>
+        <LocalLeagueName>Lubnan</LocalLeagueName>
+        <LanguageLeagueName>Líbano</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>121</LeagueId>
+        <LocalLeagueName>Sénégal</LocalLeagueName>
+        <LanguageLeagueName>Senegal</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>122</LeagueId>
+        <LocalLeagueName>Hayastan</LocalLeagueName>
+        <LanguageLeagueName>Arménia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>123</LeagueId>
+        <LocalLeagueName>Bahrain</LocalLeagueName>
+        <LanguageLeagueName>Bahrain</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>124</LeagueId>
+        <LocalLeagueName>Barbados</LocalLeagueName>
+        <LanguageLeagueName>Barbados</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>125</LeagueId>
+        <LocalLeagueName>Cabo Verde</LocalLeagueName>
+        <LanguageLeagueName>Cabo Verde</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>126</LeagueId>
+        <LocalLeagueName>Côte d’Ivoire</LocalLeagueName>
+        <LanguageLeagueName>Costa do Marfim</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>127</LeagueId>
+        <LocalLeagueName>Al Kuwayt</LocalLeagueName>
+        <LanguageLeagueName>Koweit</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>128</LeagueId>
+        <LocalLeagueName>Al Iraq</LocalLeagueName>
+        <LanguageLeagueName>Iraque</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>129</LeagueId>
+        <LocalLeagueName>Azərbaycan</LocalLeagueName>
+        <LanguageLeagueName>Azerbaijão</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>130</LeagueId>
+        <LocalLeagueName>Angola</LocalLeagueName>
+        <LanguageLeagueName>Angola</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>131</LeagueId>
+        <LocalLeagueName>Crna Gora</LocalLeagueName>
+        <LanguageLeagueName>Montenegro</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>132</LeagueId>
+        <LocalLeagueName>Bangladesh</LocalLeagueName>
+        <LanguageLeagueName>Bangladesh</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>133</LeagueId>
+        <LocalLeagueName>Al Yaman</LocalLeagueName>
+        <LanguageLeagueName>Iemen</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>134</LeagueId>
+        <LocalLeagueName>Oman</LocalLeagueName>
+        <LanguageLeagueName>Oman</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>135</LeagueId>
+        <LocalLeagueName>Moçambique</LocalLeagueName>
+        <LanguageLeagueName>Moçambique</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>136</LeagueId>
+        <LocalLeagueName>Brunei</LocalLeagueName>
+        <LanguageLeagueName>Brunei</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>137</LeagueId>
+        <LocalLeagueName>Ghana</LocalLeagueName>
+        <LanguageLeagueName>Gana</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>138</LeagueId>
+        <LocalLeagueName>Kampuchea</LocalLeagueName>
+        <LanguageLeagueName>Cambodja</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>139</LeagueId>
+        <LocalLeagueName>Bénin</LocalLeagueName>
+        <LanguageLeagueName>Benim</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>140</LeagueId>
+        <LocalLeagueName>Suriyah</LocalLeagueName>
+        <LanguageLeagueName>Síria</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>141</LeagueId>
+        <LocalLeagueName>Dawlat Qatar</LocalLeagueName>
+        <LanguageLeagueName>Qatar</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>142</LeagueId>
+        <LocalLeagueName>Tanzania</LocalLeagueName>
+        <LanguageLeagueName>Tanzânia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>143</LeagueId>
+        <LocalLeagueName>Uganda</LocalLeagueName>
+        <LanguageLeagueName>Uganda</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>144</LeagueId>
+        <LocalLeagueName>Dhivehi Raajje</LocalLeagueName>
+        <LanguageLeagueName>Maldivas</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>145</LeagueId>
+        <LocalLeagueName>O’zbekiston</LocalLeagueName>
+        <LanguageLeagueName>Uzbequistão </LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>146</LeagueId>
+        <LocalLeagueName>Cameroon</LocalLeagueName>
+        <LanguageLeagueName>Camarões</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>147</LeagueId>
+        <LocalLeagueName>Cuba</LocalLeagueName>
+        <LanguageLeagueName>Cuba</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>148</LeagueId>
+        <LocalLeagueName>Palestine</LocalLeagueName>
+        <LanguageLeagueName>Palestina</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>149</LeagueId>
+        <LocalLeagueName>São Tomé e Príncipe</LocalLeagueName>
+        <LanguageLeagueName>São Tomé e Príncipe</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>151</LeagueId>
+        <LocalLeagueName>Comoros</LocalLeagueName>
+        <LanguageLeagueName>Comores</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>152</LeagueId>
+        <LocalLeagueName>Sri Lanka</LocalLeagueName>
+        <LanguageLeagueName>Sri Lanka</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>153</LeagueId>
+        <LocalLeagueName>Curaçao</LocalLeagueName>
+        <LanguageLeagueName>Curaçao</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>154</LeagueId>
+        <LocalLeagueName>Guam</LocalLeagueName>
+        <LanguageLeagueName>Guam</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>155</LeagueId>
+        <LocalLeagueName>RD Congo</LocalLeagueName>
+        <LanguageLeagueName>República Democrática do Congo</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>156</LeagueId>
+        <LocalLeagueName>Ītyōṗṗyā</LocalLeagueName>
+        <LanguageLeagueName>Etiópia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>157</LeagueId>
+        <LocalLeagueName>Saint Vincent and the Grenadines</LocalLeagueName>
+        <LanguageLeagueName>São Vicente e Granadinas</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>158</LeagueId>
+        <LocalLeagueName>Belize</LocalLeagueName>
+        <LanguageLeagueName>Belize</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>159</LeagueId>
+        <LocalLeagueName>Madagasikara</LocalLeagueName>
+        <LanguageLeagueName>Madagáscar</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>160</LeagueId>
+        <LocalLeagueName>Botswana</LocalLeagueName>
+        <LanguageLeagueName>Botsuana</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>161</LeagueId>
+        <LocalLeagueName>Myanmar</LocalLeagueName>
+        <LanguageLeagueName>Myanmar</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>162</LeagueId>
+        <LocalLeagueName>Zambia</LocalLeagueName>
+        <LanguageLeagueName>Zâmbia</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>163</LeagueId>
+        <LocalLeagueName>San Marino</LocalLeagueName>
+        <LanguageLeagueName>San Marino</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>164</LeagueId>
+        <LocalLeagueName>Haiti</LocalLeagueName>
+        <LanguageLeagueName>Haiti</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>165</LeagueId>
+        <LocalLeagueName>Puerto Rico</LocalLeagueName>
+        <LanguageLeagueName>Porto Rico</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>166</LeagueId>
+        <LocalLeagueName>Grenada</LocalLeagueName>
+        <LanguageLeagueName>Granada</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>167</LeagueId>
+        <LocalLeagueName>Burkina Faso</LocalLeagueName>
+        <LanguageLeagueName>Burquina Faso</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>168</LeagueId>
+        <LocalLeagueName>Nepal</LocalLeagueName>
+        <LanguageLeagueName>Nepal</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>169</LeagueId>
+        <LocalLeagueName>Guyana</LocalLeagueName>
+        <LanguageLeagueName>Guiana</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>170</LeagueId>
+        <LocalLeagueName>Tahiti</LocalLeagueName>
+        <LanguageLeagueName>Taiti</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>171</LeagueId>
+        <LocalLeagueName>Guinée</LocalLeagueName>
+        <LanguageLeagueName>Guiné</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>172</LeagueId>
+        <LocalLeagueName>Bahamas</LocalLeagueName>
+        <LanguageLeagueName>Bahamas</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>173</LeagueId>
+        <LocalLeagueName>Rwanda</LocalLeagueName>
+        <LanguageLeagueName>Ruanda</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>174</LeagueId>
+        <LocalLeagueName>Saint Kitts and Nevis</LocalLeagueName>
+        <LanguageLeagueName>Saint Kitts e Nevis</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>175</LeagueId>
+        <LocalLeagueName>Guinea Ecuatorial</LocalLeagueName>
+        <LanguageLeagueName>Guiné Equatorial</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>176</LeagueId>
+        <LocalLeagueName>Gibraltar</LocalLeagueName>
+        <LanguageLeagueName>Gibraltar</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>177</LeagueId>
+        <LocalLeagueName>Bhutan</LocalLeagueName>
+        <LanguageLeagueName>Butão</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>1000</LeagueId>
+        <LocalLeagueName>Hattrick International</LocalLeagueName>
+        <LanguageLeagueName>Hattrick International</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>1001</LeagueId>
+        <LocalLeagueName>Apache League</LocalLeagueName>
+        <LanguageLeagueName>Liga Apache (Edição Limitada)</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>1002</LeagueId>
+        <LocalLeagueName>Hattrick Anniversary League</LocalLeagueName>
+        <LanguageLeagueName>Liga de Aniversário Hattrick</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>1003</LeagueId>
+        <LocalLeagueName>Homegrown League</LocalLeagueName>
+        <LanguageLeagueName>Liga Homegrown</LanguageLeagueName>
+      </League>
+      <League>
+        <LeagueId>3000</LeagueId>
+        <LocalLeagueName>Hattrick Femme International</LocalLeagueName>
+        <LanguageLeagueName>Hattrick Femme International</LanguageLeagueName>
+      </League>
+    </LeagueNames>
+  </Texts>
+</HattrickData>

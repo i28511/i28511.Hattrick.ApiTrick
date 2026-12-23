@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>search.xml</FileName>
+  <Version>1.2</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:35</FetchedDate>
+  <SearchParams>
+    <SearchType>4</SearchType>
+    <SearchString>Porto</SearchString>
+    <SearchString2></SearchString2>
+    <SearchID>0</SearchID>
+    <SearchLeagueID>25</SearchLeagueID>
+  </SearchParams>
+  <PageIndex>0</PageIndex>
+  <Pages>51</Pages>
+  <SearchResults>
+    <Result>
+      <ResultID>2231831</ResultID>
+      <ResultName>Porto</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1866824</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1870298</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1871936</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1873400</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1873599</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1879665</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1879670</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1879776</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1881261</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1881434</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1881879</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1882813</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1883569</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1883825</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>1887122</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2198182</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2198228</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2198393</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2290698</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2290919</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2291063</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2291115</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2291186</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+    <Result>
+      <ResultID>2291328</ResultID>
+      <ResultName>Porto - Ave e Tâmega C.P</ResultName>
+    </Result>
+  </SearchResults>
+</HattrickData>

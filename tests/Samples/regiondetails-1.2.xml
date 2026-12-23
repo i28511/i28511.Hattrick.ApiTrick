@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>regionDetails.xml</FileName>
+  <Version>1.2</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:30</FetchedDate>
+  <League>
+    <LeagueID>25</LeagueID>
+    <LeagueName>Portugal</LeagueName>
+    <Region>
+      <RegionID>666</RegionID>
+      <RegionName>Açores</RegionName>
+      <WeatherID>3</WeatherID>
+      <TomorrowWeatherID>0</TomorrowWeatherID>
+      <NumberOfUsers>489</NumberOfUsers>
+      <NumberOfOnline>4</NumberOfOnline>
+    </Region>
+  </League>
+</HattrickData>

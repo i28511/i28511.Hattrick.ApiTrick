@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>bookmarks.xml</FileName>
+  <Version>1.0</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:15</FetchedDate>
+  <BookmarkList>
+    <Bookmark>
+      <BookmarkID>172149136</BookmarkID>
+      <BookmarkTypeID>5</BookmarkTypeID>
+      <Text>VI.1017</Text>
+      <Text2 />
+      <ObjectID>11039</ObjectID>
+      <ObjectID2 />
+      <ObjectID3 />
+      <Comment></Comment>
+    </Bookmark>
+    <Bookmark>
+      <BookmarkID>c1609164</BookmarkID>
+      <BookmarkTypeID>4</BookmarkTypeID>
+      <Text>-Fleming-</Text>
+      <Text2 />
+      <ObjectID>10382507</ObjectID>
+      <ObjectID2 />
+      <ObjectID3 />
+      <Comment></Comment>
+    </Bookmark>
+    <Bookmark>
+      <BookmarkID>c1610674</BookmarkID>
+      <BookmarkTypeID>10</BookmarkTypeID>
+      <Text>Ideias para candidatura CHPP</Text>
+      <Text2>example_user</Text2>
+      <ObjectID>17361593</ObjectID>
+      <ObjectID2>1</ObjectID2>
+      <ObjectID3>1000001</ObjectID3>
+      <Comment></Comment>
+    </Bookmark>
+  </BookmarkList>
+</HattrickData>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>AllianceDetails.xml</FileName>
+  <Version>1.5</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:36</FetchedDate>
+  <UserSupporterTier>none</UserSupporterTier>
+  <ActionType>view</ActionType>
+  <Alliance>
+    <AllianceID>120091</AllianceID>
+    <AllianceName>Federação Máfia de Portugal</AllianceName>
+    <Abbreviation>FMP</Abbreviation>
+    <Description>Fundada em 7 de Julho de 2024.
+
+São todos bem vindos em entrar gratuitamente os membros que joguem ou gostem do Máfia.
+Quem vencerá, a Aldeia ou os Lobos ?
+
+O objetivo desta Federação Máfia de Portugal é contribuir com mais membros para os jogos do máfia no tópico do fórum non-HT Portugal.
+
+Vamos fazer do Máfia forte e com união, para singrarmos nas batalhas das Federações.</Description>
+    <LogoURL>http://res.hattrick.org/federationlogo/2/13/121/120091/120091.png</LogoURL>
+    <TopRole>Lobo</TopRole>
+    <TopUserID>0</TopUserID>
+    <TopLoginname />
+    <CreationDate>2024-07-07 16:59:59</CreationDate>
+    <HomePageURL></HomePageURL>
+    <NumberOfMembers>14</NumberOfMembers>
+    <AwaitingRequests>4</AwaitingRequests>
+    <Languages>
+      <Language>
+        <LanguageID>11</LanguageID>
+        <LanguageName>Português</LanguageName>
+      </Language>
+    </Languages>
+  </Alliance>
+</HattrickData>

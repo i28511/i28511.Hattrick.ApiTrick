@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>training.xml</FileName>
+  <Version>2.3</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:20</FetchedDate>
+  <UserSupporterTier>none</UserSupporterTier>
+  <Team>
+    <TeamID>1000002</TeamID>
+    <TeamName>Example FC</TeamName>
+    <TrainingLevel>100</TrainingLevel>
+    <NewTrainingLevel Available="False" />
+    <TrainingType>4</TrainingType>
+    <StaminaTrainingPart>10</StaminaTrainingPart>
+    <LastTrainingTrainingType>4</LastTrainingTrainingType>
+    <LastTrainingTrainingLevel>100</LastTrainingTrainingLevel>
+    <LastTrainingStaminaTrainingPart>10</LastTrainingStaminaTrainingPart>
+    <Trainer>
+      <TrainerID>454711769</TrainerID>
+      <TrainerName>Dinis Martins</TrainerName>
+      <ArrivalDate>2020-08-31 02:39:00</ArrivalDate>
+    </Trainer>
+    <SpecialTraining />
+    <Morale Available="True">2</Morale>
+    <SelfConfidence Available="True">3</SelfConfidence>
+    <Experience442>3</Experience442>
+    <Experience433>3</Experience433>
+    <Experience451>3</Experience451>
+    <Experience352>3</Experience352>
+    <Experience532>3</Experience532>
+    <Experience343>3</Experience343>
+    <Experience541>3</Experience541>
+    <Experience523>8</Experience523>
+    <Experience550>3</Experience550>
+    <Experience253>10</Experience253>
+  </Team>
+</HattrickData>

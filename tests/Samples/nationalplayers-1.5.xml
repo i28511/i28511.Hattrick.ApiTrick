@@ -1,0 +1,760 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>nationalplayers.xml</FileName>
+  <Version>1.5</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:23</FetchedDate>
+  <UserSupporterTier>none</UserSupporterTier>
+  <TeamID>3038</TeamID>
+  <TeamName>Schweiz</TeamName>
+  <ActionType>view</ActionType>
+  <Players>
+    <Player>
+      <PlayerID>473350970</PlayerID>
+      <PlayerName>Alfred Jumel</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>4</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body11.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f1a.png</Image>
+        </Layer>
+        <Layer x="27" y="24">
+          <Image>/Img/Avatar/eyes/e6a.png</Image>
+        </Layer>
+        <Layer x="29" y="65">
+          <Image>/Img/Avatar/mouths/m24a.png</Image>
+        </Layer>
+        <Layer x="22" y="25">
+          <Image>/Img/Avatar/noses/n1.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f1h12c.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>471151198</PlayerID>
+      <PlayerName>Benno Kist</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>5</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body8.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f5a.png</Image>
+        </Layer>
+        <Layer x="23" y="14">
+          <Image>/Img/Avatar/eyes/e13c.png</Image>
+        </Layer>
+        <Layer x="29" y="44">
+          <Image>/Img/Avatar/mouths/m2c.png</Image>
+        </Layer>
+        <Layer x="18" y="40">
+          <Image>/Img/Avatar/goatees/g4.png</Image>
+        </Layer>
+        <Layer x="17" y="17">
+          <Image>/Img/Avatar/noses/n39.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f5h3d.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>464886629</PlayerID>
+      <PlayerName>Ciro Verdone</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>5</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body8.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f7e.png</Image>
+        </Layer>
+        <Layer x="25" y="2">
+          <Image>/Img/Avatar/eyes/e28c.png</Image>
+        </Layer>
+        <Layer x="32" y="41">
+          <Image>/Img/Avatar/mouths/m33c.png</Image>
+        </Layer>
+        <Layer x="19" y="8">
+          <Image>/Img/Avatar/noses/n15.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f7h13i.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>471103977</PlayerID>
+      <PlayerName>Dölf Brau</PlayerName>
+      <Cards>3</Cards>
+      <Specialty>3</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body12.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f3a.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/beards/f3b3b.png</Image>
+        </Layer>
+        <Layer x="23" y="16">
+          <Image>/Img/Avatar/eyes/e24b.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/mouths/f3bem21b.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/noses/f3ben28.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f3h10b.png</Image>
+        </Layer>
+        <Layer x="5" y="5">
+          <Image>/Img/Avatar/misc/red.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>465195491</PlayerID>
+      <PlayerName>Flavio Steinbrunner</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>4</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body5.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f4a.png</Image>
+        </Layer>
+        <Layer x="25" y="17">
+          <Image>/Img/Avatar/eyes/e36c.png</Image>
+        </Layer>
+        <Layer x="29" y="57">
+          <Image>/Img/Avatar/mouths/m2c.png</Image>
+        </Layer>
+        <Layer x="18" y="57">
+          <Image>/Img/Avatar/goatees/g1.png</Image>
+        </Layer>
+        <Layer x="18" y="31">
+          <Image>/Img/Avatar/noses/n12.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f4h11b.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>477097769</PlayerID>
+      <PlayerName>Hans-Martin Pelletier</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>5</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body12.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f6b.png</Image>
+        </Layer>
+        <Layer x="23" y="18">
+          <Image>/Img/Avatar/eyes/e12c.png</Image>
+        </Layer>
+        <Layer x="29" y="58">
+          <Image>/Img/Avatar/mouths/m21c.png</Image>
+        </Layer>
+        <Layer x="19" y="26">
+          <Image>/Img/Avatar/noses/n10.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f6h12d.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>466173774</PlayerID>
+      <PlayerName>Ivo Walzer</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>4</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body7.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f3b.png</Image>
+        </Layer>
+        <Layer x="23" y="16">
+          <Image>/Img/Avatar/eyes/e24b.png</Image>
+        </Layer>
+        <Layer x="29" y="63">
+          <Image>/Img/Avatar/mouths/m38b.png</Image>
+        </Layer>
+        <Layer x="18" y="31">
+          <Image>/Img/Avatar/noses/n25.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f3h3e.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>471193702</PlayerID>
+      <PlayerName>Jan 'Slava' Ruckstuhl</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>5</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body3.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f5a.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/beards/f5b1e.png</Image>
+        </Layer>
+        <Layer x="24" y="9">
+          <Image>/Img/Avatar/eyes/e31c.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/mouths/f5bem28c.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/noses/f5ben29.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f5h15e.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>471252770</PlayerID>
+      <PlayerName>Jean-Luis Buchwald</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body2.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f8c.png</Image>
+        </Layer>
+        <Layer x="23" y="16">
+          <Image>/Img/Avatar/eyes/e11c.png</Image>
+        </Layer>
+        <Layer x="30" y="64">
+          <Image>/Img/Avatar/mouths/m4c.png</Image>
+        </Layer>
+        <Layer x="18" y="35">
+          <Image>/Img/Avatar/noses/n17.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f8h3d.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>464689762</PlayerID>
+      <PlayerName>Jed Ignaz Glenn</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body7.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f8c.png</Image>
+        </Layer>
+        <Layer x="22" y="13">
+          <Image>/Img/Avatar/eyes/e16b.png</Image>
+        </Layer>
+        <Layer x="30" y="56">
+          <Image>/Img/Avatar/mouths/m2b.png</Image>
+        </Layer>
+        <Layer x="19" y="52">
+          <Image>/Img/Avatar/goatees/g2.png</Image>
+        </Layer>
+        <Layer x="16" y="15">
+          <Image>/Img/Avatar/noses/n33.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f8h2b.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>464888046</PlayerID>
+      <PlayerName>Köbi Gier</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>4</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body7.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f2b.png</Image>
+        </Layer>
+        <Layer x="28" y="24">
+          <Image>/Img/Avatar/eyes/e6c.png</Image>
+        </Layer>
+        <Layer x="31" y="65">
+          <Image>/Img/Avatar/mouths/m8c.png</Image>
+        </Layer>
+        <Layer x="21" y="26">
+          <Image>/Img/Avatar/noses/n29.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f2h1a.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>469281261</PlayerID>
+      <PlayerName>Köbi Kuhn</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body5.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f1b.png</Image>
+        </Layer>
+        <Layer x="22" y="20">
+          <Image>/Img/Avatar/eyes/e16a.png</Image>
+        </Layer>
+        <Layer x="31" y="70">
+          <Image>/Img/Avatar/mouths/m30c.png</Image>
+        </Layer>
+        <Layer x="18" y="32">
+          <Image>/Img/Avatar/noses/n28.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f1h1d.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>470998567</PlayerID>
+      <PlayerName>Konstantin 'Headbanger' Mabillard</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>5</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body3.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f2a.png</Image>
+        </Layer>
+        <Layer x="28" y="24">
+          <Image>/Img/Avatar/eyes/e6a.png</Image>
+        </Layer>
+        <Layer x="30" y="62">
+          <Image>/Img/Avatar/mouths/m25a.png</Image>
+        </Layer>
+        <Layer x="20" y="32">
+          <Image>/Img/Avatar/noses/n10.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f2h5e.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>470981145</PlayerID>
+      <PlayerName>Leandro Forina</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body7.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f6b.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/beards/f6b4d.png</Image>
+        </Layer>
+        <Layer x="27" y="14">
+          <Image>/Img/Avatar/eyes/e23a.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/mouths/f6bem32a.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/noses/f6ben31.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f6h6d.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>469339168</PlayerID>
+      <PlayerName>Luca 'Modrić' Modica</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>5</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body2.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f9a.png</Image>
+        </Layer>
+        <Layer x="25" y="13">
+          <Image>/Img/Avatar/eyes/e30c.png</Image>
+        </Layer>
+        <Layer x="30" y="64">
+          <Image>/Img/Avatar/mouths/m4c.png</Image>
+        </Layer>
+        <Layer x="19" y="31">
+          <Image>/Img/Avatar/noses/n16.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f9h0.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>463512026</PlayerID>
+      <PlayerName>Manuel Akanji</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body11.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f6c.png</Image>
+        </Layer>
+        <Layer x="23" y="18">
+          <Image>/Img/Avatar/eyes/e12c.png</Image>
+        </Layer>
+        <Layer x="29" y="57">
+          <Image>/Img/Avatar/mouths/m14c.png</Image>
+        </Layer>
+        <Layer x="20" y="26">
+          <Image>/Img/Avatar/noses/n3.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f6h13e.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>464752771</PlayerID>
+      <PlayerName>Naël Delahousse</PlayerName>
+      <Cards>1</Cards>
+      <Specialty>5</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body12.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f4d.png</Image>
+        </Layer>
+        <Layer x="25" y="22">
+          <Image>/Img/Avatar/eyes/e13c.png</Image>
+        </Layer>
+        <Layer x="29" y="64">
+          <Image>/Img/Avatar/mouths/m6c.png</Image>
+        </Layer>
+        <Layer x="18" y="29">
+          <Image>/Img/Avatar/noses/n11.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f4h0.png</Image>
+        </Layer>
+        <Layer x="9" y="135">
+          <Image>/Img/Avatar/misc/yellow.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>469083031</PlayerID>
+      <PlayerName>Nico 'Il Divino Oli' Rogers</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>0</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body12.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f1b.png</Image>
+        </Layer>
+        <Layer x="24" y="24">
+          <Image>/Img/Avatar/eyes/e3c.png</Image>
+        </Layer>
+        <Layer x="32" y="70">
+          <Image>/Img/Avatar/mouths/m31c.png</Image>
+        </Layer>
+        <Layer x="19" y="34">
+          <Image>/Img/Avatar/noses/n4.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f1h9b.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>469022973</PlayerID>
+      <PlayerName>Nunzio von Rotz</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body10.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f1b.png</Image>
+        </Layer>
+        <Layer x="26" y="18">
+          <Image>/Img/Avatar/eyes/e34c.png</Image>
+        </Layer>
+        <Layer x="31" y="68">
+          <Image>/Img/Avatar/mouths/m6c.png</Image>
+        </Layer>
+        <Layer x="20" y="35">
+          <Image>/Img/Avatar/noses/n25.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f1h4a.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>472481575</PlayerID>
+      <PlayerName>Raffaele Seferović</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>4</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body11.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f6i.png</Image>
+        </Layer>
+        <Layer x="23" y="15">
+          <Image>/Img/Avatar/eyes/e14c.png</Image>
+        </Layer>
+        <Layer x="30" y="56">
+          <Image>/Img/Avatar/mouths/m2c.png</Image>
+        </Layer>
+        <Layer x="19" y="27">
+          <Image>/Img/Avatar/noses/n12.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f6h12b.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>464747281</PlayerID>
+      <PlayerName>Rodolfo Häberli</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>0</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body7.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f2b.png</Image>
+        </Layer>
+        <Layer x="22" y="25">
+          <Image>/Img/Avatar/eyes/e22b.png</Image>
+        </Layer>
+        <Layer x="31" y="60">
+          <Image>/Img/Avatar/mouths/m20b.png</Image>
+        </Layer>
+        <Layer x="21" y="24">
+          <Image>/Img/Avatar/noses/n7.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f2h3c.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>462081374</PlayerID>
+      <PlayerName>Sämi Cathomen</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body11.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f3a.png</Image>
+        </Layer>
+        <Layer x="24" y="15">
+          <Image>/Img/Avatar/eyes/e29c.png</Image>
+        </Layer>
+        <Layer x="29" y="57">
+          <Image>/Img/Avatar/mouths/m16c.png</Image>
+        </Layer>
+        <Layer x="19" y="32">
+          <Image>/Img/Avatar/noses/n20.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f3h5a.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>464581712</PlayerID>
+      <PlayerName>Théo Lagoutte</PlayerName>
+      <Cards>0</Cards>
+      <Specialty>2</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body10.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f9c.png</Image>
+        </Layer>
+        <Layer x="25" y="15">
+          <Image>/Img/Avatar/eyes/e35c.png</Image>
+        </Layer>
+        <Layer x="29" y="65">
+          <Image>/Img/Avatar/mouths/m27c.png</Image>
+        </Layer>
+        <Layer x="15" y="20">
+          <Image>/Img/Avatar/noses/n35.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f9h12d.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+    <Player>
+      <PlayerID>472215282</PlayerID>
+      <PlayerName>Vinzenz Küenzler</PlayerName>
+      <Cards>1</Cards>
+      <Specialty>3</Specialty>
+      <Avatar>
+        <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>http://res.hattrick.org/kits/31/304/3037/3036652/body7.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/faces/f8c.png</Image>
+        </Layer>
+        <Layer x="25" y="17">
+          <Image>/Img/Avatar/eyes/e2b.png</Image>
+        </Layer>
+        <Layer x="30" y="61">
+          <Image>/Img/Avatar/mouths/m9b.png</Image>
+        </Layer>
+        <Layer x="19" y="30">
+          <Image>/Img/Avatar/noses/n12.png</Image>
+        </Layer>
+        <Layer x="9" y="10">
+          <Image>/Img/Avatar/hair/f8h3c.png</Image>
+        </Layer>
+        <Layer x="9" y="135">
+          <Image>/Img/Avatar/misc/yellow.png</Image>
+        </Layer>
+      </Avatar>
+    </Player>
+  </Players>
+</HattrickData>

@@ -1,0 +1,979 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>achievements.xml</FileName>
+  <Version>1.4</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:15</FetchedDate>
+  <UserID>1000001</UserID>
+  <MaxPoints>687</MaxPoints>
+  <AchievementList>
+    <Achievement>
+      <AchievementTypeID>1</AchievementTypeID>
+      <AchievementTitle>Rei da montanha</AchievementTitle>
+      <AchievementText>A equipa ficou classificada entre os melhores 500</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-12-15 05:25:00</EventDate>
+      <Points>40</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>4</Rank>
+      <NumberOfEvents>78074</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>100</MaxPoints>
+      <ProgressValue>246</ProgressValue>
+      <ProgressValueDate>2026-02-16 05:25:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>500</ValueToAchieve>
+        <Points>40</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>100</ValueToAchieve>
+        <Points>45</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>2</AchievementTypeID>
+      <AchievementTitle>Quero-te</AchievementTitle>
+      <AchievementText>Compraste um jogador.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2020-08-31 12:02:26</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>187190</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>3</AchievementTypeID>
+      <AchievementTitle>Vai passear</AchievementTitle>
+      <AchievementText>Vendeste um jogador que compraste anteriormente.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2020-09-09 01:07:27</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>163305</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>5</AchievementTypeID>
+      <AchievementTitle>Di-lo ao mundo</AchievementTitle>
+      <AchievementText>Escreveste uma mensagem nos fóruns.</AchievementText>
+      <CategoryID>4</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2020-09-12 03:34:21</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>97661</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>6</AchievementTypeID>
+      <AchievementTitle>Somos mesmo bons</AchievementTitle>
+      <AchievementText>A equipa atingiu uma &lt;a href="/Club/Matches/Match.aspx?matchID=756013085&amp;SourceSystem=Hattrick"&gt;classificação média&lt;/a&gt; de &lt;a href="/Help/Rules/AppDenominations.aspx?lt=skill&amp;amp;ll=11#skill" class="skill"&gt;brilhante&lt;/a&gt;.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-10-09 00:15:00</EventDate>
+      <Points>25</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>8</Rank>
+      <NumberOfEvents>81590</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>63</MaxPoints>
+      <CurrentVariation>
+        <Rank>8</Rank>
+        <ValueToAchieve>11</ValueToAchieve>
+        <Points>25</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>7</Rank>
+        <ValueToAchieve>12</ValueToAchieve>
+        <Points>29</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>7</AchievementTypeID>
+      <AchievementTitle>Mundo de amigos</AchievementTitle>
+      <AchievementText>Disputaste um jogo amigável Internacional.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2020-11-12 04:46:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>169434</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>8</AchievementTypeID>
+      <AchievementTitle>O treino conta</AchievementTitle>
+      <AchievementText>O nível das características de um jogador aumentou.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2020-09-10 19:02:13</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>203004</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>9</AchievementTypeID>
+      <AchievementTitle>Dá-lhe uma oportunidade</AchievementTitle>
+      <AchievementText>Promoveste um jogador das camadas jovens.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2020-08-31 02:57:11</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>185073</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>22</AchievementTypeID>
+      <AchievementTitle>Colecionador de estrelas</AchievementTitle>
+      <AchievementText>A equipa obteve pelo menos 90 estrelas num &lt;a href="/Club/Matches/Match.aspx?matchID=38894998&amp;SourceSystem=HTOIntegrated"&gt;jogo&lt;/a&gt;.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-10-24 23:30:00</EventDate>
+      <Points>50</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>5</Rank>
+      <NumberOfEvents>72160</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>100</MaxPoints>
+      <ProgressValue>184</ProgressValue>
+      <ProgressValueDate>2025-10-24 23:30:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>5</Rank>
+        <ValueToAchieve>180</ValueToAchieve>
+        <Points>50</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>200</ValueToAchieve>
+        <Points>60</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>23</AchievementTypeID>
+      <AchievementTitle>Tanta qualidade</AchievementTitle>
+      <AchievementText>O TSI total do plantel passou de 1 200 000.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2026-02-06 20:13:00</EventDate>
+      <Points>50</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>3</Rank>
+      <NumberOfEvents>71772</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>80</MaxPoints>
+      <ProgressValue>1244300</ProgressValue>
+      <ProgressValueDate>2026-02-06 20:13:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>1200000</ValueToAchieve>
+        <Points>50</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>1500000</ValueToAchieve>
+        <Points>65</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>31</AchievementTypeID>
+      <AchievementTitle>O dinheiro manda</AchievementTitle>
+      <AchievementText>Tiveste mais de 10 000 000&amp;nbsp;€ na tua conta na atualização semanal.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2023-03-11 01:31:00</EventDate>
+      <Points>35</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>95721</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>35</MaxPoints>
+      <CurrentVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>100000000</ValueToAchieve>
+        <Points>35</Points>
+      </CurrentVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>32</AchievementTypeID>
+      <AchievementTitle>Somos amados</AchievementTitle>
+      <AchievementText>O teu clube teve mais de 2 000 sócios.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2022-03-14 07:31:00</EventDate>
+      <Points>15</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>3</Rank>
+      <NumberOfEvents>140857</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>50</MaxPoints>
+      <ProgressValue>2749</ProgressValue>
+      <ProgressValueDate>2026-02-19 10:31:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>2000</ValueToAchieve>
+        <Points>15</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>3000</ValueToAchieve>
+        <Points>30</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>34</AchievementTypeID>
+      <AchievementTitle>Investir compensa</AchievementTitle>
+      <AchievementText>Vendeste um júnior.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2020-09-09 23:40:16</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>166935</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>36</AchievementTypeID>
+      <AchievementTitle>Acontecimento</AchievementTitle>
+      <AchievementText>Jogaste Hattrick durante 5 anos.</AchievementText>
+      <CategoryID>4</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-06-10 06:59:00</EventDate>
+      <Points>0</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>4</Rank>
+      <NumberOfEvents>126762</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>0</MaxPoints>
+      <CurrentVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>5</ValueToAchieve>
+        <Points>0</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>10</ValueToAchieve>
+        <Points>0</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>38</AchievementTypeID>
+      <AchievementTitle>Grande Sequência na Taça</AchievementTitle>
+      <AchievementText>Alcança uma longa sequência de vitórias na Taça Nacional. As sequências de vitórias são transferidas de uma época para a outra.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2026-04-22 23:33:00</EventDate>
+      <Points>20</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>11</Rank>
+      <NumberOfEvents>82977</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>70</MaxPoints>
+      <CurrentVariation>
+        <Rank>11</Rank>
+        <ValueToAchieve>4</ValueToAchieve>
+        <Points>20</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>10</Rank>
+        <ValueToAchieve>5</ValueToAchieve>
+        <Points>25</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>39</AchievementTypeID>
+      <AchievementTitle>Limpa esse sorriso da cara</AchievementTitle>
+      <AchievementText>Termina a série de vitórias de outra equipa vencendo um &lt;a href="/Club/Matches/Match.aspx?matchID=753543054&amp;SourceSystem=Hattrick"&gt;jogo oficial&lt;/a&gt; contra ela. Quanto mais longa for a sequência que terminares, mais forte será a tua conquista.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-09-06 23:48:00</EventDate>
+      <Points>16</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>2</Rank>
+      <NumberOfEvents>89454</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>20</MaxPoints>
+      <CurrentVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>12</ValueToAchieve>
+        <Points>16</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>16</ValueToAchieve>
+        <Points>20</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>40</AchievementTypeID>
+      <AchievementTitle>O que conta é ganhar</AchievementTitle>
+      <AchievementText>Continua só a ganhar. A conquista conta o tempo de vida da tua equipa a ganhar (apenas em jogos oficiais).</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-01-11 23:45:00</EventDate>
+      <Points>30</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>117996</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>30</MaxPoints>
+      <CurrentVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>128</ValueToAchieve>
+        <Points>30</Points>
+      </CurrentVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>41</AchievementTypeID>
+      <AchievementTitle>Marcar fora dos limites</AchievementTitle>
+      <AchievementText>Todos os golos de sempre da tua equipa em jogos oficiais.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2024-12-21 23:46:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>4</Rank>
+      <NumberOfEvents>127104</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>25</MaxPoints>
+      <ProgressValue>911</ProgressValue>
+      <ProgressValueDate>2026-12-19 23:47:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>500</ValueToAchieve>
+        <Points>10</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>1000</ValueToAchieve>
+        <Points>15</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>42</AchievementTypeID>
+      <AchievementTitle>Operações Especiais </AchievementTitle>
+      <AchievementText>Vitória em qualquer jogo, marcando apenas golos de Evento Especial.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2021-08-04 23:45:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>152688</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>43</AchievementTypeID>
+      <AchievementTitle>Reis da Reviravolta</AchievementTitle>
+      <AchievementText>Dado às equipas que estavam em desvantagem por vários golos e, em seguida, deram &lt;a href="/Club/Matches/Match.aspx?matchID=753543069&amp;SourceSystem=Hattrick"&gt;a volta ao marcador no jogo&lt;/a&gt;. Quanto mais dramática a reviravolta, melhor.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-10-04 23:49:00</EventDate>
+      <Points>6</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>3</Rank>
+      <NumberOfEvents>49687</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>12</MaxPoints>
+      <CurrentVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>3</ValueToAchieve>
+        <Points>6</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>4</ValueToAchieve>
+        <Points>9</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>44</AchievementTypeID>
+      <AchievementTitle>Somos maiores do que o Hattrick</AchievementTitle>
+      <AchievementText>Quando um Hattrick num jogo não é suficiente. A tua equipa precisa de marcar dois no mesmo jogo para obter esta honra.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2024-12-18 23:42:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>125630</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>45</AchievementTypeID>
+      <AchievementTitle>É Típico </AchievementTitle>
+      <AchievementText>A tua equipa tem um &lt;a href="/Club/Matches/Match.aspx?matchID=716605203&amp;SourceSystem=Hattrick"&gt;dia terrível&lt;/a&gt; com muitas lesões. Esta conquista é o prémio de consolação.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2023-08-19 23:48:00</EventDate>
+      <Points>6</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>2</Rank>
+      <NumberOfEvents>154669</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>10</MaxPoints>
+      <CurrentVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>3</ValueToAchieve>
+        <Points>6</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>4</ValueToAchieve>
+        <Points>10</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>48</AchievementTypeID>
+      <AchievementTitle>A Coisa é Oficial</AchievementTitle>
+      <AchievementText>Uma contagem de todos os jogos oficiais jogados pela tua equipa.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2022-07-16 23:47:00</EventDate>
+      <Points>16</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>158984</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>16</MaxPoints>
+      <CurrentVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>64</ValueToAchieve>
+        <Points>16</Points>
+      </CurrentVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>54</AchievementTypeID>
+      <AchievementTitle>Depois da hora do ó-ó</AchievementTitle>
+      <AchievementText>Faz login no Hattrick à meia noite, hora local.</AchievementText>
+      <CategoryID>4</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2023-05-06 02:00:30</EventDate>
+      <Points>5</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>88276</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>5</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>57</AchievementTypeID>
+      <AchievementTitle>Pulga Continental</AchievementTitle>
+      <AchievementText>Colecione uma bandeira a jogar em casa e uma a jogar fora de cada um dos seis continentes: América do Norte, América do Sul, Europa, África, Ásia e Oceania.</AchievementText>
+      <CategoryID>6</CategoryID>
+      <CategoryGroupID>3</CategoryGroupID>
+      <EventDate>2021-09-29 23:46:00</EventDate>
+      <Points>20</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>5</Rank>
+      <NumberOfEvents>39214</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>60</MaxPoints>
+      <CurrentVariation>
+        <Rank>5</Rank>
+        <ValueToAchieve>2</ValueToAchieve>
+        <Points>20</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>3</ValueToAchieve>
+        <Points>30</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>58</AchievementTypeID>
+      <AchievementTitle>Nunca Sozinho</AchievementTitle>
+      <AchievementText>A consistência é fundamental. Joga pelo menos um amigável por semana, durante várias semanas consecutivas. Amigáveis de fim de semana também contam se, por qualquer razão, falhares ao disputares um amigável a meio da semana. Quanto mais tempo o mantiveres, mais alto será a tua classificação.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2026-03-25 05:18:00</EventDate>
+      <Points>15</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>2</Rank>
+      <NumberOfEvents>102352</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>20</MaxPoints>
+      <ProgressValue>65</ProgressValue>
+      <ProgressValueDate>2026-11-03 22:46:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>48</ValueToAchieve>
+        <Points>15</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>96</ValueToAchieve>
+        <Points>20</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>59</AchievementTypeID>
+      <AchievementTitle>Fecho de Época</AchievementTitle>
+      <AchievementText>Torna-te campeão da tua série ao mesmo tempo que não sofreste qualquer derrota em todos os jogos do campeonato nessa época.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2021-12-04 01:36:37</EventDate>
+      <Points>15</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>115249</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>15</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>60</AchievementTypeID>
+      <AchievementTitle>Segurança em Primeiro</AchievementTitle>
+      <AchievementText>Acaba uma época inteira com menos de 10 golos sofridos em jogos do campeonato.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2021-12-04 01:36:37</EventDate>
+      <Points>15</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>132009</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>15</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>61</AchievementTypeID>
+      <AchievementTitle>Não mais que o necessário</AchievementTitle>
+      <AchievementText>Torna-te campeão marcando o mínimo de golos possível. Quanto menos golos marcados na &lt;a href="/World/Series/SeriesHistory.aspx?LeagueLevelUnitID=10145&amp;TeamID=-1&amp;RequestedSeason=70"&gt;época de campeão&lt;/a&gt;, maior será a pontuação obtida.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2022-11-05 01:36:00</EventDate>
+      <Points>6</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>4</Rank>
+      <NumberOfEvents>49380</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>15</MaxPoints>
+      <ProgressValue>37</ProgressValue>
+      <ProgressValueDate>2022-11-05 01:37:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>38</ValueToAchieve>
+        <Points>6</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>36</ValueToAchieve>
+        <Points>9</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>62</AchievementTypeID>
+      <AchievementTitle>Bonança de Ouro</AchievementTitle>
+      <AchievementText>Ganha a série ao mesmo tempo que tens o Melhor Marcador na tua equipa.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2023-06-11 00:23:18</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>127915</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>63</AchievementTypeID>
+      <AchievementTitle>Máquina de Golos</AchievementTitle>
+      <AchievementText>Basta que a tua equipa marque muitos golos nos jogos do campeonato na &lt;a href="/World/Series/SeriesHistory.aspx?LeagueLevelUnitID=10759&amp;TeamID=-1&amp;RequestedSeason=75"&gt;mesma época&lt;/a&gt;. Quanto mais golos, maior a tua classificação.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2024-05-04 23:47:00</EventDate>
+      <Points>12</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>4</Rank>
+      <NumberOfEvents>82476</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>18</MaxPoints>
+      <ProgressValue>76</ProgressValue>
+      <ProgressValueDate>2024-05-11 23:47:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>70</ValueToAchieve>
+        <Points>12</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>80</ValueToAchieve>
+        <Points>14</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>64</AchievementTypeID>
+      <AchievementTitle>Entrada Negada</AchievementTitle>
+      <AchievementText>Concedida quando tiveste um certo número de jogos oficiais sem sofreres golos. Classificações mais elevadas são dadas à medida que conseguires mais folhas limpas.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2023-03-30 00:16:00</EventDate>
+      <Points>20</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>128780</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>20</MaxPoints>
+      <CurrentVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>64</ValueToAchieve>
+        <Points>20</Points>
+      </CurrentVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>65</AchievementTypeID>
+      <AchievementTitle>Sou eu, outra vez</AchievementTitle>
+      <AchievementText>Concedida quando tens o Melhor Marcador da época na tua equipa. Postos mais elevados disponíveis quando o feito é repetido.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2026-10-25 00:22:00</EventDate>
+      <Points>6</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>3</Rank>
+      <NumberOfEvents>66731</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>10</MaxPoints>
+      <CurrentVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>4</ValueToAchieve>
+        <Points>6</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>6</ValueToAchieve>
+        <Points>8</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>69</AchievementTypeID>
+      <AchievementTitle>Sempre cá para ti</AchievementTitle>
+      <AchievementText>Visita o Hattrick todos os dias. Conquista dada quando alcançaste uma sequência de log-in de vários dias. Quanto maior for a tua sequência, maior será a tua classificação.</AchievementText>
+      <CategoryID>4</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2021-06-30 13:02:00</EventDate>
+      <Points>15</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>3</Rank>
+      <NumberOfEvents>105532</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>30</MaxPoints>
+      <ProgressValue>31</ProgressValue>
+      <ProgressValueDate>2021-08-07 11:57:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>30</ValueToAchieve>
+        <Points>15</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>60</ValueToAchieve>
+        <Points>20</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>73</AchievementTypeID>
+      <AchievementTitle>Tão perto!</AchievementTitle>
+      <AchievementText>Perder num desempate por grandes penalidades foi duro, mas pelo menos alcançaste esta Conquista.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2022-07-28 00:16:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>147268</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>74</AchievementTypeID>
+      <AchievementTitle>Cobrança de grandes penalidades</AchievementTitle>
+      <AchievementText>Uma contagem de grandes penalidades concretizadas em jogos oficiais. Os desempates por grandes penalidades não estão incluídos.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-03-22 23:47:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>134515</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+      <CurrentVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>20</ValueToAchieve>
+        <Points>10</Points>
+      </CurrentVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>78</AchievementTypeID>
+      <AchievementTitle>Mantendo os patrocinadores felizes</AchievementTitle>
+      <AchievementText>Completaste um objetivo do patrocinador da época.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2022-07-16 01:35:55</EventDate>
+      <Points>0</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>56494</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>15</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>79</AchievementTypeID>
+      <AchievementTitle>Caça ao Ovo da Páscoa</AchievementTitle>
+      <AchievementText>[Hidden]</AchievementText>
+      <CategoryID>0</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2024-03-30 23:48:00</EventDate>
+      <Points>0</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>5</Rank>
+      <NumberOfEvents>75284</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>0</MaxPoints>
+      <CurrentVariation>
+        <Rank>5</Rank>
+        <ValueToAchieve>1</ValueToAchieve>
+        <Points>0</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>2</ValueToAchieve>
+        <Points>0</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>84</AchievementTypeID>
+      <AchievementTitle>Futura estátua</AchievementTitle>
+      <AchievementText>Lealdade acima de tudo. Esta conquista celebra a dedicação de um único jogador à tua equipa, concedida por atingir marcos no número de jogos oficiais disputados. Cada novo nível comemora um compromisso mais profundo.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-10-11 23:48:00</EventDate>
+      <Points>25</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>136175</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>25</MaxPoints>
+      <CurrentVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>96</ValueToAchieve>
+        <Points>25</Points>
+      </CurrentVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>86</AchievementTypeID>
+      <AchievementTitle>O Meu Dia Perfeito</AchievementTitle>
+      <AchievementText>[Hidden]</AchievementText>
+      <CategoryID>0</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-10-11 23:48:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>153352</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>88</AchievementTypeID>
+      <AchievementTitle>Clube dos 200</AchievementTitle>
+      <AchievementText>O jogador é reconhecido por marcar golos em jogos oficiais, com classificações mais elevadas à medida que atinge cada marco de golos.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2024-05-11 23:47:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>4</Rank>
+      <NumberOfEvents>129539</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>25</MaxPoints>
+      <ProgressValue>89</ProgressValue>
+      <ProgressValueDate>2026-11-18 23:32:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>50</ValueToAchieve>
+        <Points>10</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>100</ValueToAchieve>
+        <Points>15</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>89</AchievementTypeID>
+      <AchievementTitle>Estrela em ascenção</AchievementTitle>
+      <AchievementText>Descobre uma joia com habilidades excepcionais. Esta conquista é atribuída quando promoves da tua Academia ou das Camadas Jovens um jogador cujas três habilidades mais elevadas atinjam um marco.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2024-09-04 15:09:00</EventDate>
+      <Points>15</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>2</Rank>
+      <NumberOfEvents>114159</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>20</MaxPoints>
+      <ProgressValue>19</ProgressValue>
+      <ProgressValueDate>2025-12-31 15:20:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>18</ValueToAchieve>
+        <Points>15</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>1</Rank>
+        <ValueToAchieve>20</ValueToAchieve>
+        <Points>20</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>90</AchievementTypeID>
+      <AchievementTitle>Colecionadores de cartas</AchievementTitle>
+      <AchievementText>Abraça o lado mais duro do jogo. Esta conquista indica o número de cartões que a tua equipa recebeu numa única partida. Quanto mais cartões receberes, mais notória se torna a tua equipa.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2024-06-15 23:47:00</EventDate>
+      <Points>4</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>4</Rank>
+      <NumberOfEvents>185044</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>10</MaxPoints>
+      <CurrentVariation>
+        <Rank>4</Rank>
+        <ValueToAchieve>3</ValueToAchieve>
+        <Points>4</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>4</ValueToAchieve>
+        <Points>6</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>91</AchievementTypeID>
+      <AchievementTitle>Melhor Equipa Júnior</AchievementTitle>
+      <AchievementText>Constroi uma dinastia a partir do zero. Esta conquista é atribuída quando a tua Equipa Júnior vence a sua liga várias vezes. Quanto mais campeonatos os teus jovens ganharem, maior será o teu prestígio.</AchievementText>
+      <CategoryID>2</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2025-08-20 14:45:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>3</Rank>
+      <NumberOfEvents>33109</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>20</MaxPoints>
+      <ProgressValue>10</ProgressValue>
+      <ProgressValueDate>2026-06-10 12:46:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>8</ValueToAchieve>
+        <Points>10</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>16</ValueToAchieve>
+        <Points>15</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>94</AchievementTypeID>
+      <AchievementTitle>Nervos de Aço</AchievementTitle>
+      <AchievementText>Quando a pressão é grande, tu consegues! Consegue-o vencendo um desempate por penáltis num jogo oficial ou amigável sem falhar um único pontapé. Mostra a precisão da tua equipa sob a mais intensa das pressões.</AchievementText>
+      <CategoryID>3</CategoryID>
+      <CategoryGroupID>1</CategoryGroupID>
+      <EventDate>2026-08-13 00:16:00</EventDate>
+      <Points>10</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>77883</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>10</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>98</AchievementTypeID>
+      <AchievementTitle>Peixe-babel enlouquecido</AchievementTitle>
+      <AchievementText>O que acabaste de dizer? Ordena uma formação com 11 nacionalidades diferentes - e vence o jogo.</AchievementText>
+      <CategoryID>7</CategoryID>
+      <CategoryGroupID>4</CategoryGroupID>
+      <EventDate>2026-03-06 23:31:00</EventDate>
+      <Points>15</Points>
+      <MultiLevel>False</MultiLevel>
+      <Rank>1</Rank>
+      <NumberOfEvents>25423</NumberOfEvents>
+      <Completed>True</Completed>
+      <MaxPoints>15</MaxPoints>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>99</AchievementTypeID>
+      <AchievementTitle>A Assembleia Continental</AchievementTitle>
+      <AchievementText>Formar uma equipa de jogadores do mesmo continente parece fácil... Mas conseguirás fazê-lo seis vezes?</AchievementText>
+      <CategoryID>7</CategoryID>
+      <CategoryGroupID>4</CategoryGroupID>
+      <EventDate>2025-03-24 00:15:00</EventDate>
+      <Points>5</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>6</Rank>
+      <NumberOfEvents>84881</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>30</MaxPoints>
+      <CurrentVariation>
+        <Rank>6</Rank>
+        <ValueToAchieve>1</ValueToAchieve>
+        <Points>5</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>5</Rank>
+        <ValueToAchieve>2</ValueToAchieve>
+        <Points>10</Points>
+      </NextVariation>
+    </Achievement>
+    <Achievement>
+      <AchievementTypeID>103</AchievementTypeID>
+      <AchievementTitle>Estou em todo o lado</AchievementTitle>
+      <AchievementText>Sê um explorador Arena! Desbloqueia um nível por cada torneio em que participas.</AchievementText>
+      <CategoryID>7</CategoryID>
+      <CategoryGroupID>4</CategoryGroupID>
+      <EventDate>2026-03-13 17:15:00</EventDate>
+      <Points>15</Points>
+      <MultiLevel>True</MultiLevel>
+      <Rank>3</Rank>
+      <NumberOfEvents>47978</NumberOfEvents>
+      <Completed>False</Completed>
+      <MaxPoints>25</MaxPoints>
+      <ProgressValue>13</ProgressValue>
+      <ProgressValueDate>2026-11-30 06:20:00</ProgressValueDate>
+      <CurrentVariation>
+        <Rank>3</Rank>
+        <ValueToAchieve>8</ValueToAchieve>
+        <Points>15</Points>
+      </CurrentVariation>
+      <NextVariation>
+        <Rank>2</Rank>
+        <ValueToAchieve>16</ValueToAchieve>
+        <Points>20</Points>
+      </NextVariation>
+    </Achievement>
+  </AchievementList>
+</HattrickData>

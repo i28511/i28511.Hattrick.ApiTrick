@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>youthplayerdetails.xml</FileName>
+  <Version>1.4</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:44</FetchedDate>
+  <YouthPlayer>
+    <YouthPlayerID>428140355</YouthPlayerID>
+    <FirstName>Albano</FirstName>
+    <NickName />
+    <LastName>Zúquete</LastName>
+    <Age>17</Age>
+    <AgeDays>11</AgeDays>
+    <GenderID>1</GenderID>
+    <ArrivalDate>2026-06-20 22:04:00</ArrivalDate>
+    <CanBePromotedIn>-11</CanBePromotedIn>
+    <PlayerNumber>100</PlayerNumber>
+    <Statement />
+    <NativeCountryID>23</NativeCountryID>
+    <NativeCountryName>Portugal</NativeCountryName>
+    <Cards>0</Cards>
+    <InjuryLevel>-1</InjuryLevel>
+    <Specialty>0</Specialty>
+    <CareerGoals>1</CareerGoals>
+    <CareerHattricks>0</CareerHattricks>
+    <LeagueGoals>0</LeagueGoals>
+    <FriendlyGoals>0</FriendlyGoals>
+    <OwningYouthTeam>
+      <YouthTeamID>1000004</YouthTeamID>
+      <YouthTeamName>Example Youth</YouthTeamName>
+      <YouthTeamLeagueID>792287</YouthTeamLeagueID>
+      <UserId>1000001</UserId>
+      <SeniorTeam>
+        <SeniorTeamID>1000002</SeniorTeamID>
+        <SeniorTeamName>Example FC</SeniorTeamName>
+      </SeniorTeam>
+    </OwningYouthTeam>
+    <PlayerSkills>
+      <KeeperSkill IsAvailable="False" IsMaxReached="False" MayUnlock="False" />
+      <KeeperSkillMax IsAvailable="True">7</KeeperSkillMax>
+      <DefenderSkill IsAvailable="False" IsMaxReached="False" MayUnlock="False" />
+      <DefenderSkillMax IsAvailable="True">3</DefenderSkillMax>
+      <PlaymakerSkill IsAvailable="True" IsMaxReached="True">1</PlaymakerSkill>
+      <PlaymakerSkillMax IsAvailable="True">1</PlaymakerSkillMax>
+      <WingerSkill IsAvailable="True" IsMaxReached="True">1</WingerSkill>
+      <WingerSkillMax IsAvailable="True">1</WingerSkillMax>
+      <PassingSkill IsAvailable="True" IsMaxReached="False">1</PassingSkill>
+      <PassingSkillMax IsAvailable="True">2</PassingSkillMax>
+      <ScorerSkill IsAvailable="False" IsMaxReached="False" MayUnlock="False" />
+      <ScorerSkillMax IsAvailable="False" MayUnlock="False" />
+      <SetPiecesSkill IsAvailable="True" IsMaxReached="True">3</SetPiecesSkill>
+      <SetPiecesSkillMax IsAvailable="True">3</SetPiecesSkillMax>
+    </PlayerSkills>
+  </YouthPlayer>
+</HattrickData>

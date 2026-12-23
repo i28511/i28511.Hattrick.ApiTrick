@@ -11,5 +11,5 @@ public sealed record GetAchievementsRequest : HattrickRequest
     /// User ID to get achievements for. If null, returns achievements for the authenticated user.
     /// </summary>
     [QueryParameter("userID")]
-    public int? UserId { get; init; }
+    public long? UserId { get; init; }
 }

@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>transfersearch.xml</FileName>
+  <Version>1.1</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:22</FetchedDate>
+  <TransferSearch>
+    <ItemCount>4</ItemCount>
+    <PageSize>25</PageSize>
+    <PageIndex>0</PageIndex>
+    <TransferResults>
+      <TransferResult>
+        <PlayerId>518563848</PlayerId>
+        <FirstName>至 (Itaru)</FirstName>
+        <NickName></NickName>
+        <LastName>畑 (Hata)</LastName>
+        <NativeCountryID>25</NativeCountryID>
+        <AskingPrice>0</AskingPrice>
+        <Deadline>2026-12-24 02:08:34</Deadline>
+        <HighestBid>0</HighestBid>
+        <BidderTeam />
+        <Details>
+          <Age>18</Age>
+          <AgeDays>20</AgeDays>
+          <Salary>2500</Salary>
+          <TSI>320</TSI>
+          <PlayerForm>6</PlayerForm>
+          <Experience>2</Experience>
+          <Leadership>4</Leadership>
+          <Specialty>0</Specialty>
+          <Cards>0</Cards>
+          <InjuryLevel>-1</InjuryLevel>
+          <StaminaSkill>5</StaminaSkill>
+          <KeeperSkill>1</KeeperSkill>
+          <PlaymakerSkill>4</PlaymakerSkill>
+          <ScorerSkill>4</ScorerSkill>
+          <PassingSkill>4</PassingSkill>
+          <WingerSkill>3</WingerSkill>
+          <DefenderSkill>5</DefenderSkill>
+          <SetPiecesSkill>6</SetPiecesSkill>
+          <SellerTeam>
+            <TeamID>32063</TeamID>
+            <TeamName>Inter de Yokohama</TeamName>
+            <LeagueId>22</LeagueId>
+          </SellerTeam>
+        </Details>
+      </TransferResult>
+      <TransferResult>
+        <PlayerId>518795379</PlayerId>
+        <FirstName>秀平 (Shuhei)</FirstName>
+        <NickName></NickName>
+        <LastName>福留 (Fukudome)</LastName>
+        <NativeCountryID>25</NativeCountryID>
+        <AskingPrice>0</AskingPrice>
+        <Deadline>2026-12-24 09:31:12</Deadline>
+        <HighestBid>10000</HighestBid>
+        <BidderTeam>
+          <TeamID>3539910</TeamID>
+          <TeamName>Santineta FC</TeamName>
+        </BidderTeam>
+        <Details>
+          <Age>18</Age>
+          <AgeDays>47</AgeDays>
+          <Salary>3700</Salary>
+          <TSI>1820</TSI>
+          <PlayerForm>6</PlayerForm>
+          <Experience>2</Experience>
+          <Leadership>3</Leadership>
+          <Specialty>0</Specialty>
+          <Cards>0</Cards>
+          <InjuryLevel>-1</InjuryLevel>
+          <StaminaSkill>4</StaminaSkill>
+          <KeeperSkill>1</KeeperSkill>
+          <PlaymakerSkill>6</PlaymakerSkill>
+          <ScorerSkill>3</ScorerSkill>
+          <PassingSkill>7</PassingSkill>
+          <WingerSkill>2</WingerSkill>
+          <DefenderSkill>6</DefenderSkill>
+          <SetPiecesSkill>6</SetPiecesSkill>
+          <SellerTeam>
+            <TeamID>940466</TeamID>
+            <TeamName>Yokohama Athletics</TeamName>
+            <LeagueId>22</LeagueId>
+          </SellerTeam>
+        </Details>
+      </TransferResult>
+      <TransferResult>
+        <PlayerId>518796696</PlayerId>
+        <FirstName>翔悟 (Shogo)</FirstName>
+        <NickName></NickName>
+        <LastName>池田 (Ikeda)</LastName>
+        <NativeCountryID>25</NativeCountryID>
+        <AskingPrice>0</AskingPrice>
+        <Deadline>2026-12-24 11:29:31</Deadline>
+        <HighestBid>40000</HighestBid>
+        <BidderTeam>
+          <TeamID>3474018</TeamID>
+          <TeamName>Mpurokoilies</TeamName>
+        </BidderTeam>
+        <Details>
+          <Age>17</Age>
+          <AgeDays>2</AgeDays>
+          <Salary>3800</Salary>
+          <TSI>1130</TSI>
+          <PlayerForm>6</PlayerForm>
+          <Experience>1</Experience>
+          <Leadership>3</Leadership>
+          <Specialty>1</Specialty>
+          <StaminaSkill>4</StaminaSkill>
+          <KeeperSkill>1</KeeperSkill>
+          <PlaymakerSkill>7</PlaymakerSkill>
+          <ScorerSkill>3</ScorerSkill>
+          <PassingSkill>5</PassingSkill>
+          <WingerSkill>6</WingerSkill>
+          <DefenderSkill>3</DefenderSkill>
+          <SetPiecesSkill>7</SetPiecesSkill>
+          <SellerTeam>
+            <TeamID>526976</TeamID>
+            <TeamName>pirxy III</TeamName>
+            <LeagueId>22</LeagueId>
+          </SellerTeam>
+        </Details>
+      </TransferResult>
+      <TransferResult>
+        <PlayerId>518761817</PlayerId>
+        <FirstName>Myungwon</FirstName>
+        <NickName></NickName>
+        <LastName>Yeon</LastName>
+        <NativeCountryID>25</NativeCountryID>
+        <AskingPrice>10</AskingPrice>
+        <Deadline>2026-12-25 23:47:00</Deadline>
+        <HighestBid>0</HighestBid>
+        <BidderTeam />
+        <Details>
+          <Age>17</Age>
+          <AgeDays>10</AgeDays>
+          <Salary>3900</Salary>
+          <TSI>1530</TSI>
+          <PlayerForm>6</PlayerForm>
+          <Experience>2</Experience>
+          <Leadership>1</Leadership>
+          <Specialty>0</Specialty>
+          <StaminaSkill>4</StaminaSkill>
+          <KeeperSkill>1</KeeperSkill>
+          <PlaymakerSkill>6</PlaymakerSkill>
+          <ScorerSkill>7</ScorerSkill>
+          <PassingSkill>3</PassingSkill>
+          <WingerSkill>4</WingerSkill>
+          <DefenderSkill>4</DefenderSkill>
+          <SetPiecesSkill>5</SetPiecesSkill>
+          <SellerTeam>
+            <TeamID>940550</TeamID>
+            <TeamName>Capsule Corp</TeamName>
+            <LeagueId>22</LeagueId>
+          </SellerTeam>
+        </Details>
+      </TransferResult>
+    </TransferResults>
+  </TransferSearch>
+</HattrickData>

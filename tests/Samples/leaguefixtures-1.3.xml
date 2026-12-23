@@ -1,0 +1,844 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>leaguefixtures.xml</FileName>
+  <Version>1.3</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:29</FetchedDate>
+  <LeagueLevelUnitID>3775</LeagueLevelUnitID>
+  <LeagueLevelUnitName>IV.50</LeagueLevelUnitName>
+  <Season>84</Season>
+  <Matches>
+    <Match>
+      <MatchID>773230987</MatchID>
+      <MatchRound>1</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>83901</HomeTeamID>
+        <HomeTeamName>Académica do Corvo</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>563721</AwayTeamID>
+        <AwayTeamName>PASTILHADOS</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-14 22:00:00</MatchDate>
+      <HomeGoals>4</HomeGoals>
+      <AwayGoals>1</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230988</MatchID>
+      <MatchRound>1</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1885812</HomeTeamID>
+        <HomeTeamName>Pax F.C.</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1863751</AwayTeamID>
+        <AwayTeamName>Clube Real Football</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-14 22:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>3</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230989</MatchID>
+      <MatchRound>1</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1407424</AwayTeamID>
+        <AwayTeamName>FC Jorgito</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-14 22:00:00</MatchDate>
+      <HomeGoals>2</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230990</MatchID>
+      <MatchRound>1</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>86542</HomeTeamID>
+        <HomeTeamName>Ratinhos Cegos</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1408462</AwayTeamID>
+        <AwayTeamName>Dinamo Garajau</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-14 22:00:00</MatchDate>
+      <HomeGoals>3</HomeGoals>
+      <AwayGoals>1</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230991</MatchID>
+      <MatchRound>2</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1863751</HomeTeamID>
+        <HomeTeamName>Clube Real Football</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-21 22:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>5</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230993</MatchID>
+      <MatchRound>2</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>86542</AwayTeamID>
+        <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-21 22:00:00</MatchDate>
+      <HomeGoals>4</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230994</MatchID>
+      <MatchRound>2</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1407424</HomeTeamID>
+        <HomeTeamName>FC Jorgito</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1885812</AwayTeamID>
+        <AwayTeamName>Pax F.C.</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-21 22:00:00</MatchDate>
+      <HomeGoals>4</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230995</MatchID>
+      <MatchRound>2</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1408462</HomeTeamID>
+        <HomeTeamName>Dinamo Garajau</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-21 22:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>4</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230996</MatchID>
+      <MatchRound>3</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>83901</HomeTeamID>
+        <HomeTeamName>Académica do Corvo</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1408462</AwayTeamID>
+        <AwayTeamName>Dinamo Garajau</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-28 22:00:00</MatchDate>
+      <HomeGoals>6</HomeGoals>
+      <AwayGoals>1</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230997</MatchID>
+      <MatchRound>3</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1885812</HomeTeamID>
+        <HomeTeamName>Pax F.C.</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-28 22:00:00</MatchDate>
+      <HomeGoals>4</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230998</MatchID>
+      <MatchRound>3</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1863751</HomeTeamID>
+        <HomeTeamName>Clube Real Football</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>563721</AwayTeamID>
+        <AwayTeamName>PASTILHADOS</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-28 22:00:00</MatchDate>
+      <HomeGoals>0</HomeGoals>
+      <AwayGoals>3</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231001</MatchID>
+      <MatchRound>3</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>86542</HomeTeamID>
+        <HomeTeamName>Ratinhos Cegos</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1407424</AwayTeamID>
+        <AwayTeamName>FC Jorgito</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-11-28 22:00:00</MatchDate>
+      <HomeGoals>0</HomeGoals>
+      <AwayGoals>4</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773230999</MatchID>
+      <MatchRound>4</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1885812</AwayTeamID>
+        <AwayTeamName>Pax F.C.</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-05 22:00:00</MatchDate>
+      <HomeGoals>4</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231000</MatchID>
+      <MatchRound>4</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1407424</HomeTeamID>
+        <HomeTeamName>FC Jorgito</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-05 22:00:00</MatchDate>
+      <HomeGoals>2</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231002</MatchID>
+      <MatchRound>4</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>86542</AwayTeamID>
+        <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-05 22:00:00</MatchDate>
+      <HomeGoals>2</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231003</MatchID>
+      <MatchRound>4</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1408462</HomeTeamID>
+        <HomeTeamName>Dinamo Garajau</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1863751</AwayTeamID>
+        <AwayTeamName>Clube Real Football</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-05 22:00:00</MatchDate>
+      <HomeGoals>2</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231004</MatchID>
+      <MatchRound>5</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>83901</HomeTeamID>
+        <HomeTeamName>Académica do Corvo</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>86542</AwayTeamID>
+        <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-12 22:00:00</MatchDate>
+      <HomeGoals>6</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231005</MatchID>
+      <MatchRound>5</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1885812</HomeTeamID>
+        <HomeTeamName>Pax F.C.</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1408462</AwayTeamID>
+        <AwayTeamName>Dinamo Garajau</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-12 22:00:00</MatchDate>
+      <HomeGoals>3</HomeGoals>
+      <AwayGoals>0</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231006</MatchID>
+      <MatchRound>5</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1407424</AwayTeamID>
+        <AwayTeamName>FC Jorgito</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-12 22:00:00</MatchDate>
+      <HomeGoals>6</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231007</MatchID>
+      <MatchRound>5</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1863751</HomeTeamID>
+        <HomeTeamName>Clube Real Football</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-12 22:00:00</MatchDate>
+      <HomeGoals>4</HomeGoals>
+      <AwayGoals>3</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231008</MatchID>
+      <MatchRound>6</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-19 22:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>4</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231009</MatchID>
+      <MatchRound>6</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>86542</HomeTeamID>
+        <HomeTeamName>Ratinhos Cegos</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1885812</AwayTeamID>
+        <AwayTeamName>Pax F.C.</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-19 22:00:00</MatchDate>
+      <HomeGoals>1</HomeGoals>
+      <AwayGoals>4</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231010</MatchID>
+      <MatchRound>6</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1407424</HomeTeamID>
+        <HomeTeamName>FC Jorgito</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1863751</AwayTeamID>
+        <AwayTeamName>Clube Real Football</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-19 22:00:00</MatchDate>
+      <HomeGoals>5</HomeGoals>
+      <AwayGoals>2</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231011</MatchID>
+      <MatchRound>6</MatchRound>
+      <Status>FINISHED</Status>
+      <HomeTeam>
+        <HomeTeamID>1408462</HomeTeamID>
+        <HomeTeamName>Dinamo Garajau</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>563721</AwayTeamID>
+        <AwayTeamName>PASTILHADOS</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-19 22:00:00</MatchDate>
+      <HomeGoals>2</HomeGoals>
+      <AwayGoals>5</AwayGoals>
+    </Match>
+    <Match>
+      <MatchID>773231012</MatchID>
+      <MatchRound>7</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>83901</HomeTeamID>
+        <HomeTeamName>Académica do Corvo</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1885812</AwayTeamID>
+        <AwayTeamName>Pax F.C.</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-26 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231013</MatchID>
+      <MatchRound>7</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-26 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231014</MatchID>
+      <MatchRound>7</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1863751</HomeTeamID>
+        <HomeTeamName>Clube Real Football</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>86542</AwayTeamID>
+        <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-26 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231015</MatchID>
+      <MatchRound>7</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1407424</HomeTeamID>
+        <HomeTeamName>FC Jorgito</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1408462</AwayTeamID>
+        <AwayTeamName>Dinamo Garajau</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2026-12-26 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231016</MatchID>
+      <MatchRound>8</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>563721</AwayTeamID>
+        <AwayTeamName>PASTILHADOS</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-02 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231017</MatchID>
+      <MatchRound>8</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1408462</HomeTeamID>
+        <HomeTeamName>Dinamo Garajau</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1407424</AwayTeamID>
+        <AwayTeamName>FC Jorgito</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-02 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231018</MatchID>
+      <MatchRound>8</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>86542</HomeTeamID>
+        <HomeTeamName>Ratinhos Cegos</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1863751</AwayTeamID>
+        <AwayTeamName>Clube Real Football</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-02 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231019</MatchID>
+      <MatchRound>8</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1885812</HomeTeamID>
+        <HomeTeamName>Pax F.C.</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-02 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231020</MatchID>
+      <MatchRound>9</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1408462</AwayTeamID>
+        <AwayTeamName>Dinamo Garajau</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-09 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231021</MatchID>
+      <MatchRound>9</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1863751</HomeTeamID>
+        <HomeTeamName>Clube Real Football</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1407424</AwayTeamID>
+        <AwayTeamName>FC Jorgito</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-09 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231022</MatchID>
+      <MatchRound>9</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1885812</HomeTeamID>
+        <HomeTeamName>Pax F.C.</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>86542</AwayTeamID>
+        <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-09 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231023</MatchID>
+      <MatchRound>9</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>83901</HomeTeamID>
+        <HomeTeamName>Académica do Corvo</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-09 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231024</MatchID>
+      <MatchRound>10</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1407424</HomeTeamID>
+        <HomeTeamName>FC Jorgito</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>563721</AwayTeamID>
+        <AwayTeamName>PASTILHADOS</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-16 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231025</MatchID>
+      <MatchRound>10</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1408462</HomeTeamID>
+        <HomeTeamName>Dinamo Garajau</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1885812</AwayTeamID>
+        <AwayTeamName>Pax F.C.</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-16 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231026</MatchID>
+      <MatchRound>10</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1863751</AwayTeamID>
+        <AwayTeamName>Clube Real Football</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-16 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231029</MatchID>
+      <MatchRound>10</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>86542</HomeTeamID>
+        <HomeTeamName>Ratinhos Cegos</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-16 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231027</MatchID>
+      <MatchRound>11</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1863751</HomeTeamID>
+        <HomeTeamName>Clube Real Football</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1408462</AwayTeamID>
+        <AwayTeamName>Dinamo Garajau</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-23 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231028</MatchID>
+      <MatchRound>11</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>86542</HomeTeamID>
+        <HomeTeamName>Ratinhos Cegos</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-23 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231030</MatchID>
+      <MatchRound>11</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1885812</HomeTeamID>
+        <HomeTeamName>Pax F.C.</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>563721</AwayTeamID>
+        <AwayTeamName>PASTILHADOS</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-23 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231031</MatchID>
+      <MatchRound>11</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>83901</HomeTeamID>
+        <HomeTeamName>Académica do Corvo</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1407424</AwayTeamID>
+        <AwayTeamName>FC Jorgito</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-23 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231032</MatchID>
+      <MatchRound>12</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1407424</HomeTeamID>
+        <HomeTeamName>FC Jorgito</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>86542</AwayTeamID>
+        <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-30 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231033</MatchID>
+      <MatchRound>12</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1863751</AwayTeamID>
+        <AwayTeamName>Clube Real Football</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-30 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231034</MatchID>
+      <MatchRound>12</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1885812</AwayTeamID>
+        <AwayTeamName>Pax F.C.</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-30 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231035</MatchID>
+      <MatchRound>12</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1408462</HomeTeamID>
+        <HomeTeamName>Dinamo Garajau</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-01-30 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231036</MatchID>
+      <MatchRound>13</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1000002</HomeTeamID>
+        <HomeTeamName>Example FC</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1408462</AwayTeamID>
+        <AwayTeamName>Dinamo Garajau</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-06 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231037</MatchID>
+      <MatchRound>13</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1885812</HomeTeamID>
+        <HomeTeamName>Pax F.C.</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1407424</AwayTeamID>
+        <AwayTeamName>FC Jorgito</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-06 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231038</MatchID>
+      <MatchRound>13</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>86542</HomeTeamID>
+        <HomeTeamName>Ratinhos Cegos</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>563721</AwayTeamID>
+        <AwayTeamName>PASTILHADOS</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-06 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231039</MatchID>
+      <MatchRound>13</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>83901</HomeTeamID>
+        <HomeTeamName>Académica do Corvo</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1863751</AwayTeamID>
+        <AwayTeamName>Clube Real Football</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-06 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231040</MatchID>
+      <MatchRound>14</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1408462</HomeTeamID>
+        <HomeTeamName>Dinamo Garajau</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>86542</AwayTeamID>
+        <AwayTeamName>Ratinhos Cegos</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-13 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231041</MatchID>
+      <MatchRound>14</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1407424</HomeTeamID>
+        <HomeTeamName>FC Jorgito</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1000002</AwayTeamID>
+        <AwayTeamName>Example FC</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-13 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231042</MatchID>
+      <MatchRound>14</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>1863751</HomeTeamID>
+        <HomeTeamName>Clube Real Football</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>1885812</AwayTeamID>
+        <AwayTeamName>Pax F.C.</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-13 22:00:00</MatchDate>
+    </Match>
+    <Match>
+      <MatchID>773231043</MatchID>
+      <MatchRound>14</MatchRound>
+      <Status>UPCOMING</Status>
+      <HomeTeam>
+        <HomeTeamID>563721</HomeTeamID>
+        <HomeTeamName>PASTILHADOS</HomeTeamName>
+      </HomeTeam>
+      <AwayTeam>
+        <AwayTeamID>83901</AwayTeamID>
+        <AwayTeamName>Académica do Corvo</AwayTeamName>
+      </AwayTeam>
+      <MatchDate>2027-02-13 22:00:00</MatchDate>
+    </Match>
+  </Matches>
+</HattrickData>

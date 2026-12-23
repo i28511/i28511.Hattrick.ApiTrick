@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>tournamentleaguetables.xml</FileName>
+  <Version>1.1</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:40</FetchedDate>
+  <TournamentId>3686738</TournamentId>
+  <Season>24</Season>
+  <TournamentLeagueTables>
+    <TournamentLeagueTable>
+      <GroupId>1</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>2</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>3</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>4</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>5</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>6</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>7</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>8</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>9</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>10</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>11</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>12</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>13</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>14</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>15</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>16</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>17</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>18</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>19</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>20</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>21</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>22</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>23</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>24</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>25</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>26</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>27</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>28</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>29</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>30</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>31</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>32</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>33</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>34</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>35</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>36</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>37</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>38</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>39</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>40</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>41</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+    <TournamentLeagueTable>
+      <GroupId>42</GroupId>
+      <Teams />
+    </TournamentLeagueTable>
+  </TournamentLeagueTables>
+</HattrickData>

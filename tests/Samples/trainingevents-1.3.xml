@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>trainingevents.xml</FileName>
+  <Version>1.3</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:20</FetchedDate>
+  <UserSupporterTier>none</UserSupporterTier>
+  <Player>
+    <PlayerID>475253790</PlayerID>
+    <TrainingEvents Available="True">
+      <TrainingEvent Index="0">
+        <EventDate>2026-10-01 19:03:00</EventDate>
+        <SkillID>2</SkillID>
+        <OldLevel>7</OldLevel>
+        <NewLevel>6</NewLevel>
+        <Season>83</Season>
+        <MatchRound>11</MatchRound>
+        <DayNumber>1</DayNumber>
+      </TrainingEvent>
+      <TrainingEvent Index="1">
+        <EventDate>2026-09-03 19:03:00</EventDate>
+        <SkillID>5</SkillID>
+        <OldLevel>6</OldLevel>
+        <NewLevel>7</NewLevel>
+        <Season>83</Season>
+        <MatchRound>7</MatchRound>
+        <DayNumber>5</DayNumber>
+      </TrainingEvent>
+      <TrainingEvent Index="2">
+        <EventDate>2026-08-13 19:03:00</EventDate>
+        <SkillID>2</SkillID>
+        <OldLevel>8</OldLevel>
+        <NewLevel>7</NewLevel>
+        <Season>83</Season>
+        <MatchRound>4</MatchRound>
+        <DayNumber>1</DayNumber>
+      </TrainingEvent>
+      <TrainingEvent Index="3">
+        <EventDate>2026-07-30 19:03:00</EventDate>
+        <SkillID>2</SkillID>
+        <OldLevel>7</OldLevel>
+        <NewLevel>8</NewLevel>
+        <Season>83</Season>
+        <MatchRound>2</MatchRound>
+        <DayNumber>5</DayNumber>
+      </TrainingEvent>
+      <TrainingEvent Index="4">
+        <EventDate>2026-06-11 19:03:00</EventDate>
+        <SkillID>7</SkillID>
+        <OldLevel>11</OldLevel>
+        <NewLevel>10</NewLevel>
+        <Season>82</Season>
+        <MatchRound>11</MatchRound>
+        <DayNumber>1</DayNumber>
+      </TrainingEvent>
+    </TrainingEvents>
+  </Player>
+</HattrickData>

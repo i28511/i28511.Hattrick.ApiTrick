@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>playerevents.xml</FileName>
+  <Version>1.3</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:19</FetchedDate>
+  <UserSupporterTier>none</UserSupporterTier>
+  <Player>
+    <PlayerID>475253790</PlayerID>
+    <PlayerEvents Available="True">
+      <PlayerEvent>
+        <EventDate>2026-12-19 22:00:00</EventDate>
+        <PlayerEventTypeID>44</PlayerEventTypeID>
+        <EventText>Atingiu um marco ao completar 300 jogos pelo clube.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2026-10-31 01:37:00</EventDate>
+        <PlayerEventTypeID>42</PlayerEventTypeID>
+        <EventText>Fez parte da equipa que foi campeã na série &lt;a href="/World/Series/?LeagueLevelUnitID=9953"&gt;V.187&lt;/a&gt; (&lt;a href="/World/Leagues/League.aspx?LeagueID=25"&gt;Portugal&lt;/a&gt;) na época 83.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2026-03-30 07:32:00</EventDate>
+        <PlayerEventTypeID>43</PlayerEventTypeID>
+        <EventText>A prática leva à perfeição. Reconhecido como o jogador que mais evoluiu na época 81.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2025-11-29 22:00:00</EventDate>
+        <PlayerEventTypeID>44</PlayerEventTypeID>
+        <EventText>Atingiu um marco ao completar 200 jogos pelo clube.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2025-11-29 01:37:00</EventDate>
+        <PlayerEventTypeID>42</PlayerEventTypeID>
+        <EventText>Fez parte da equipa que foi campeã na série &lt;a href="/World/Series/?LeagueLevelUnitID=9862"&gt;V.96&lt;/a&gt; (&lt;a href="/World/Leagues/League.aspx?LeagueID=25"&gt;Portugal&lt;/a&gt;) na época 80.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2024-09-11 21:50:00</EventDate>
+        <PlayerEventTypeID>44</PlayerEventTypeID>
+        <EventText>Atingiu um marco ao completar 100 jogos pelo clube.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2024-05-18 01:37:00</EventDate>
+        <PlayerEventTypeID>42</PlayerEventTypeID>
+        <EventText>Fez parte da equipa que foi campeã na série &lt;a href="/World/Series/?LeagueLevelUnitID=10759"&gt;VI.737&lt;/a&gt; (&lt;a href="/World/Leagues/League.aspx?LeagueID=25"&gt;Portugal&lt;/a&gt;) na época 75.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2024-01-27 01:37:00</EventDate>
+        <PlayerEventTypeID>42</PlayerEventTypeID>
+        <EventText>Fez parte da equipa que foi campeã na série &lt;a href="/World/Series/?LeagueLevelUnitID=10759"&gt;VI.737&lt;/a&gt; (&lt;a href="/World/Leagues/League.aspx?LeagueID=25"&gt;Portugal&lt;/a&gt;) na época 74.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2023-03-08 11:42:00</EventDate>
+        <PlayerEventTypeID>34</PlayerEventTypeID>
+        <EventText>Um novo desafio à sua espera. Chegou ao clube depois de ser transferido da equipa Beşiktaş.FK.</EventText>
+      </PlayerEvent>
+      <PlayerEvent>
+        <EventDate>2023-03-05 11:40:00</EventDate>
+        <PlayerEventTypeID>13</PlayerEventTypeID>
+        <EventText>Foi descoberto pelas camadas jovens do clube.</EventText>
+      </PlayerEvent>
+    </PlayerEvents>
+  </Player>
+</HattrickData>

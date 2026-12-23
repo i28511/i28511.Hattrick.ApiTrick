@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>managercompendium.xml</FileName>
+  <Version>1.8</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:16</FetchedDate>
+  <Manager>
+    <UserId>1000001</UserId>
+    <Loginname>example_user</Loginname>
+    <SupporterTier>none</SupporterTier>
+    <LastLogins>
+      <LoginTime>2026-12-23 02:30:36 : 148.69.***.***</LoginTime>
+      <LoginTime>2026-12-23 02:03:00 : 82.154.***.***</LoginTime>
+      <LoginTime>2026-12-23 01:26:01 : 148.69.***.***</LoginTime>
+      <LoginTime>2026-12-23 00:48:11 : 148.69.***.***</LoginTime>
+      <LoginTime>2026-12-23 00:32:22 : 148.69.***.***</LoginTime>
+      <LoginTime>2026-12-23 00:27:40 : 148.69.***.***</LoginTime>
+    </LastLogins>
+    <Language>
+      <LanguageId>11</LanguageId>
+      <LanguageName>Português</LanguageName>
+    </Language>
+    <Country>
+      <CountryId>23</CountryId>
+      <CountryName>Portugal</CountryName>
+    </Country>
+    <Currency>
+      <CurrencyName>€</CurrencyName>
+      <CurrencyRate>10</CurrencyRate>
+    </Currency>
+    <HasManagerLicense>True</HasManagerLicense>
+    <Teams>
+      <Team>
+        <TeamId>1000002</TeamId>
+        <TeamName>Example FC</TeamName>
+        <GenderID>1</GenderID>
+        <LeagueSystemID>1</LeagueSystemID>
+        <Arena>
+          <ArenaId>1000003</ArenaId>
+          <ArenaName>Example Arena</ArenaName>
+        </Arena>
+        <League>
+          <LeagueId>25</LeagueId>
+          <LeagueName>Portugal</LeagueName>
+          <Season>84</Season>
+        </League>
+        <Country>
+          <CountryId>23</CountryId>
+          <CountryName>Portugal</CountryName>
+        </Country>
+        <LeagueLevelUnit>
+          <LeagueLevelUnitId>3775</LeagueLevelUnitId>
+          <LeagueLevelUnitName>IV.50</LeagueLevelUnitName>
+        </LeagueLevelUnit>
+        <Region>
+          <RegionId>666</RegionId>
+          <RegionName>Açores</RegionName>
+        </Region>
+        <YouthTeam>
+          <YouthTeamId>1000004</YouthTeamId>
+          <YouthTeamName>Example Youth</YouthTeamName>
+          <YouthLeague>
+            <YouthLeagueId>792287</YouthLeagueId>
+            <YouthLeagueName>Barrabases Cup XV</YouthLeagueName>
+          </YouthLeague>
+        </YouthTeam>
+      </Team>
+    </Teams>
+    <NationalTeamCoach />
+    <NationalTeamAssistant />
+    <Avatar>
+      <BackgroundImage>/Img/Avatar/backgrounds/card1.png</BackgroundImage>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/backgrounds/bg_blue.png</Image>
+      </Layer>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/bodies/f2man3c.png</Image>
+      </Layer>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/faces/f2l.png</Image>
+      </Layer>
+      <Layer x="27" y="26">
+        <Image>/Img/Avatar/eyes/e1a.png</Image>
+      </Layer>
+      <Layer x="32" y="65">
+        <Image>/Img/Avatar/mouths/m36a.png</Image>
+      </Layer>
+      <Layer x="20" y="56">
+        <Image>/Img/Avatar/goatees/g1.png</Image>
+      </Layer>
+      <Layer x="20" y="29">
+        <Image>/Img/Avatar/noses/n18mf.png</Image>
+      </Layer>
+      <Layer x="9" y="10">
+        <Image>/Img/Avatar/hair/f2h8f.png</Image>
+      </Layer>
+    </Avatar>
+  </Manager>
+</HattrickData>

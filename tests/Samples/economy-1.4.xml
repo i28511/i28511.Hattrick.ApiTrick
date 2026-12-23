@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>economy.xml</FileName>
+  <Version>1.4</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:27:10</FetchedDate>
+  <Team>
+    <TeamID>1000002</TeamID>
+    <TeamName>Example FC</TeamName>
+    <Cash>12121549</Cash>
+    <ExpectedCash>14120994</ExpectedCash>
+    <SponsorsPopularity Available="True">0</SponsorsPopularity>
+    <SupportersPopularity Available="True">5</SupportersPopularity>
+    <FanClubSize>2717</FanClubSize>
+    <IncomeSpectators>4286230</IncomeSpectators>
+    <IncomeSponsors>1240000</IncomeSponsors>
+    <IncomeSponsorBonuses>250000</IncomeSponsorBonuses>
+    <IncomeFinancial>0</IncomeFinancial>
+    <IncomeSoldPlayers>0</IncomeSoldPlayers>
+    <IncomeSoldPlayersCommission>0</IncomeSoldPlayersCommission>
+    <IncomeTemporary>0</IncomeTemporary>
+    <IncomeSum>5776230</IncomeSum>
+    <CostsArena>363685</CostsArena>
+    <CostsPlayers>2560300</CostsPlayers>
+    <CostsFinancial>0</CostsFinancial>
+    <CostsStaff>652800</CostsStaff>
+    <CostsBoughtPlayers>0</CostsBoughtPlayers>
+    <CostsArenaBuilding>0</CostsArenaBuilding>
+    <CostsTemporary>0</CostsTemporary>
+    <CostsYouth>200000</CostsYouth>
+    <CostsSum>3776785</CostsSum>
+    <ExpectedWeeksTotal>1999445</ExpectedWeeksTotal>
+    <LastIncomeSpectators>1096937</LastIncomeSpectators>
+    <LastIncomeSponsors>1240000</LastIncomeSponsors>
+    <LastIncomeFinancial>0</LastIncomeFinancial>
+    <LastIncomeSoldPlayers>0</LastIncomeSoldPlayers>
+    <LastIncomeSoldPlayersCommission>440000</LastIncomeSoldPlayersCommission>
+    <LastIncomeTemporary>600</LastIncomeTemporary>
+    <LastIncomeSum>3027537</LastIncomeSum>
+    <LastCostsArena>363685</LastCostsArena>
+    <LastCostsPlayers>2557540</LastCostsPlayers>
+    <LastCostsFinancial>0</LastCostsFinancial>
+    <LastCostsStaff>652800</LastCostsStaff>
+    <LastCostsBoughtPlayers>0</LastCostsBoughtPlayers>
+    <LastCostsArenaBuilding>0</LastCostsArenaBuilding>
+    <LastCostsTemporary>0</LastCostsTemporary>
+    <LastCostsYouth>200000</LastCostsYouth>
+    <LastCostsSum>3774025</LastCostsSum>
+    <LastWeeksTotal>-746488</LastWeeksTotal>
+  </Team>
+</HattrickData>

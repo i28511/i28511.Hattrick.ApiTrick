@@ -8,10 +8,13 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     
     <PackageId>i28511.Hattrick.ApiTrick</PackageId>
-    <Version>1.0.0</Version>
-    <Authors>Your Name</Authors>
+    <Version>2.0.0</Version>
+    <Authors>i28511</Authors>
     <Company>i28511</Company>
-    <Description>Modern .NET client library for Hattrick CHPP API with multi-version support</Description>
+    <Description>Typed .NET 10 client for every Hattrick CHPP XML file (read providers and write actions), with requests signed by i28511.Hattrick.OAuth</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/i28511/i28511.Hattrick.ApiTrick</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/i28511/i28511.Hattrick.ApiTrick</PackageProjectUrl>
     <PackageTags>hattrick;chpp;api;football;soccer</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
@@ -21,7 +24,7 @@
     <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.16" />
-    <PackageReference Include="i28511.Hattrick.OAuth" Version="6.0.0" />
+    <PackageReference Include="i28511.Hattrick.OAuth" Version="6.1.0" />
   </ItemGroup>
 
   <ItemGroup>
