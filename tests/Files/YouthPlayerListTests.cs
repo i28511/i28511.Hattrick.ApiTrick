@@ -106,6 +106,24 @@ public class YouthPlayerListTests
         data.Players.Should().HaveCount(18);
         chpp.Last.Query.Should().Contain("file", "youthplayerlist").And.Contain("version", "1.4")
             .And.Contain("actionType", "details").And.Contain("showLastMatch", "true")
-            .And.NotContainKey("showScoutCall");
+            .And.NotContainKey("showScoutCall").And.NotContainKey("youthTeamID");
+    }
+
+    [Fact]
+    public async Task Provider_SendsYouthTeamId()
+    {
+        var chpp = new FakeChpp().RespondWithSample(Sample);
+        using var sp = chpp.BuildServices(b => b.AddYouthPlayerListFile());
+
+        await sp.GetRequiredService<IYouthPlayerListProvider>().GetYouthPlayerListAsync(new GetYouthPlayerListRequest
+        {
+            AccessToken = TestToken.Token,
+            AccessTokenSecret = TestToken.Secret,
+            ActionType = GetYouthPlayerListRequest.DetailsAction,
+            YouthTeamId = 1000004
+        });
+
+        chpp.Last.Query.Should().Contain("file", "youthplayerlist").And.Contain("version", "1.4")
+            .And.Contain("actionType", "details").And.Contain("youthTeamID", "1000004");
     }
 }
