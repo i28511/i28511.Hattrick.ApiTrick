@@ -1,3 +1,4 @@
+using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
 using System.Xml.Linq;
 using i28511.Hattrick.ApiTrick.Versioning;
@@ -179,7 +180,7 @@ public static class ChppXml
     /// Whether the element is marked available: CHPP uses <c>Available="False"</c> on elements whose
     /// content is hidden or does not apply. A missing attribute counts as available.
     /// </summary>
-    public static bool IsAvailable(this XElement? element) =>
+    public static bool IsAvailable([NotNullWhen(true)] this XElement? element) =>
         element is not null && element.OptBoolAttr("Available") != false;
 
     // ----- conversions -----
