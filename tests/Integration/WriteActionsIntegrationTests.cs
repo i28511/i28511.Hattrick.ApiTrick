@@ -52,14 +52,23 @@ public class WriteActionsIntegrationTests
         var training = scope.ServiceProvider.GetRequiredService<ITrainingProvider>();
         var before = await training.GetTrainingAsync(new GetTrainingRequest { AccessToken = token, AccessTokenSecret = secret });
 
-        var after = await training.SetTrainingAsync(new SetTrainingRequest
+        TrainingData after;
+        try
         {
-            AccessToken = token,
-            AccessTokenSecret = secret,
-            TrainingType = before.TrainingType,
-            TrainingLevel = before.TrainingLevel,
-            StaminaTrainingPart = before.StaminaTrainingPart
-        });
+            after = await training.SetTrainingAsync(new SetTrainingRequest
+            {
+                AccessToken = token,
+                AccessTokenSecret = secret,
+                TrainingType = before.TrainingType,
+                TrainingLevel = before.TrainingLevel,
+                StaminaTrainingPart = before.StaminaTrainingPart
+            });
+        }
+        catch (HattrickApiException ex) when (ex.ErrorCode == 6)
+        {
+            // CHPP error 6: setTraining is reserved for Supporters, whatever the token's permissions.
+            throw new SkipException("setTraining requires the user to be a Supporter (CHPP error 6).");
+        }
 
         after.TrainingType.Should().Be(before.TrainingType);
         after.TrainingLevel.Should().Be(before.TrainingLevel);

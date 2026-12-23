@@ -165,7 +165,7 @@ the permission it needs, so you can check the token before calling:
 
 | Action | Method | Extended permission |
 |---|---|---|
-| training / setTraining | `ITrainingProvider.SetTrainingAsync` | `set_training` |
+| training / setTraining | `ITrainingProvider.SetTrainingAsync` | `set_training`, and the user must be a Supporter (otherwise CHPP error 6) |
 | playerdetails / placeBid | `IPlayerDetailsProvider.PlaceBidAsync` | `place_bid` |
 | matchorders / setmatchorder (POST) | `IMatchOrdersProvider.SetMatchOrderAsync` | `set_matchorder` |
 | matchorders / predictratings (POST) | `IMatchOrdersProvider.PredictRatingsAsync` | none |
