@@ -16,7 +16,7 @@
     <RepositoryUrl>https://github.com/i28511/i28511.Hattrick.ApiTrick</RepositoryUrl>
     <PackageProjectUrl>https://github.com/i28511/i28511.Hattrick.ApiTrick</PackageProjectUrl>
     <PackageTags>hattrick;chpp;api;football;soccer</PackageTags>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
   </PropertyGroup>
 
   <ItemGroup>
@@ -24,7 +24,7 @@
     <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.16" />
-    <PackageReference Include="i28511.Hattrick.OAuth" Version="6.1.0" />
+    <PackageReference Include="i28511.Hattrick.OAuth" Version="6.1.1" />
   </ItemGroup>
 
   <ItemGroup>

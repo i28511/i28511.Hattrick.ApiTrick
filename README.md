@@ -1,4 +1,4 @@
-﻿# i28511.Hattrick.ApiTrick
+# i28511.Hattrick.ApiTrick
 
 Typed .NET 10 client for the [Hattrick](https://www.hattrick.org) CHPP API. It covers every CHPP XML file
 (56 files, each in its latest version) with a provider that returns typed records, plus the write actions
@@ -6,6 +6,10 @@ Typed .NET 10 client for the [Hattrick](https://www.hattrick.org) CHPP API. It c
 
 Requests are signed with OAuth 1.0a by [i28511.Hattrick.OAuth](https://www.nuget.org/packages/i28511.Hattrick.OAuth),
 which is a package dependency; the same package gets the user's access token.
+
+[![.NET](https://img.shields.io/badge/.NET-10.0-blue.svg)](https://dotnet.microsoft.com/download/dotnet/10.0)
+[![NuGet](https://img.shields.io/nuget/v/i28511.Hattrick.ApiTrick.svg)](https://www.nuget.org/packages/i28511.Hattrick.ApiTrick/)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 ## Features
 
@@ -45,7 +49,9 @@ var token = await oauth.AuthorizeAsync(start.Token, verifier, start.TokenSecret)
 ```
 
 Extended permissions are granted only when they are requested in the authorization: a token authorized
-without them can read but not write. To add permissions later, authorize the user again with the scopes.
+without them can read but not write. Hattrick keeps one authorization per user and application, and while the
+current token is valid a new authorization returns it unchanged, ignoring the new scopes. To add permissions
+later, revoke the token first (`oauth.InvalidateTokenAsync`) and then authorize the user again with the scopes.
 
 ## Usage
 
@@ -181,7 +187,7 @@ var check = await oauth.CheckTokenAsync(new OAuthAccessToken(token.Token, token.
 var needed = ChppWriteActions.SetMatchOrder.RequiredScope!.Value;
 if (!check.ExtendedPermissions.Contains(needed))
 {
-    // authorize the user again with RequestTokenAsync([needed])
+    // revoke with InvalidateTokenAsync, then authorize again with RequestTokenAsync([needed])
 }
 
 var orders = serviceProvider.GetRequiredService<IMatchOrdersProvider>();
@@ -241,4 +247,12 @@ the server run only with `HATTRICK_ALLOW_WRITE=1`, and only those that change no
 
 ## License
 
-MIT
+GPL-3.0-or-later: see [LICENSE](LICENSE). You may use, change and redistribute the library; an application
+you distribute with it must also be released under the GPL, with its source code.
+
+## Links
+
+- NuGet: https://www.nuget.org/packages/i28511.Hattrick.ApiTrick/
+- Source: https://github.com/i28511/i28511.Hattrick.ApiTrick
+- OAuth package: https://github.com/i28511/i28511.Hattrick.OAuth
+- Hattrick CHPP: https://chpp.hattrick.org/
