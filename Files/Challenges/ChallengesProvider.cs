@@ -17,4 +17,32 @@ public sealed class ChallengesProvider : IChallengesProvider
         ArgumentNullException.ThrowIfNull(request);
         return (await _client.ExecuteAsync<ChallengesData>(request, cancellationToken).ConfigureAwait(false)).Data;
     }
+
+    /// <inheritdoc/>
+    public async Task<ChallengesData> ChallengeAsync(ChallengeTeamRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<ChallengesData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
+
+    /// <inheritdoc/>
+    public async Task<ChallengesData> AcceptAsync(AcceptChallengeRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<ChallengesData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
+
+    /// <inheritdoc/>
+    public async Task<ChallengesData> DeclineAsync(DeclineChallengeRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<ChallengesData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
+
+    /// <inheritdoc/>
+    public async Task<ChallengesData> WithdrawAsync(WithdrawChallengeRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<ChallengesData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
 }

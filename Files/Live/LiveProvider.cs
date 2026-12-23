@@ -17,4 +17,18 @@ public sealed class LiveProvider : ILiveProvider
         ArgumentNullException.ThrowIfNull(request);
         return (await _client.ExecuteAsync<LiveData>(request, cancellationToken).ConfigureAwait(false)).Data;
     }
+
+    /// <inheritdoc/>
+    public async Task<LiveData> AddMatchAsync(AddLiveMatchRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<LiveData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
+
+    /// <inheritdoc/>
+    public async Task<LiveData> DeleteMatchAsync(DeleteLiveMatchRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<LiveData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
 }

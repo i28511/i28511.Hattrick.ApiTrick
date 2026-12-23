@@ -15,8 +15,8 @@ namespace i28511.Hattrick.ApiTrick;
 public interface IHattrickApiClient
 {
     /// <summary>
-    /// Sends <paramref name="request"/> (a signed GET, or a signed POST when the request has form
-    /// parameters) and parses the response with the parser registered for <typeparamref name="TDomain"/>
+    /// Sends <paramref name="request"/> (a signed GET, or a signed POST when a form parameter has a
+    /// value) and parses the response with the parser registered for <typeparamref name="TDomain"/>
     /// and the resolved version.
     /// </summary>
     /// <exception cref="HattrickApiException">
@@ -112,7 +112,7 @@ public sealed class HattrickApiClient : IHattrickApiClient
         }
 
         var token = new OAuthAccessToken(request.AccessToken, request.AccessTokenSecret);
-        var form = GetFormParameters(request).ToList();
+        var form = GetFormParameters(request).Where(p => p.Value is not null).ToList();
 
         if (form.Count == 0)
         {

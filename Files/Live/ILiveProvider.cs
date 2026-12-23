@@ -8,4 +8,10 @@ public interface ILiveProvider
     /// <param name="cancellationToken">Cancellation token.</param>
     /// <returns>The live data.</returns>
     Task<LiveData> GetLiveAsync(GetLiveRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>Adds a match to the live list and returns the list (no permission needed).</summary>
+    Task<LiveData> AddMatchAsync(AddLiveMatchRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>Removes a match from the live list and returns the list (no permission needed).</summary>
+    Task<LiveData> DeleteMatchAsync(DeleteLiveMatchRequest request, CancellationToken cancellationToken = default);
 }

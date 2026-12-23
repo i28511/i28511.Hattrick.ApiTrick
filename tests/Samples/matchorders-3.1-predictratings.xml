@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HattrickData>
+  <FileName>matchorders.xml</FileName>
+  <Version>3.1</Version>
+  <UserID>1000001</UserID>
+  <FetchedDate>2026-12-23 03:37:40</FetchedDate>
+  <MatchID>773231013</MatchID>
+  <SourceSystem>Hattrick</SourceSystem>
+  <MatchData>
+    <TacticType>2</TacticType>
+    <TacticSkill>20</TacticSkill>
+    <RatingMidfield>13</RatingMidfield>
+    <RatingRightDef>47</RatingRightDef>
+    <RatingMidDef>61</RatingMidDef>
+    <RatingLeftDef>47</RatingLeftDef>
+    <RatingRightAtt>18</RatingRightAtt>
+    <RatingMidAtt>40</RatingMidAtt>
+    <RatingLeftAtt>50</RatingLeftAtt>
+  </MatchData>
+</HattrickData>

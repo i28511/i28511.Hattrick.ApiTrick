@@ -17,4 +17,18 @@ public sealed class MatchOrdersProvider : IMatchOrdersProvider
         ArgumentNullException.ThrowIfNull(request);
         return (await _client.ExecuteAsync<MatchOrdersData>(request, cancellationToken).ConfigureAwait(false)).Data;
     }
+
+    /// <inheritdoc/>
+    public async Task<MatchOrdersSetResult> SetMatchOrderAsync(SetMatchOrderRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<MatchOrdersSetResult>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
+
+    /// <inheritdoc/>
+    public async Task<MatchOrdersRatingsPrediction> PredictRatingsAsync(PredictRatingsRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<MatchOrdersRatingsPrediction>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
 }
