@@ -8,9 +8,9 @@ public sealed record GetWorldCupRequest : HattrickRequest
     internal override string FileName => "worldcup";
 
     /// <summary>
-    /// What to view. Null lets CHPP use its default (the groups).
+    /// What to view; the groups by default. CHPP requires the action: without it the server answers HTTP 404.
     /// </summary>
-    public WorldCupAction? Action { get; init; }
+    public WorldCupAction? Action { get; init; } = WorldCupAction.ViewGroups;
 
     /// <summary>The CHPP <c>actionType</c> parameter derived from <see cref="Action"/>.</summary>
     [QueryParameter("actionType")]
