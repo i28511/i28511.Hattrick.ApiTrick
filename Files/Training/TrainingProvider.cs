@@ -17,4 +17,11 @@ public sealed class TrainingProvider : ITrainingProvider
         ArgumentNullException.ThrowIfNull(request);
         return (await _client.ExecuteAsync<TrainingData>(request, cancellationToken).ConfigureAwait(false)).Data;
     }
+
+    /// <inheritdoc/>
+    public async Task<TrainingData> SetTrainingAsync(SetTrainingRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<TrainingData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
 }

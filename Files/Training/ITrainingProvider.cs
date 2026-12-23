@@ -8,4 +8,8 @@ public interface ITrainingProvider
     /// <param name="cancellationToken">Cancellation token.</param>
     /// <returns>The training data.</returns>
     Task<TrainingData> GetTrainingAsync(GetTrainingRequest request, CancellationToken cancellationToken = default);
+
+    /// <summary>Sets the training (write action, needs <c>set_training</c>) and returns the training after the change.</summary>
+    /// <exception cref="InsufficientPermissionException">The access token lacks <c>set_training</c>.</exception>
+    Task<TrainingData> SetTrainingAsync(SetTrainingRequest request, CancellationToken cancellationToken = default);
 }

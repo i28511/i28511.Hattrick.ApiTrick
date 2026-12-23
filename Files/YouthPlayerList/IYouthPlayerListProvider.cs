@@ -10,4 +10,8 @@ public interface IYouthPlayerListProvider
     Task<YouthPlayerListData> GetYouthPlayerListAsync(
         GetYouthPlayerListRequest request,
         CancellationToken cancellationToken = default);
+
+    /// <summary>Unlocks the youth skills the coach may reveal (write action, needs <c>manage_youthplayers</c>) and returns the players.</summary>
+    /// <exception cref="InsufficientPermissionException">The access token lacks <c>manage_youthplayers</c>.</exception>
+    Task<YouthPlayerListData> UnlockSkillsAsync(UnlockYouthSkillsRequest request, CancellationToken cancellationToken = default);
 }

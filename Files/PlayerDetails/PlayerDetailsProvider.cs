@@ -17,4 +17,11 @@ public sealed class PlayerDetailsProvider : IPlayerDetailsProvider
         ArgumentNullException.ThrowIfNull(request);
         return (await _client.ExecuteAsync<PlayerDetailsData>(request, cancellationToken).ConfigureAwait(false)).Data;
     }
+
+    /// <inheritdoc/>
+    public async Task<PlayerDetailsData> PlaceBidAsync(PlaceBidRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<PlayerDetailsData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
 }

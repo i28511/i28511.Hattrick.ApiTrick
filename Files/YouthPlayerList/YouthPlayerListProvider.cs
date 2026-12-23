@@ -19,4 +19,11 @@ public sealed class YouthPlayerListProvider : IYouthPlayerListProvider
         ArgumentNullException.ThrowIfNull(request);
         return (await _client.ExecuteAsync<YouthPlayerListData>(request, cancellationToken).ConfigureAwait(false)).Data;
     }
+
+    /// <inheritdoc/>
+    public async Task<YouthPlayerListData> UnlockSkillsAsync(UnlockYouthSkillsRequest request, CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        return (await _client.ExecuteAsync<YouthPlayerListData>(request, cancellationToken).ConfigureAwait(false)).Data;
+    }
 }
